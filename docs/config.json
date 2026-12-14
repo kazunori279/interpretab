@@ -1,51 +1,21 @@
 {
   "schemaVersion": 1,
   "models": {
-    "simul": [
-      "gemini-4-live-translate",
-      "gemini-3.5-live-translate-preview"
-    ],
-    "conversation": [
-      "gemini-4-live",
-      "gemini-3.8-live",
-      "gemini-3.1-flash-live-preview"
-    ]
+    "simul": ["gemini-4-live-translate", "gemini-3.5-live-translate-preview"],
+    "conversation": ["gemini-4-live", "gemini-3.8-live", "gemini-3.1-flash-live-preview"]
   },
   "modelInfo": {
-    "gemini-3.8-live": {
-      "since": "2026-09-16"
-    },
-    "gemini-3.1-flash-live-preview": {
-      "retiring": "2026-11-17"
-    },
-    "gemini-4-live": {
-      "since": "2026-12-02"
-    },
-    "gemini-4-live-translate": {
-      "since": "2026-12-02"
-    }
+    "gemini-3.8-live": { "since": "2026-09-16" },
+    "gemini-3.1-flash-live-preview": { "retiring": "2026-11-17" },
+    "gemini-4-live": { "since": "2026-12-02" },
+    "gemini-4-live-translate": { "since": "2026-12-02" }
   },
   "rates": {
-    "gemini-3.5-live-translate-preview": {
-      "audioIn": 3.5,
-      "audioOut": 21
-    },
-    "gemini-3.1-flash-live-preview": {
-      "audioIn": 3,
-      "audioOut": 12
-    },
-    "gemini-3.8-live": {
-      "audioIn": 3,
-      "audioOut": 12
-    },
-    "gemini-4-live": {
-      "audioIn": 3,
-      "audioOut": 12
-    },
-    "gemini-4-live-translate": {
-      "audioIn": 3.5,
-      "audioOut": 21
-    }
+    "gemini-3.5-live-translate-preview": { "audioIn": 3.5, "audioOut": 21 },
+    "gemini-3.1-flash-live-preview": { "audioIn": 3, "audioOut": 12 },
+    "gemini-3.8-live": { "audioIn": 3, "audioOut": 12 },
+    "gemini-4-live": { "audioIn": 3, "audioOut": 12 },
+    "gemini-4-live-translate": { "audioIn": 3.5, "audioOut": 21 }
   },
   "ratesReadAt": "2026-12-15",
   "blockBelowVersion": "",
