@@ -2006,6 +2006,43 @@ not sooner — and confirm the `setup` frame follows it. The
 handshake URL in that Network panel carries the API key as a query parameter, so the panel is not
 something to screenshot or paste.
 
+### Soak results — 1 hour, Gemini 4 Live & Gemini 4 Live Translate, en → ja
+
+Run on 2026-12-15 against `gemini-4-live-translate` (tab / simultaneous) and `gemini-4-live`
+(microphone / two-way conversation with the 101-term glossary), 3,600 s each in parallel:
+
+| Mode | Model | Iterations | Pass rate | Avg score (p50) | First response (p50 / avg) | Turn complete (p50 / p90) | Input trans. | Errors | Sessions / GoAways |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| Tab (`simul`) | `gemini-4-live-translate` | 168 | 83.3% (140/168) | 8.63/10 (10.0) | 0.00 s / 0.00 s | 1.58 s / 2.27 s | 9.49/10 | 0 | 2 opened, 1 `goAway`, 0 server closes |
+| Mic (`conversation`) | `gemini-4-live` | 182 | 95.1% (173/182) | 9.56/10 (10.0) | 0.00 s / 0.25 s | 6.14 s / 7.80 s | 9.73/10 | 0 | 2 opened, 1 `goAway`, 0 server closes |
+
+```
+Tab (gemini-4-live-translate, n=168)     Mic conversation (gemini-4-live, n=182)
+Translation Score                        Translation Score
+ 0-2  ##                   5.4%           0-2                       2.2%
+ 3-4  ##                   6.0%           3-4                       1.1%
+ 5-6                       1.8%           5-6                       1.6%
+ 7-8  ####                11.9%           7-8                       0.5%
+9-10  ##################  75.0%          9-10  ##################  94.5%
+      avg=8.63  p50=10.00                      avg=9.56  p50=10.00
+
+Turn Complete (speech-end to full)       Turn Complete (speech-end to full)
+ <2s  ##################  79.8%           <2s                       0.0%
+2-3s  #######             20.2%          2-3s                       1.1%
+ >3s                       0.0%          3-4s  #                    3.8%
+      avg=1.55  p50=1.58  max=2.83       4-5s  ######              14.3%
+                                         5-7s  ##################  62.1%
+                                        7-10s  #######             14.8%
+                                         >10s  #                    3.8%
+                                               avg=6.25  p50=6.14  p90=7.80
+```
+
+Zero errors across 350 combined turns. Both models saw only **one `goAway` in the entire hour**
+(down from six per hour on the ~9-minute cadence of the previous generation), with zero unexpected
+server closes. On `gemini-4-live`, glossary adherence improved substantially: **51/61 (83.6%)**
+captioned as configured and **44/61 (72.1%)** spoken with the configured pronunciation (up from 30%
+spoken pronunciation in the earlier soak below), with a 9.69/10 average score on glossary turns.
+
 ### Soak results — 1 hour, microphone, the conversation model, en → ja
 
 Taken before the microphone gained a mode switch, so it measures the agent model under the
