@@ -1,0 +1,779 @@
+[0:00:00] model: gemini-3.1-flash-live-preview; judge: gemini-2.5-flash-lite
+[0:00:00] mic (conversation): en → ja, 7200s, voice Samantha
+[0:00:00] glossary: 101 entries from /Users/kaz/Documents/GitHub/interpretab/tests/soak-glossary.csv
+[0:00:00] session 1: opening
+[0:00:00] session 1: ready
+[0:00:13] #0 PASS (10/10) (12.4s) 1.4s GLOSS~ Kubernetes | "We are migrating our containerized applications to" -> "スケーラビリティーと管理性の向上のため、コンテナ化されたアプリをKubernet"
+[0:00:13]          [13s / 7200s elapsed, 7187s remaining]
+[0:00:25] #1 PASS (10/10) (11.8s) 1.1s | "Mountains shape landscapes and influence cultures " -> "山は多様な地域の景観を形作り、文化に影響を与えています"
+[0:00:25]          [25s / 7200s elapsed, 7175s remaining]
+[0:00:36] #2 PASS (10/10) (10.8s) 0.9s | "Freshly baked bread fills the kitchen with an irre" -> "焼きたてのパンが、たまらない温かい香りで台所を満たしています。"
+[0:00:36]          [37s / 7200s elapsed, 7163s remaining]
+[0:00:47] #3 PASS (10/10) (10.8s) 1.2s GLOSS~ Cloud Run | "My team deployed the new microservice on Cloud Run" -> "私のチームは、スケーラビリティのために新しいマイクロサービスをCloud Run"
+[0:00:47]          [48s / 7200s elapsed, 7152s remaining]
+[0:00:59] #4 PASS (10/10) (11.1s) 1.0s | "Understanding nature's intricate laws unlocks huma" -> "自然の複雑な法則を理解することは、人類の科学的な可能性を引き出します。"
+[0:00:59]          [60s / 7200s elapsed, 7140s remaining]
+[0:01:11] #5 PASS (10/10) (11.8s) 1.3s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動とバランスの取れた食事は、最適な健康とフィットネスを維持するために不"
+[0:01:11]          [72s / 7200s elapsed, 7128s remaining]
+[0:01:23] #6 PASS (10/10) (11.3s) 1.1s GLOSS✓ Gemini | "The Gemini space program achieved remarkable feats" -> "Gemini宇宙計画は、人類の宇宙飛行の歴史上、特筆すべき功績を残しました。"
+[0:01:23]          [84s / 7200s elapsed, 7116s remaining]
+[0:01:35] #7 PASS (9/10) (10.9s) 0.6s | "Ancient civilizations' enduring monuments reveal t" -> "古代文明の記念碑は、彼らの豊かな文化遺産を明らかにしています。"
+[0:01:35]          [95s / 7200s elapsed, 7105s remaining]
+[0:01:36] dropped 2 event(s) left over from the previous turn
+[0:01:47] #8 PASS (10/10) (11.6s) 0.0s | "Regular exercise and a balanced diet are key to ma" -> "定期的な運動とバランスの取れた食事は、良好な健康を維持するための鍵です。"
+[0:01:47]          [108s / 7200s elapsed, 7092s remaining]
+[0:01:48] dropped 2 event(s) left over from the previous turn
+[0:01:59] #9 PASS (10/10) (11.7s) 1.4s GLOSS✓ Vertex AI | "Vertex AI provides powerful tools for building and" -> "Vertex AIは、機械学習モデルの構築とデプロイを効率よく行うための強力なツ"
+[0:01:59]          [120s / 7200s elapsed, 7080s remaining]
+[0:02:10] #10 PASS (10/10) (10.0s) 0.8s | "Crisp autumn air signals the coming of winter's ge" -> "爽やかな秋の空気は、冬の穏やかな雪の訪れを告げています。"
+[0:02:10]          [130s / 7200s elapsed, 7070s remaining]
+[0:02:11] dropped 2 event(s) left over from the previous turn
+[0:02:22] #11 PASS (10/10) (10.7s) 0.9s | "Each morning, I brew coffee and scan the news befo" -> "毎朝、コーヒーを淹れてニュースに目を通してから、仕事の1日を始めます。"
+[0:02:22]          [142s / 7200s elapsed, 7058s remaining]
+[0:02:33] #12 PASS (10/10) (10.5s) 0.9s GLOSS✓ TensorFlow | "I'm learning to build advanced machine learning mo" -> "TensorFlowを使って、高度な機械発習モデルを構築する方法を学んでいます。"
+[0:02:33]          [153s / 7200s elapsed, 7047s remaining]
+[0:02:44] #13 PASS (10/10) (11.0s) 1.4s | "Ethical philosophy guides us in discerning right f" -> "倫理哲学は、正しいことと間違ったことを判別し、徳ある人生を送るための指針となりま"
+[0:02:44]          [165s / 7200s elapsed, 7035s remaining]
+[0:02:57] #14 PASS (10/10) (12.1s) 1.7s | "Software engineering transforms complex ideas into" -> "ソフトウェアエンジニアリングは、革新的なコードを通じて複雑なアイデアを実用的なテ"
+[0:02:57]          [177s / 7200s elapsed, 7023s remaining]
+[0:03:08] #15 PASS (10/10) (11.2s) 1.1s GLOSS~ BigQuery | "We analyzed terabytes of data using BigQuery for o" -> "最新のマーケティングの知見のため、BigQueryを使って、テラバイトものデータ"
+[0:03:08]          [189s / 7200s elapsed, 7011s remaining]
+[0:03:19] #16 PASS (10/10) (10.4s) 1.0s | "Freshly baked bread fills the kitchen with a warm," -> "焼きたてのパンが、温かく心地よい香りで台所を満たしています。"
+[0:03:19]          [200s / 7200s elapsed, 7000s remaining]
+[0:03:31] #17 PASS (10/10) (10.8s) 2.0s | "Strategic investments fuel long-term business grow" -> "戦略的な投資は、長期的な企業成長と財務的な安定を促進します。"
+[0:03:31]          [211s / 7200s elapsed, 6989s remaining]
+[0:03:42] #18 PASS (10/10) (11.4s) 2.1s GLOSS~ Firestore | "The new app uses Firestore to efficiently store an" -> "新しいアプリは、Firestoreを使ってユーザーのデータをリアルタイムで効率よ"
+[0:03:42]          [223s / 7200s elapsed, 6977s remaining]
+[0:03:54] #19 PASS (10/10) (11.5s) 0.8s | "Regular exercise and a balanced diet are essential" -> "定期的な運動とバランスの取れた食事は、健康で活発な生活を送るために不可欠です。"
+[0:03:54]          [235s / 7200s elapsed, 6965s remaining]
+[0:04:07] #20 PASS (10/10) (11.9s) 1.5s | "Art and music together create a symphony for the s" -> "芸術と音楽は合わさって五感の交響曲を奏でます。視覚と聴覚の美しい対話ですね。"
+[0:04:07]          [247s / 7200s elapsed, 6953s remaining]
+[0:04:19] #21 PASS (10/10) (11.9s) 1.6s GLOSS~ Cloud Spanner | "Our application leverages Cloud Spanner for consis" -> "私たちのアプリは、一貫性のあるグローバルなデータベーストランザクションのためにC"
+[0:04:19]          [260s / 7200s elapsed, 6940s remaining]
+[0:04:34] #22 PASS (10/10) (14.6s) SLOW(5.1s) | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動とバランスの取れた食事は、良好な健康と予防医学の基本となります。Th"
+[0:04:34]          [275s / 7200s elapsed, 6925s remaining]
+[0:04:47] #23 PASS (10/10) (12.1s) 1.4s | "Lifelong learning fuels curiosity, transforming ch" -> "生涯学習は好奇心を刺激し、課題を成長の機会へと変えます。"
+[0:04:47]          [287s / 7200s elapsed, 6913s remaining]
+[0:04:59] #24 PASS (10/10) (12.0s) 1.8s GLOSS✓ Pub/Sub | "The new system uses Pub/Sub to efficiently deliver" -> "新しいシステムは、Pub/Subを使って、接続されているすべてのクライアントにリ"
+[0:04:59]          [300s / 7200s elapsed, 6900s remaining]
+[0:05:11] #25 PASS (10/10) (10.7s) 1.4s | "Morning coffee and a quiet read usually start my b" -> "朝のコーヒーと静かな読書は、たいてい忙しく生産的な1日の始まりとなります。"
+[0:05:11]          [311s / 7200s elapsed, 6889s remaining]
+[0:05:26] #26 PASS (10/10) (15.2s) SLOW(5.2s) | "Global leaders convene to address escalating clima" -> "世界のリーダーたちが、激化する気候変動の影響と国際協力について議論するために集ま"
+[0:05:26]          [327s / 7200s elapsed, 6873s remaining]
+[0:05:38] #27 PASS (10/10) (10.8s) 1.1s GLOSS✗ Dataflow | "The Dataflow pipeline efficiently processed stream" -> "ストリーミングデータを低レイテンシーで効率よく処理しました。"
+[0:05:38]          [338s / 7200s elapsed, 6862s remaining]
+[0:05:38] dropped 2 event(s) left over from the previous turn
+[0:05:49] #28 PASS (10/10) (10.6s) 1.5s | "Software engineering crafts intricate digital worl" -> "ソフトウェアエンジニアリングは、思慮深いコードを通じて複雑なデジタルの世界を作り"
+[0:05:49]          [349s / 7200s elapsed, 6851s remaining]
+[0:06:01] #29 PASS (9/10) (11.4s) 1.3s | "Vast mountain ranges shape continents and influenc" -> "広大な山脈は大陸を形作り、世界的な人類の移動流入に影響を与えています。"
+[0:06:01]          [361s / 7200s elapsed, 6839s remaining]
+[0:06:11] #30 PASS (10/10) (9.7s) 1.3s GLOSS✓ Anthos | "The young Anthos seedling thrived under the bright" -> "若いAnthosの苗は、明るい温室の光の下で元気に育ちました。"
+[0:06:11]          [371s / 7200s elapsed, 6829s remaining]
+[0:06:22] #31 PASS (10/10) (10.6s) 1.3s | "Investors often seek stable returns in uncertain e" -> "投資家はしばしば、不確実な経済情勢の中で、安定したリターンを求めます。"
+[0:06:22]          [383s / 7200s elapsed, 6817s remaining]
+[0:06:34] #32 PASS (9/10) (11.7s) 1.6s | "Observing nature's intricate patterns reveals the " -> "自然の複雑な模様を観察することは、科学的原理が動いている優雅さを明らかにします。"
+[0:06:34]          [395s / 7200s elapsed, 6805s remaining]
+[0:06:45] #33 PASS (10/10) (10.4s) 1.6s GLOSS✓ Istio | "We use Istio to manage and secure our microservice" -> "私達はIstioを使って、効率よくマイクロサービスを管理、保護しています。"
+[0:06:45]          [406s / 7200s elapsed, 6794s remaining]
+[0:06:57] #34 PASS (10/10) (11.5s) 1.7s | "Art and music share a profound ability to evoke em" -> "芸術と音楽は、言葉のない深い感情を喚起し、物語を語る共通の能力を持っています。"
+[0:06:57]          [418s / 7200s elapsed, 6782s remaining]
+[0:07:09] #35 PASS (9/10) (11.7s) 1.4s | "Ancient civilizations shaped our modern world thro" -> "古代文明は、持続可能な革新と多様な伝統を通じて、現代の世界を形作りました。"
+[0:07:09]          [430s / 7200s elapsed, 6770s remaining]
+[0:07:22] #36 PASS (10/10) (11.8s) 1.7s GLOSS✗ gRPC | "We're building a new microservice architecture usi" -> "新しい効率的な通信のためにGRPCを使用した新しいマイクロサービスアーキテクチャ"
+[0:07:22]          [442s / 7200s elapsed, 6758s remaining]
+[0:07:34] #37 PASS (10/10) (11.6s) 1.8s | "Lifelong learning empowers individuals to adapt an" -> "生涯学習は、絶えず変化し続ける世界において、個人が適応し、繁栄する力を与えます。"
+[0:07:34]          [454s / 7200s elapsed, 6746s remaining]
+[0:07:45] #38 PASS (10/10) (10.5s) 1.3s | "Autumn leaves painted the landscape in vibrant hue" -> "空気が爽やかになると、紅葉が景観を鮮やかな色で彩りました。"
+[0:07:45]          [465s / 7200s elapsed, 6735s remaining]
+[0:07:56] #39 PASS (10/10) (11.0s) 1.2s GLOSS✓ Protocol Buffers | "We implemented Protocol Buffers for efficient inte" -> "サービス間通信の効率化のため、Protocol Buffersを実装しました。"
+[0:07:56]          [477s / 7200s elapsed, 6723s remaining]
+[0:08:09] #40 PASS (10/10) (11.6s) 2.0s | "World leaders convened for urgent talks addressing" -> "世界のリーダーたちが、激化する世界的な経済的問題に対処するため、緊急会談に集まり"
+[0:08:09]          [489s / 7200s elapsed, 6711s remaining]
+[0:08:21] #41 PASS (9/10) (11.9s) 2.5s | "Ethical philosophy guides our choices, exploring w" -> "倫理哲学は、正しいことと間違ったことを詳しく調べ、どのように生きるべきかを考え、"
+[0:08:21]          [501s / 7200s elapsed, 6699s remaining]
+[0:08:32] #42 PASS (10/10) (10.8s) 1.1s GLOSS✓ Docker | "I will use Docker to containerize the new applicat" -> "デプロイを簡単にするため、新しいアプリをDockerでコンテナ化します。"
+[0:08:32]          [513s / 7200s elapsed, 6687s remaining]
+[0:08:44] #43 PASS (10/10) (11.3s) 1.4s | "Exploring diverse landscapes reveals the Earth's i" -> "多様な景観を探索すると、地球の信じられない地理的奇跡が明らかになります。"
+[0:08:44]          [525s / 7200s elapsed, 6675s remaining]
+[0:08:56] #44 PASS (10/10) (11.2s) 1.6s | "Fresh herbs elevate simple dishes into culinary ma" -> "新鮮なハーブは、鮮やかな風味で単純な料理を料理の傑作へと引き上げます。"
+[0:08:56]          [536s / 7200s elapsed, 6664s remaining]
+[0:09:00] session 1: goAway, 50s left
+[0:09:00] session 2: opening
+[0:09:00] session 2: ready
+[0:09:02] session 1: goAway, 50s left
+[0:09:08] #45 PASS (10/10) (11.7s) 3.0s GLOSS✗ Terraform [handover] | "The goal is to someday terraform Mars into a habit" -> "目標は、いつか火星をテラフォーミングし、人類が住める新しい故郷にすることです。"
+[0:09:08]          [548s / 7200s elapsed, 6652s remaining]
+[0:09:19] #46 PASS (10/10) (11.1s) 0.9s | "The forest's intricate ecosystem thrives on the de" -> "森の複雑な生態系は、生と腐敗の微妙なバランスの上に成り立っている。"
+[0:09:19]          [560s / 7200s elapsed, 6640s remaining]
+[0:09:32] #47 PASS (8/10) (11.9s) 0.0s | "Regular exercise boosts energy levels and improves" -> "定期的な運動はエネルギーレベルを上げ、全体的な身体的な健康を改善させます。"
+[0:09:32]          [572s / 7200s elapsed, 6628s remaining]
+[0:09:33] dropped 2 event(s) left over from the previous turn
+[0:10:12] #48 ERROR (39.4s) GLOSS✗ Jenkins | "The team relies on Jenkins to automate their daily" | no response
+[0:10:12]          [613s / 7200s elapsed, 6587s remaining]
+[0:10:24] #49 PASS (10/10) (11.3s) 1.3s | "Ancient ruins whisper tales of forgotten empires a" -> "古代の遺跡は、忘れ去られた帝国や、活気ある持続性のある伝統の物語を囁いています。"
+[0:10:24]          [624s / 7200s elapsed, 6576s remaining]
+[0:10:35] #50 PASS (10/10) (11.0s) 1.0s | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動とバランスの取れた食事は、良好な健康と幸福の基本となります。"
+[0:10:35]          [636s / 7200s elapsed, 6564s remaining]
+[0:10:47] #51 PASS (10/10) (11.2s) 1.4s GLOSS~ GitHub Actions | "Automating our build process with GitHub Actions s" -> "GitHub Actionsでビルドプロセスを自動化したことで、貴重な開発時間を"
+[0:10:47]          [648s / 7200s elapsed, 6552s remaining]
+[0:10:58] #52 PASS (9/10) (10.8s) 1.2s | "Crisp autumn air signals a beautiful transition in" -> "爽やかな秋の空気は、快適な冬の月に美しく変化することを知らせています。"
+[0:10:58]          [659s / 7200s elapsed, 6541s remaining]
+[0:11:10] #53 PASS (9/10) (10.6s) 1.0s | "Each morning, the aroma of coffee gently wakes me " -> "毎朝、コーヒーの香りがいい感じに私を眠りから目覚めさせます。"
+[0:11:10]          [670s / 7200s elapsed, 6530s remaining]
+[0:11:22] #54 PASS (10/10) (11.6s) 1.1s GLOSS✗ Visual Studio Code | "I prefer using Visual Studio Code for its excellen" -> "JavaScriptの開発機能が優れているので、Visual Studio Co"
+[0:11:22]          [682s / 7200s elapsed, 6518s remaining]
+[0:11:32] #55 PASS (10/10) (9.9s) 1.3s | "Exploring the nature of good and right guides our " -> "善と正義の在り方を探ることは、私たちの道徳的な選択の指針となります。"
+[0:11:32]          [693s / 7200s elapsed, 6507s remaining]
+[0:11:45] #56 PASS (10/10) (12.0s) 1.7s | "Software engineering enables the creation of compl" -> "ソフトウェアエンジニアリングによって、私たちのデジタル世界を形作る複雑なテクノロ"
+[0:11:45]          [705s / 7200s elapsed, 6495s remaining]
+[0:11:55] #57 PASS (10/10) (10.1s) 1.0s GLOSS~ IntelliJ | "I prefer using IntelliJ for my Java development pr" -> "Javaの開発プロジェクトではIntelliJを使う方が好きです。"
+[0:11:55]          [716s / 7200s elapsed, 6484s remaining]
+[0:11:56] dropped 2 event(s) left over from the previous turn
+[0:12:07] #58 PASS (10/10) (10.8s) 0.9s | "Freshly baked bread fills the kitchen with its irr" -> "焼きたてのパンの香りが、たまらない心地よさで台所を満たします。"
+[0:12:07]          [727s / 7200s elapsed, 6473s remaining]
+[0:12:20] #59 PASS (10/10) (12.5s) 0.0s | "Strategic investments drive sustainable growth and" -> "戦略的な投資は、持続的な成長を促し、株主価値を最大化します。"
+[0:12:20]          [740s / 7200s elapsed, 6460s remaining]
+[0:12:32] #60 PASS (10/10) (11.3s) 1.0s GLOSS~ PostgreSQL | "We are migrating our data warehousing needs to Pos" -> "堅牢性の高さから、データウェアハウスのニーズをPostgreSQLに移行していま"
+[0:12:32]          [752s / 7200s elapsed, 6448s remaining]
+[0:12:43] #61 PASS (10/10) (11.2s) 1.2s | "Consistent exercise and a healthy diet are key to " -> "継続的な運動と健康的な食事は、最高の身体的コンディションを達成する鍵です。"
+[0:12:43]          [764s / 7200s elapsed, 6436s remaining]
+[0:12:56] #62 PASS (10/10) (12.4s) 1.4s | "Art and music, the soul's expression, evoke deep e" -> "芸術と音楽、魂の表現は深い感情を呼び起こし、無限の創造性を刺激します。"
+[0:12:56]          [777s / 7200s elapsed, 6423s remaining]
+[0:13:08] #63 PASS (10/10) (11.4s) 1.2s GLOSS~ MongoDB | "We chose MongoDB for its flexible schema and scala" -> "新しいプロジェクトでは、スキーマの柔軟性と拡張性の高さから、MongoDBを選び"
+[0:13:08]          [789s / 7200s elapsed, 6411s remaining]
+[0:13:20] #64 PASS (10/10) (11.1s) 1.1s | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動とバランスの取れた食事は、良好な健康と幸福の基本となります。"
+[0:13:20]          [800s / 7200s elapsed, 6400s remaining]
+[0:13:31] #65 PASS (10/10) (10.8s) 1.4s | "Lifelong learning fuels personal growth and opens " -> "生涯学習は個人的な成長を促進し、新しい機会への扉を開きます。"
+[0:13:31]          [812s / 7200s elapsed, 6388s remaining]
+[0:13:43] #66 PASS (10/10) (11.1s) 1.2s GLOSS~ Redis | "We will use Redis to cache frequently accessed use" -> "頻繁にアクセスされるユーザーデータを高速で取得するために、Redisを使ってキャ"
+[0:13:43]          [823s / 7200s elapsed, 6377s remaining]
+[0:13:54] #67 PASS (10/10) (11.2s) 1.1s | "Every morning, I enjoy a quiet cup of coffee befor" -> "毎朝、忙しい仕事の日を始める前に、静かにコーヒーを1杯楽しみます。"
+[0:13:54]          [835s / 7200s elapsed, 6365s remaining]
+[0:14:07] #68 PASS (10/10) (12.1s) 1.4s | "Global leaders convene to address pressing climate" -> "世界のリーダーは、喫緊の課題である気候変動問題と経済的不安定に対応するために集ま"
+[0:14:07]          [848s / 7200s elapsed, 6352s remaining]
+[0:14:18] #69 PASS (10/10) (10.8s) 1.3s GLOSS~ Elasticsearch | "We use Elasticsearch to efficiently index and sear" -> "膨大な量のログデータを効率よくインデックス化し、検索するために、Elastics"
+[0:14:18]          [859s / 7200s elapsed, 6341s remaining]
+[0:14:32] #70 PASS (10/10) (12.7s) 1.7s | "Software engineering leverages technology to build" -> "ソフトウェアエンジニアリングは、技術を利用して、現代の世界のための、革新的で効率"
+[0:14:32]          [872s / 7200s elapsed, 6328s remaining]
+[0:14:45] #71 PASS (10/10) (12.2s) 1.7s | "Exploring diverse landscapes reveals the planet's " -> "多様な景観を探索することで、地球の驚くべき地理的な美しさと文化的な多様性が明らか"
+[0:14:45]          [886s / 7200s elapsed, 6314s remaining]
+[0:14:57] #72 PASS (8/10) (11.7s) 1.4s GLOSS✓ Kafka | "The bureaucratic process felt incredibly Kafkaesqu" -> "官僚的なプロセスは、信じられないほど、Kafka的に感じられました。終わりのない"
+[0:14:57]          [898s / 7200s elapsed, 6302s remaining]
+[0:15:09] #73 PASS (8/10) (11.5s) 1.2s | "Smart investors diversify their portfolios to miti" -> "賢明な投資家は、リスクを感化し、収益を最大化するために、ポートフォリオを多様化し"
+[0:15:09]          [910s / 7200s elapsed, 6290s remaining]
+[0:15:22] #74 PASS (10/10) (11.7s) 1.5s | "Life's intricate dance, guided by nature's laws, f" -> "自然の法則に導かれた、生命の複雑な舞踊は、科学の発見を加速させます。"
+[0:15:22]          [922s / 7200s elapsed, 6278s remaining]
+[0:15:34] #75 PASS (10/10) (11.8s) 1.1s GLOSS~ RabbitMQ | "Our application uses RabbitMQ to reliably queue an" -> "私たちのアプリは、非同期メッセージを確実にキューに入れて処理するためにRabbi"
+[0:15:34]          [934s / 7200s elapsed, 6266s remaining]
+[0:15:45] #76 PASS (10/10) (10.5s) 1.3s | "Art and music together create a powerful symphony " -> "芸術と音楽は、人間の表現の力強い交響曲を共に創り出します。"
+[0:15:45]          [946s / 7200s elapsed, 6254s remaining]
+[0:15:58] #77 PASS (8/10) (12.8s) 1.2s | "Ancient civilizations shaped future societies thro" -> "古代文明は、芸術の革新芸術と哲学の革新を通して、未来の社会を形作りました。"
+[0:15:58]          [959s / 7200s elapsed, 6241s remaining]
+[0:16:10] #78 PASS (8/10) (11.2s) 1.1s GLOSS~ GraphQL | "We are exploring GraphQL for our new project's fle" -> "新しいプロジェクトの柔軟なデータクーリーのニーズのために、GraphQLを検討し"
+[0:16:10]          [970s / 7200s elapsed, 6230s remaining]
+[0:16:21] #79 PASS (10/10) (10.9s) 1.4s | "Lifelong learning unlocks new perspectives and fue" -> "生涯学習は新しい視点を開き、継続的な個人的な成長を促します。"
+[0:16:21]          [982s / 7200s elapsed, 6218s remaining]
+[0:16:32] #80 PASS (9/10) (10.0s) 1.6s | "Autumn leaves gracefully fall as winter's chill be" -> "冬の寒気が落ち着き始める頃、秋の葉が優雅に落ちていきます。"
+[0:16:32]          [992s / 7200s elapsed, 6208s remaining]
+[0:16:43] #81 PASS (10/10) (10.6s) 0.9s GLOSS~ REST API | "Developers often use a REST API to integrate servi" -> "開発者はしばしば REST APIを使って、サービスをシームレスに統合します。"
+[0:16:43]          [1004s / 7200s elapsed, 6196s remaining]
+[0:16:55] #82 PASS (9/10) (11.8s) 1.3s | "Global leaders convene to address escalating clima" -> "世界のリーダーは、深刻化する気候変動の影響と経済的不安定に対応するために集まりま"
+[0:16:55]          [1016s / 7200s elapsed, 6184s remaining]
+[0:17:07] #83 PASS (10/10) (11.2s) 0.4s | "Ethical philosophy explores the principles that gu" -> "倫理哲学は、私たちの道徳的な選択を指針する原則を探ります。"
+[0:17:07]          [1028s / 7200s elapsed, 6172s remaining]
+[0:17:19] #84 PASS (10/10) (11.8s) 0.6s GLOSS~ WebSocket | "The real-time chat application leverages WebSocket" -> "リアルタイムチャットアプリは、即時的なメッセージ配信のために、WebSocket"
+[0:17:19]          [1040s / 7200s elapsed, 6160s remaining]
+[0:17:31] #85 PASS (10/10) (11.1s) 1.5s | "Exploring diverse landscapes reveals the planet's " -> "多様な景観を探索することで、地球の広大な地理的な驚きが明らかになります。"
+[0:17:31]          [1052s / 7200s elapsed, 6148s remaining]
+[0:17:43] #86 PASS (10/10) (11.2s) 1.7s | "Aromatic spices transform simple ingredients into " -> "香りの高いスパイスは、単純な材料を料理の傑作に変えます。"
+[0:17:43]          [1063s / 7200s elapsed, 6137s remaining]
+[0:17:55] #87 PASS (10/10) (11.3s) 1.3s GLOSS~ OAuth | "Developers often use OAuth to securely grant third" -> "開発者はしばしば OAuthを使って、ユーザーデータへのサードパーティのアクセス"
+[0:17:55]          [1075s / 7200s elapsed, 6125s remaining]
+[0:18:00] session 2: goAway, 50s left
+[0:18:00] session 3: opening
+[0:18:00] session 3: ready
+[0:18:08] #88 PASS (10/10) (12.5s) 3.4s [handover] | "Nature's intricate design reveals the elegant laws" -> "自然の複雑な設計は、あらゆる生き物の中に美しい科学の法則を明らかに示しています。"
+[0:18:08]          [1088s / 7200s elapsed, 6112s remaining]
+[0:18:19] #89 PASS (10/10) (11.0s) 1.0s | "Regular exercise strengthens the body and sharpens" -> "定期的な運動は、体を強化し、頭を研ぎ澄ませ、最高のパフォーマンスを発揮できるよう"
+[0:18:19]          [1100s / 7200s elapsed, 6100s remaining]
+[0:18:30] #90 PASS (10/10) (10.8s) 0.8s GLOSS✓ JWT | "The application securely authenticates users using" -> "アプリケーションはJWTを使ってユーザーを安全に認証します。"
+[0:18:30]          [1111s / 7200s elapsed, 6089s remaining]
+[0:19:06] #91 PASS (10/10) (35.5s) SLOW(25.0s) | "Ancient civilizations shaped modern society throug" -> "古代の文明は、永続する文化的な伝統と歴史的な革新を通して現代の社会を形作りました"
+[0:19:06]          [1147s / 7200s elapsed, 6053s remaining]
+[0:19:18] #92 FAIL (3/10) (11.0s) 1.8s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動と健康を維持することは" | The Japanese translation is incomplete and omits the phrase "a balanced diet" and the predicate "are crucial for maintaining good health".
+[0:19:18]          [1158s / 7200s elapsed, 6042s remaining]
+[0:19:29] #93 PASS (10/10) (10.7s) 0.8s GLOSS~ SSL | "Ensuring an SSL certificate is vital for secure on" -> "SSL証明書を確保することは、オンライン取引の安全を守る上で不可欠です"
+[0:19:29]          [1170s / 7200s elapsed, 6030s remaining]
+[0:19:41] #94 PASS (10/10) (11.0s) 1.3s | "Autumn leaves paint the landscape in vibrant hues " -> "秋の紅葉は、冬の静かな雪が降る前に、風景を鮮やかな色に染めます。"
+[0:19:41]          [1181s / 7200s elapsed, 6019s remaining]
+[0:19:52] #95 PASS (8/10) (10.9s) 0.8s | "Each morning, the coffee brews, signaling the star" -> "毎朝、コーヒーが淹れられます。また忙しい一日の始まりを告げて。"
+[0:19:52]          [1193s / 7200s elapsed, 6007s remaining]
+[0:20:04] #96 PASS (8/10) (11.1s) 0.9s GLOSS~ DNS | "The DNS server maps domain names to IP addresses f" -> "DNSサーバーは、ドメイン名をIPアドレスに返換し、インターネットのナビゲーショ"
+[0:20:04]          [1204s / 7200s elapsed, 5996s remaining]
+[0:20:15] #97 PASS (9/10) (10.5s) 1.5s | "Ethical philosophies guide our moral compass, shap" -> "倫理哲学は、私たちの道徳的な指針となり、公平で良いものを形作ります。"
+[0:20:15]          [1215s / 7200s elapsed, 5985s remaining]
+[0:20:28] #98 PASS (9/10) (12.6s) 1.9s | "Software engineering enables building complex tech" -> "ソフトウェアエンジニアは、規律ある設計と開発を通して、複雑な技術的解決策を構築す"
+[0:20:28]          [1228s / 7200s elapsed, 5972s remaining]
+[0:20:39] #99 PASS (10/10) (11.2s) 1.9s GLOSS✗ CDN | "Content delivery networks help websites load much " -> "コンテンツデリバリーネットワークは、世界中のユーザーに対し、ウェブサイトの読み込"
+[0:20:39]          [1240s / 7200s elapsed, 5960s remaining]
+[0:20:51] #100 PASS (10/10) (10.9s) 1.2s | "Simmering the onions until deeply caramelized unlo" -> "玉ねぎを深い飴色になるまで煮込むと、その甘く豊かな味わいが引き出されます。"
+[0:20:51]          [1251s / 7200s elapsed, 5949s remaining]
+[0:21:02] #101 PASS (10/10) (11.1s) 1.2s | "Investing wisely in diverse portfolios can secure " -> "多様なポートフォリオに賢く投資することは、長期的な財務的成長を確保することができ"
+[0:21:02]          [1263s / 7200s elapsed, 5937s remaining]
+[0:21:14] #102 PASS (10/10) (11.0s) 1.2s GLOSS✓ load balancer | "The load balancer distributes incoming traffic to " -> "ロードバランサーは、サーバーの最適なパフォーマンスを確保するために、流入するトラ"
+[0:21:14]          [1274s / 7200s elapsed, 5926s remaining]
+[0:21:26] #103 PASS (10/10) (11.4s) 1.2s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動とバランスの取れた食事は、最高の肉体的コンディションを維持するのに不"
+[0:21:26]          [1286s / 7200s elapsed, 5914s remaining]
+[0:21:38] #104 PASS (9/10) (11.6s) 0.9s | "Art and music unite, painting emotions and composi" -> "芸術と音楽が融合: 感情を描き、鮮やかで共鳴する物語を作る。"
+[0:21:38]          [1298s / 7200s elapsed, 5902s remaining]
+[0:21:50] #105 PASS (9/10) (11.9s) 1.5s GLOSS✓ microservices | "The team architected the platform using microservi" -> "チームはスケーラビリティと柔軟性を高めるために、マイクロサービス構成でプラットフ"
+[0:21:50]          [1311s / 7200s elapsed, 5889s remaining]
+[0:22:02] #106 PASS (10/10) (11.4s) 1.0s | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動とバランスの取れた食事は、良好な健康と病気の予防の基礎となります。"
+[0:22:02]          [1323s / 7200s elapsed, 5877s remaining]
+[0:22:15] #107 PASS (10/10) (11.8s) 2.3s | "Lifelong learning is essential for navigating our " -> "生涯学習は、絶えず変化し続ける世界の中で知恵と適応力をもって進むために不可欠です"
+[0:22:15]          [1335s / 7200s elapsed, 5865s remaining]
+[0:22:28] #108 PASS (10/10) (12.8s) 2.2s GLOSS✓ serverless | "Developers appreciate serverless architectures for" -> "開発者は、デプロイを簡略化し、運用オーバーヘッドを削減するために、サーバーレスア"
+[0:22:28]          [1349s / 7200s elapsed, 5851s remaining]
+[0:22:40] #109 PASS (10/10) (11.6s) 2.1s | "Mornings often begin with coffee, a quiet breakfas" -> "朝はコーヒー、静かな朝ごはん、そして今日一日の準備で始まることが多いですね。"
+[0:22:40]          [1361s / 7200s elapsed, 5839s remaining]
+[0:22:52] #110 PASS (10/10) (11.4s) 1.5s | "Global leaders discuss urgent climate action amids" -> "環境問題の懸念が高まる中、世界のリーダーは緊急の気候変動対策について議論していま"
+[0:22:52]          [1373s / 7200s elapsed, 5827s remaining]
+[0:23:04] #111 PASS (10/10) (11.2s) 1.0s GLOSS~ CI/CD | "Automating deployments with CI/CD is crucial for m" -> "CI/CDでデプロイを自動化することは、現代のソフトウェア開発に不可欠です。"
+[0:23:04]          [1384s / 7200s elapsed, 5816s remaining]
+[0:23:17] #112 PASS (9/10) (12.8s) 1.3s | "Software engineering principles guide the creation" -> "ソフトウェアエンジニアリングの原則は、堅牢でスケーラブルな技術的解決策の創造に役"
+[0:23:17]          [1398s / 7200s elapsed, 5802s remaining]
+[0:23:30] #113 PASS (10/10) (12.1s) 1.5s | "Exploring diverse landscapes reveals Earth's capti" -> "多様な風景を探索すると、地球の魅力的な地理的美しさと文化的な豊かさが明らかになり"
+[0:23:30]          [1410s / 7200s elapsed, 5790s remaining]
+[0:23:43] #114 FAIL (0/10) (12.5s) 2.3s GLOSS✗ DevOps | "DevOps practices streamline software delivery and " -> "事業" | The Japanese translation "事業" is a single word meaning "business" and completely fails to convey the meaning of the original English sentence.
+[0:23:43]          [1423s / 7200s elapsed, 5777s remaining]
+[0:23:54] #115 PASS (10/10) (11.1s) 1.2s | "Strategic financial planning drives sustainable bu" -> "戦略的な財務計画は、持続可能な事業成長と収益性をもたらします。"
+[0:23:54]          [1435s / 7200s elapsed, 5765s remaining]
+[0:24:06] #116 PASS (10/10) (11.3s) 1.9s | "Observing nature's intricate patterns reveals prof" -> "自然の複雑な模様を観察すると、深い科学的原則が働いていることがわかります。"
+[0:24:06]          [1446s / 7200s elapsed, 5754s remaining]
+[0:24:17] #117 PASS (9/10) (10.6s) 1.0s GLOSS~ SRE | "Our SRE team ensures our services remain highly av" -> "SREチームは、私たちのサービスの可用性とパフォーマんスを高度に維持します。"
+[0:24:17]          [1458s / 7200s elapsed, 5742s remaining]
+[0:24:28] #118 PASS (10/10) (10.6s) 0.7s | "Art and music weave together to stir the soul and " -> "芸術と音楽は織り交ざり、魂を揺さぶり、新たな観点をもたらします。"
+[0:24:28]          [1469s / 7200s elapsed, 5731s remaining]
+[0:24:41] #119 PASS (10/10) (12.0s) 1.7s | "Ancient ruins whisper stories of forgotten civiliz" -> "古代の遺跡は、忘れ去られた文明の物語を囁き、現代世界の綴れ織りを形作ります。"
+[0:24:41]          [1481s / 7200s elapsed, 5719s remaining]
+[0:24:52] #120 PASS (10/10) (10.5s) 0.8s GLOSS✓ Agile | "The team adopted an Agile approach for faster deve" -> "チームは開発サイクルを速くするために、Agileな手法を取り入れました。"
+[0:24:52]          [1492s / 7200s elapsed, 5708s remaining]
+[0:25:03] #121 PASS (10/10) (11.3s) 0.3s | "Lifelong learning fuels curiosity and opens doors " -> "生涯学習は好奇心を掻き立て、果てない機会への扉を開きます。"
+[0:25:03]          [1504s / 7200s elapsed, 5696s remaining]
+[0:25:04] dropped 2 event(s) left over from the previous turn
+[0:25:14] #122 PASS (10/10) (9.8s) 1.2s | "Autumn leaves fall in a vibrant dance as winter's " -> "秋の紅葉は、冬の寒さが近づく中、鮮やかな踊りのように舞い落ちます。"
+[0:25:14]          [1514s / 7200s elapsed, 5686s remaining]
+[0:25:25] #123 PASS (10/10) (10.8s) 1.1s GLOSS✓ Scrum | "Our team uses Scrum to deliver agile software deve" -> "私たちのチームはScrumを使って、2週間のスプリントでAgileなソフトウェア"
+[0:25:25]          [1526s / 7200s elapsed, 5674s remaining]
+[0:25:37] #124 PASS (10/10) (11.4s) 1.2s | "Global leaders discuss climate change solutions am" -> "環境問題の懸念が高まる中、世界のリーダーは気候変動の解決策について議論しています"
+[0:25:37]          [1538s / 7200s elapsed, 5662s remaining]
+[0:25:48] #125 PASS (10/10) (10.6s) 1.4s | "Ethics explores right action, guiding us toward a " -> "倫理は正しい行為を探求し、道徳的な目的を持った生活へと導きます。"
+[0:25:48]          [1549s / 7200s elapsed, 5651s remaining]
+[0:25:59] #126 PASS (10/10) (10.7s) 1.8s GLOSS✓ Kanban | "Our team uses Kanban to visualize workflow and imp" -> "私たちのチームはKanbanを使ってワークフローを可視化し、タスクの完了率を向上"
+[0:25:59]          [1560s / 7200s elapsed, 5640s remaining]
+[0:26:11] #127 PASS (10/10) (11.1s) 1.3s | "Exploring diverse landscapes reveals the Earth's i" -> "多様な風景を探索すると、地球の驚くべき地理的美しさが明らかになります。"
+[0:26:11]          [1572s / 7200s elapsed, 5628s remaining]
+[0:26:22] #128 PASS (10/10) (10.6s) 1.1s | "Aromatic herbs infuse the simmering stew with rich" -> "芳香性のハーブは、煮込まれているシチューに豊かで心安らぐ風味を吹き込みます。"
+[0:26:22]          [1583s / 7200s elapsed, 5617s remaining]
+[0:26:32] #129 PASS (10/10) (9.3s) 0.8s GLOSS✗ sprint | "We will sprint to the finish line to beat the comp" -> "競争相手に勝つために、最後まで全力で走ります。"
+[0:26:32]          [1592s / 7200s elapsed, 5608s remaining]
+[0:26:43] #130 PASS (10/10) (10.9s) 1.7s | "Studying nature reveals the intricate science behi" -> "自然を研究すると、生命の驚くべき複雑さの背後にある複雑な科学が明らかになります。"
+[0:26:43]          [1604s / 7200s elapsed, 5596s remaining]
+[0:26:55] #131 PASS (10/10) (11.1s) 1.3s | "Regular exercise builds strength and improves over" -> "定期的な運動は体力を増強し、健康な生活のために全体的な幸福を向上させます。"
+[0:26:55]          [1615s / 7200s elapsed, 5585s remaining]
+[0:27:00] session 3: goAway, 50s left
+[0:27:00] session 4: opening
+[0:27:00] session 4: ready
+[0:27:07] #132 PASS (10/10) (11.7s) 3.2s GLOSS✓ backlog [handover] | "We need to clear the backlog of customer requests " -> "四半期末までに、顧客要求のバックログを解消しなければなりません。"
+[0:27:07]          [1628s / 7200s elapsed, 5572s remaining]
+[0:27:18] #133 PASS (10/10) (10.4s) 1.0s | "Ancient ruins whisper stories of civilizations sha" -> "古代遺跡は、現代の私たちの世界を形作った文明の物語を囁きます。"
+[0:27:18]          [1639s / 7200s elapsed, 5561s remaining]
+[0:27:31] #134 PASS (10/10) (12.3s) 2.5s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動とバランスの取れた食事は、健康を維持し、病気を予防するために極めて重"
+[0:27:31]          [1651s / 7200s elapsed, 5549s remaining]
+[0:27:42] #135 PASS (10/10) (10.2s) 1.8s GLOSS✗ React | "I will React to the changes in the user interface " -> "ユーザーインターフェースの変更には、情熱を持って対応します。"
+[0:27:42]          [1662s / 7200s elapsed, 5538s remaining]
+[0:27:54] #136 PASS (10/10) (11.6s) 1.2s | "Autumn leaves paint the landscape in vibrant hues " -> "紅葉は、冬の静かな眠りが訪れる前に、風景を鮮やかな色で彩ります。"
+[0:27:54]          [1674s / 7200s elapsed, 5526s remaining]
+[0:28:05] #137 PASS (10/10) (10.9s) 1.1s | "Every morning, I brew coffee, read the news, and t" -> "毎朝、コーヒーを淹れ、ニュースを読み、それから仕事を始めます。"
+[0:28:05]          [1685s / 7200s elapsed, 5515s remaining]
+[0:28:15] #138 PASS (10/10) (9.6s) 0.9s GLOSS✗ Angular | "The architect considered the angular design of the" -> "建築家は、新しい建物の角ばったデザインを検討しました。"
+[0:28:15]          [1696s / 7200s elapsed, 5504s remaining]
+[0:28:26] #139 PASS (10/10) (10.8s) 1.1s | "Ethical philosophy explores how to live a good lif" -> "倫理哲学は、どのように良い人生を送り、公正な決定を下すかを探求します。"
+[0:28:26]          [1707s / 7200s elapsed, 5493s remaining]
+[0:28:40] #140 PASS (10/10) (11.7s) 1.1s | "Software engineering enables innovation, building " -> "ソフトウェアエンジニアリングはイノベーションを可能にし、優雅なコードで複雑なシス"
+[0:28:40]          [1720s / 7200s elapsed, 5480s remaining]
+[0:28:50] #141 PASS (10/10) (9.8s) 2.0s GLOSS✓ Vue.js | "I'm learning to build modern web interfaces using " -> "Vue.jsを使って、現代的なウェブインターフェースの構築方法を学んでいます。"
+[0:28:50]          [1730s / 7200s elapsed, 5470s remaining]
+[0:29:01] #142 PASS (10/10) (10.2s) 1.5s | "Sizzling garlic and onions filled the kitchen with" -> "ジュージューと音を立てるニンニクと玉ねぎが、キッチンをたまらない香りで満たしまし"
+[0:29:01]          [1741s / 7200s elapsed, 5459s remaining]
+[0:29:13] #143 PASS (10/10) (11.5s) 1.4s | "Strategic financial planning drives sustainable bu" -> "戦略的な財務計画は、持続可能なビジネス成長と投資家の信頼を促進します。"
+[0:29:13]          [1753s / 7200s elapsed, 5447s remaining]
+[0:29:23] #144 PASS (10/10) (9.9s) 1.7s GLOSS✓ Next.js | "I'm learning to build modern web applications with" -> "Next.jsを使って、現代的なウェブアプリケーションの構築方法を学んでいます。"
+[0:29:23]          [1763s / 7200s elapsed, 5437s remaining]
+[0:29:35] #145 FAIL (4/10) (11.5s) 1.2s | "Consistent exercise and a balanced diet are key to" -> "継続的な運動とバランスの取れた食事は、最適な健康と体力異常の鍵です。" | The Japanese translation incorrectly translates "fitness" as "体力異常" (abnormal physical strength/condition) instead of "体力" (physical strength/fitness).
+[0:29:35]          [1775s / 7200s elapsed, 5425s remaining]
+[0:29:47] #146 PASS (10/10) (11.3s) 1.3s | "Art and music, intertwined, paint vibrant emotions" -> "芸術と音楽は絡み合い、私たちの魂のキャンバスに鮮やかな感情を描きます。"
+[0:29:47]          [1787s / 7200s elapsed, 5413s remaining]
+[0:29:59] #147 PASS (10/10) (12.0s) 1.4s GLOSS~ Node.js | "Developers frequently use Node.js for building fas" -> "開発者は、高速でスケーラブルなサーバー側のアプリケーションを構築するために、No"
+[0:29:59]          [1800s / 7200s elapsed, 5400s remaining]
+[0:30:12] #148 PASS (10/10) (11.8s) 1.2s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動とバランスの取れた食事は、健康を維持し、病気を予防するために極めて重"
+[0:30:12]          [1812s / 7200s elapsed, 5388s remaining]
+[0:30:23] #149 PASS (10/10) (10.8s) 0.7s | "Lifelong learning fuels personal growth and opens " -> "生涯学習は自己成長を促し、新しい機会の扉を開きます。"
+[0:30:23]          [1823s / 7200s elapsed, 5377s remaining]
+[0:30:24] dropped 2 event(s) left over from the previous turn
+[0:30:35] #150 PASS (10/10) (10.8s) 0.7s GLOSS✓ TypeScript | "Learning TypeScript will greatly enhance your Java" -> "TypeScriptを学ぶことで、JavaScript開発経験が大幅に向上します"
+[0:30:35]          [1835s / 7200s elapsed, 5365s remaining]
+[0:30:46] #151 PASS (10/10) (11.3s) 1.3s | "Waking up early, I always start my day with a cup " -> "早起きして、いつもコーヒーを1杯、そしてニュースをさっと確認して1日を始めます。"
+[0:30:46]          [1847s / 7200s elapsed, 5353s remaining]
+[0:30:59] #152 PASS (10/10) (12.3s) 1.9s | "Global leaders convene today to address escalating" -> "世界の指導者たちは本日、エスカレートする気候変動懸念に対処し、結束した解決策を模"
+[0:30:59]          [1860s / 7200s elapsed, 5340s remaining]
+[0:31:11] #153 PASS (10/10) (11.1s) 2.1s GLOSS✓ Python | "I'm learning to code in Python, a versatile and po" -> "多用途で人気のあるプログラミング言語である、Pythonのコーディングを学んでい"
+[0:31:11]          [1871s / 7200s elapsed, 5329s remaining]
+[0:31:23] #154 PASS (10/10) (11.9s) 1.6s | "Software engineering drives innovation, building t" -> "ソフトウェアエンジニアリングは、イノベーションを促進し、現代の私たちの世界を形作"
+[0:31:23]          [1884s / 7200s elapsed, 5316s remaining]
+[0:31:35] #155 PASS (10/10) (11.3s) 1.2s | "Exploring diverse landscapes reveals the interconn" -> "多様な風景を探索すると、地球の地理の相互関連性が明らかになります。"
+[0:31:35]          [1895s / 7200s elapsed, 5305s remaining]
+[0:31:46] #156 PASS (10/10) (10.3s) 1.2s GLOSS✓ Golang | "I'm learning Golang to build efficient backend ser" -> "プロジェクトの効率的なバックエンドサービスを構築するために、Goを学んでいます。"
+[0:31:46]          [1906s / 7200s elapsed, 5294s remaining]
+[0:31:57] #157 PASS (10/10) (11.1s) 1.1s | "Effective financial management drives sustainable " -> "積極的な財務管理は、持続可能なビジネス成長と収益性を促進します。"
+[0:31:57]          [1918s / 7200s elapsed, 5282s remaining]
+[0:32:09] #158 PASS (9/10) (11.5s) 1.5s | "Nature's intricate design reveals the elegant prin" -> "自然の複雑なデザインは、私たちの身の回りの到る所で動いている科学の優雅な原理を明"
+[0:32:09]          [1930s / 7200s elapsed, 5270s remaining]
+[0:32:20] #159 PASS (10/10) (10.1s) 0.1s GLOSS✓ Rust | "The programmer chose Rust for its safety and perfo" -> "プログラマーは、安全性とパフォーマンスのためにRustを選びました。"
+[0:32:20]          [1940s / 7200s elapsed, 5260s remaining]
+[0:32:31] #160 PASS (10/10) (10.4s) 1.6s | "Art and music together create a harmonious dialogu" -> "芸術と音楽は共に、魂を豊かにする調和した対話を生み出します。"
+[0:32:31]          [1951s / 7200s elapsed, 5249s remaining]
+[0:32:42] #161 PASS (10/10) (11.1s) 1.1s | "Ancient civilizations laid the groundwork for mode" -> "古代文明は、イノベーションと芸術を通して現代社会の基盤を築きました。"
+[0:32:42]          [1963s / 7200s elapsed, 5237s remaining]
+[0:32:52] #162 PASS (10/10) (9.5s) 0.7s GLOSS✗ Swift | "The swift movement of the hummingbird impressed ev" -> "ハチドリの素早い動きに、見ていた皆が感銘を受けました。"
+[0:32:52]          [1973s / 7200s elapsed, 5227s remaining]
+[0:32:53] dropped 2 event(s) left over from the previous turn
+[0:33:05] #163 PASS (10/10) (11.5s) 0.9s | "Continuous learning fuels personal growth and unlo" -> "継続的な学習は自己成長の燃料となり、成功への無限の機会を開きます。"
+[0:33:05]          [1985s / 7200s elapsed, 5215s remaining]
+[0:33:15] #164 PASS (9/10) (9.8s) 0.8s | "Crisp autumn air heralds the coming of winter's sn" -> "きりっとした秋の空気が、冬の雪の抱擁の訪れを告げます。"
+[0:33:15]          [1995s / 7200s elapsed, 5205s remaining]
+[0:33:16] dropped 2 event(s) left over from the previous turn
+[0:33:26] #165 PASS (10/10) (10.5s) 1.2s GLOSS✓ Kotlin | "I am learning Kotlin to develop modern Android app" -> "現代的なAndroidアプリケーションを効率的に開発するために、Kotlinを学"
+[0:33:26]          [2007s / 7200s elapsed, 5193s remaining]
+[0:33:38] #166 PASS (10/10) (11.7s) 1.4s | "Global leaders gather to address escalating climat" -> "世界の指導者たちは、激化する気候変動の影響と経済不安に対処するために集まります。"
+[0:33:38]          [2019s / 7200s elapsed, 5181s remaining]
+[0:33:51] #167 PASS (10/10) (12.5s) 3.0s | "Exploring moral principles helps us understand our" -> "道徳原理を探索すると、自分自身や他者に対する責任を理解する助けになります。"
+[0:33:51]          [2032s / 7200s elapsed, 5168s remaining]
+[0:34:02] #168 PASS (10/10) (10.2s) 0.6s GLOSS✗ Flutter | "The butterfly's vibrant wings began to flutter in " -> "蝶の鮮やかな羽が、暖かい春の風に揺れ始めました。"
+[0:34:02]          [2043s / 7200s elapsed, 5157s remaining]
+[0:34:03] dropped 2 event(s) left over from the previous turn
+[0:34:14] #169 PASS (10/10) (11.5s) 2.9s | "Exploring new landscapes reveals the world's stunn" -> "新しい風景を探索すると、世界の驚くべき地理的多様性が明らかになります。"
+[0:34:14]          [2055s / 7200s elapsed, 5145s remaining]
+[0:34:25] #170 PASS (10/10) (10.5s) 1.6s | "Simmering slowly, a rich stew filled the kitchen w" -> "ゆっくりと煮込まれた、具だくさんのシチューが、心地よい香りでキッチンを満たしまし"
+[0:34:25]          [2066s / 7200s elapsed, 5134s remaining]
+[0:34:36] #171 PASS (10/10) (10.1s) 1.6s GLOSS✗ Dart | "The dart landed squarely in the bullseye, earning " -> "ダーツがまっすぐ的の真ん中に刺さり、勝利のポイントを獲得しました。"
+[0:34:36]          [2076s / 7200s elapsed, 5124s remaining]
+[0:34:47] #172 PASS (10/10) (10.9s) 1.2s | "Exploring the universe reveals nature's intricate " -> "宇宙を探索すると、自然の複雑なデザインと科学的な驚異が明らかになります。"
+[0:34:47]          [2088s / 7200s elapsed, 5112s remaining]
+[0:34:59] #173 PASS (10/10) (11.2s) 2.0s | "Regular exercise boosts energy and improves overal" -> "定期的な運動は、エネルギーを高め、より健康的な人生のために全体的な幸福を向上させ"
+[0:34:59]          [2099s / 7200s elapsed, 5101s remaining]
+[0:35:10] #174 PASS (10/10) (10.4s) 1.3s GLOSS✓ machine learning | "Machine learning algorithms help us discover patte" -> "機械学習アルゴリズムは、膨大なデータセットの中のパターンを発見するのに役立ちます"
+[0:35:10]          [2110s / 7200s elapsed, 5090s remaining]
+[0:35:21] #175 PASS (10/10) (11.1s) 1.7s | "Ancient Roman roads facilitated trade and spread c" -> "古代ローマの道路は、広大な帝国全体で貿易を促進し、文化を広めました。"
+[0:35:21]          [2122s / 7200s elapsed, 5078s remaining]
+[0:35:32] #176 PASS (10/10) (10.5s) 0.9s | "Regular exercise and a balanced diet are key to ma" -> "定期的な運動とバランスの取れた食事は、健康を維持する鍵です。"
+[0:35:32]          [2133s / 7200s elapsed, 5067s remaining]
+[0:35:45] #177 PASS (10/10) (11.8s) 1.0s GLOSS✓ deep learning | "Deep learning algorithms are revolutionizing image" -> "深層学習アルゴリズムは、画像認識や自然言語処理に変革をもたらしています。"
+[0:35:45]          [2145s / 7200s elapsed, 5055s remaining]
+[0:35:56] #178 PASS (9/10) (10.6s) 0.0s | "Crisp autumn air brings vibrant leaves and shorter" -> "きりっとした秋の空気が、鮮やかな葉と短い日々をもたらします。"
+[0:35:56]          [2156s / 7200s elapsed, 5044s remaining]
+[0:36:00] session 4: goAway, 50s left
+[0:36:00] session 5: opening
+[0:36:00] session 5: ready
+[0:36:07] #179 PASS (9/10) (10.9s) 2.2s [handover] | "Each morning, the alarm blares, signaling the star" -> "毎朝、アラームが鳴り響く。それはまた新しい忙しい一日の始まりを示している。"
+[0:36:07]          [2168s / 7200s elapsed, 5032s remaining]
+[0:36:19] #180 PASS (10/10) (11.0s) 1.4s GLOSS✓ neural network | "The scientist explained how the neural network lea" -> "科学者は、ニューラルネットワークがデータの中のパターンをどのように学習して認識す"
+[0:36:19]          [2179s / 7200s elapsed, 5021s remaining]
+[0:36:30] #181 PASS (9/10) (11.2s) 1.9s | "Ethical dilemmas challenge us to define what is ri" -> "倫理的なジレンマは、複雑な状況において、何が正しく、何が良いのかを定義することに"
+[0:36:30]          [2191s / 7200s elapsed, 5009s remaining]
+[0:36:43] #182 PASS (10/10) (11.8s) 2.0s | "Agile methodologies empower software engineers to " -> "Agile手法は、ソフトウェアエンジニアが革新的な解決策を効率的に提供できるよう"
+[0:36:43]          [2203s / 7200s elapsed, 4997s remaining]
+[0:36:54] #183 PASS (9/10) (10.9s) 2.2s GLOSS✗ transformer | "The new electric transformer hummed softly, poweri" -> "新しい電気変圧器が、静かにうなっている。地域全体に電力を供給しているのだ。"
+[0:36:54]          [2214s / 7200s elapsed, 4986s remaining]
+[0:37:04] #184 PASS (10/10) (10.1s) 0.8s | "The aroma of garlic and onions sautéing filled the" -> "ニンニクと玉ねぎを炒める香りが、キッチンを温かさで満たしました。"
+[0:37:04]          [2225s / 7200s elapsed, 4975s remaining]
+[0:37:18] #185 PASS (10/10) (12.5s) 1.2s | "Diversification is a key strategy to mitigate risk" -> "分散投資は、金融投資においてリスクを軽減し、収益を最適化するための重要な戦略です"
+[0:37:18]          [2238s / 7200s elapsed, 4962s remaining]
+[0:37:28] #186 PASS (10/10) (10.2s) 0.8s GLOSS✓ fine-tuning | "The data scientists are fine-tuning the model for " -> "データサイエンジニアが、パフォーマンス向上のためにモデルのファインチューニングを"
+[0:37:28]          [2249s / 7200s elapsed, 4951s remaining]
+[0:37:40] #187 PASS (10/10) (11.0s) 1.6s | "Regular exercise builds strength and endurance for" -> "定期的な運動は、より活動的で健康な生活のための体力と持久力を高めます。"
+[0:37:40]          [2260s / 7200s elapsed, 4940s remaining]
+[0:37:51] #188 PASS (10/10) (10.4s) 1.1s | "Art and music together stir the soul with profound" -> "芸術と音楽は、あわさって、深く響き渡る感情で魂を揺さぶります。"
+[0:37:51]          [2271s / 7200s elapsed, 4929s remaining]
+[0:38:02] #189 PASS (10/10) (10.7s) 1.6s GLOSS✓ embedding | "The AI model uses a word embedding to understand t" -> "AIモデルは、言葉のニュアンスを理解するためにエンベディングを使用します。"
+[0:38:02]          [2282s / 7200s elapsed, 4918s remaining]
+[0:38:14] #190 PASS (10/10) (11.3s) 1.3s | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動とバランスの取れた食事は、健康と病気の予防の基本です。"
+[0:38:14]          [2294s / 7200s elapsed, 4906s remaining]
+[0:38:25] #191 PASS (10/10) (10.8s) 0.7s | "Lifelong learning fuels personal growth and opens " -> "生涯学習は、個人の成長を促し、無限の可能性への扉を開きます。"
+[0:38:25]          [2305s / 7200s elapsed, 4895s remaining]
+[0:38:36] #192 PASS (10/10) (10.5s) 1.1s GLOSS✓ RAG | "The new RAG system significantly improved our ques" -> "新しいRAGシステムが、私たちの質問回答の精度を大幅に向上させました。"
+[0:38:36]          [2316s / 7200s elapsed, 4884s remaining]
+[0:38:47] #193 PASS (10/10) (10.4s) 0.7s | "Every morning, I brew coffee, read the news, and p" -> "毎朝、コーヒーを淹れ、新聞を読み、一日の計画を立てます"
+[0:38:47]          [2327s / 7200s elapsed, 4873s remaining]
+[0:38:59] #194 PASS (10/10) (11.2s) 1.1s | "Global leaders convene for urgent climate talks am" -> "環境懸念が高まる中、世界の指導者たちが緊急の気候対談に集まっています。"
+[0:38:59]          [2339s / 7200s elapsed, 4861s remaining]
+[0:39:09] #195 PASS (10/10) (10.3s) 1.4s GLOSS~ LLM | "The LLM quickly generated a coherent story based o" -> "そのLLMは、私の指示に基づいて筋道の通った物語をすばやく生成してくれました。"
+[0:39:09]          [2350s / 7200s elapsed, 4850s remaining]
+[0:39:22] #196 PASS (10/10) (12.1s) 1.4s | "Software engineering drives innovation, building t" -> "ソフトウェアエンジニアは、革新を推進し、デジタル世界を動かす複雑なシステムを構築"
+[0:39:22]          [2362s / 7200s elapsed, 4838s remaining]
+[0:39:35] #197 PASS (10/10) (12.6s) 1.5s | "Exploring ancient ruins reveals fascinating storie" -> "古代の遺跡を探索すると、過去の文明とその地理的な影響に関する興味深い物語が明らか"
+[0:39:35]          [2376s / 7200s elapsed, 4824s remaining]
+[0:39:46] #198 PASS (10/10) (10.9s) 1.9s GLOSS~ GPT | "The GPT's impressive writing capabilities are tran" -> "GPTの印象的な文章能力は、コンテンツ作成を変革しています。"
+[0:39:46]          [2387s / 7200s elapsed, 4813s remaining]
+[0:39:59] #199 PASS (10/10) (11.9s) 1.5s | "Successful businesses strategically manage their f" -> "成功している企業は、持続的な成長と収益性のために、戦略的に財務を管理しています。"
+[0:39:59]          [2399s / 7200s elapsed, 4801s remaining]
+[0:40:10] #200 PASS (10/10) (11.1s) 1.3s | "Exploring the vastness of space reveals the intric" -> "宇宙の広大さを探索すると、宇宙の現象の複雑な美しさが明らかになります。"
+[0:40:10]          [2411s / 7200s elapsed, 4789s remaining]
+[0:40:21] #201 PASS (10/10) (10.0s) 1.3s GLOSS✓ Claude | "I asked Claude to help me brainstorm ideas for my " -> "私はClaudeに、新しいプロジェクトのアイデア出しを手伝ってもらうよう頼みまし"
+[0:40:21]          [2422s / 7200s elapsed, 4778s remaining]
+[0:40:34] #202 PASS (9/10) (12.0s) 2.6s | "Art and music weave a tapestry of human emotion, e" -> "芸術と音楽は、人間の感情の織物を織りなします。一筆、一音が不可欠な糸です。"
+[0:40:34]          [2434s / 7200s elapsed, 4766s remaining]
+[0:40:44] #203 PASS (10/10) (10.3s) 1.0s | "Ancient ruins whisper stories of civilizations tha" -> "古代の遺跡は、現代の世界を形作った文明の物語を囁きます。"
+[0:40:44]          [2445s / 7200s elapsed, 4755s remaining]
+[0:40:55] #204 PASS (10/10) (10.6s) 1.2s GLOSS~ ChatGPT | "I used ChatGPT to help brainstorm ideas for my nex" -> "私は次のプロジェクトのアイデア出しのために、ChatGPTを使いました。"
+[0:40:55]          [2456s / 7200s elapsed, 4744s remaining]
+[0:41:06] #205 PASS (10/10) (10.4s) 0.9s | "Lifelong learning fuels personal growth and a deep" -> "生涯学習は個人の成長を促し、世界への理解を深めます。"
+[0:41:06]          [2467s / 7200s elapsed, 4733s remaining]
+[0:41:17] #206 PASS (10/10) (10.0s) 2.0s | "Crisp autumn air signals the coming of colorful le" -> "爽やかな秋の空気は、色とりどりの葉と、涼しい日の訪れを告げます。"
+[0:41:17]          [2477s / 7200s elapsed, 4723s remaining]
+[0:41:19] dropped 2 event(s) left over from the previous turn
+[0:41:30] #207 PASS (10/10) (11.3s) 0.9s GLOSS✓ Hugging Face | "I used the Hugging Face library for my latest natu" -> "最新の自然言語処理プロジェクトにHugging Faceライブラリを使いました。"
+[0:41:30]          [2491s / 7200s elapsed, 4709s remaining]
+[0:41:43] #208 PASS (10/10) (11.9s) 1.7s | "Global leaders convene to address escalating clima" -> "世界の指導者たちが、深刻化する気候変動の課題と経済的不安定に対処するために集まっ"
+[0:41:43]          [2503s / 7200s elapsed, 4697s remaining]
+[0:41:55] #209 PASS (10/10) (11.8s) 2.5s | "Moral principles guide our ethical choices, shapin" -> "道徳原理は、私たちの倫理的な選択を導き、公正で意味のある存在を形作ります。"
+[0:41:55]          [2515s / 7200s elapsed, 4685s remaining]
+[0:42:06] #210 PASS (10/10) (10.9s) 1.6s GLOSS✓ PyTorch | "I'm learning to build neural networks with PyTorch" -> "私は、機械学習プロジェクトのために、PyTorchを使ってニューラルネットワーク"
+[0:42:06]          [2527s / 7200s elapsed, 4673s remaining]
+[0:42:18] #211 PASS (10/10) (11.4s) 1.1s | "Exploring diverse landscapes reveals the intricate" -> "多様な景観を探索すると、地球の地理の複雑な織物が明らかになります。"
+[0:42:18]          [2539s / 7200s elapsed, 4661s remaining]
+[0:42:29] #212 PASS (10/10) (10.8s) 0.8s | "Simmering fragrant spices creates a rich aroma fil" -> "香り高いスパイスを煮込むと、キッチンが温かい香りで満たされます。"
+[0:42:29]          [2550s / 7200s elapsed, 4650s remaining]
+[0:42:42] #213 PASS (10/10) (12.1s) 1.3s GLOSS✓ JAX | "The researchers leveraged JAX for efficient parall" -> "研究者たちは、複雑な機械学習モデルの効率的な並列計算のためにJAXを利用していま"
+[0:42:42]          [2563s / 7200s elapsed, 4637s remaining]
+[0:42:54] #214 PASS (10/10) (11.4s) 2.0s | "The intricate web of life reveals nature's elegant" -> "複雑な命の網は、至るところで自然のエレガントな科学的原理を示しています。"
+[0:42:54]          [2574s / 7200s elapsed, 4626s remaining]
+[0:43:05] #215 PASS (10/10) (10.9s) 1.1s | "Consistent exercise and healthy eating are key to " -> "継続的な運動と健康的な食事は、最高の体力を達成するための鍵です。"
+[0:43:05]          [2586s / 7200s elapsed, 4614s remaining]
+[0:43:17] #216 PASS (10/10) (11.6s) 1.7s GLOSS✓ CUDA | "Researchers leveraged CUDA to accelerate complex s" -> "研究者たちは、強力なGPU上で複雑なシミュレーションを高速化するためにCUDAを"
+[0:43:17]          [2598s / 7200s elapsed, 4602s remaining]
+[0:43:30] #217 PASS (10/10) (11.9s) 1.7s | "Ancient civilizations shaped modern culture throug" -> "古代文明は、永続的な革新と芸術的な表現を通して、現代文化に影響を与えています。"
+[0:43:30]          [2610s / 7200s elapsed, 4590s remaining]
+[0:43:41] #218 PASS (10/10) (10.9s) 1.1s | "Regular exercise and a balanced diet are fundament" -> "定期的な運動とバランスの取れた食事は、健康を維持するための基本です。"
+[0:43:41]          [2622s / 7200s elapsed, 4578s remaining]
+[0:43:54] #219 PASS (10/10) (12.0s) 2.1s GLOSS~ TPU | "The research team leveraged a TPU to accelerate th" -> "研究チームは、深層学習モデルのトレーニングを加速させるためにTPUを利用しました"
+[0:43:54]          [2634s / 7200s elapsed, 4566s remaining]
+[0:44:05] #220 PASS (10/10) (10.9s) 1.2s | "Autumn leaves painted the landscape in vibrant hue" -> "冬の静かな訪れの前に、紅葉が景観を鮮やかな色で彩りました。"
+[0:44:05]          [2646s / 7200s elapsed, 4554s remaining]
+[0:44:17] #221 PASS (10/10) (11.4s) 1.7s | "Each morning begins with coffee, news, and a quiet" -> "毎朝、コーヒー、新聞、そして一日の仕事の前の静かなひとときで始まります。"
+[0:44:17]          [2658s / 7200s elapsed, 4542s remaining]
+[0:44:29] #222 PASS (10/10) (11.1s) 1.3s GLOSS~ GPU | "My new computer's powerful GPU dramatically speeds" -> "新しいコンピューターの強力なGPUは、ビデオ編集作業を劇的に高速化します。"
+[0:44:29]          [2669s / 7200s elapsed, 4531s remaining]
+[0:44:40] #223 PASS (10/10) (10.8s) 1.3s | "Moral philosophy explores how we ought to live, gu" -> "道徳哲学は、私たちがどう生きるべきかを探求し、倫理的な選択を導きます。"
+[0:44:40]          [2681s / 7200s elapsed, 4519s remaining]
+[0:44:52] #224 PASS (9/10) (11.7s) 1.5s | "Software engineering crafts the invisible architec" -> "ソフトウェアエンジニアは、ますますデジタル化していく世界を動かす目に見えない建築"
+[0:44:52]          [2693s / 7200s elapsed, 4507s remaining]
+[0:45:00] session 5: goAway, 50s left
+[0:45:00] session 6: opening
+[0:45:00] session 6: ready
+[0:45:01] session 5: goAway, 50s left
+[0:45:05] #225 FAIL (1/10) (11.9s) 0.0s GLOSS✗ API gateway [handover] | "The API gateway simplifies managing and securing m" -> "エーピー" | The translation is incomplete and does not convey the meaning of the original sentence.
+[0:45:05]          [2705s / 7200s elapsed, 4495s remaining]
+[0:45:16] #226 PASS (10/10) (10.4s) 0.8s | "Aromatic herbs elevate simple dishes into culinary" -> "ハーブは、シンプルな料理を極上の料理へと引き上げてくれます。"
+[0:45:16]          [2716s / 7200s elapsed, 4484s remaining]
+[0:45:17] dropped 2 event(s) left over from the previous turn
+[0:45:28] #227 PASS (10/10) (11.8s) 1.4s | "Market volatility requires careful investment stra" -> "市場の変動性は、持続可能な財務的成長のために、慎重な投資戦略を必要とします。"
+[0:45:28]          [2729s / 7200s elapsed, 4471s remaining]
+[0:45:40] #228 PASS (10/10) (11.0s) 0.9s GLOSS✓ service mesh | "The service mesh simplifies complex microservice c" -> "サービスメッシュは、複雑なマイクロサービス通信と、オブザーバビリティを単純化しま"
+[0:45:40]          [2740s / 7200s elapsed, 4460s remaining]
+[0:45:52] #229 PASS (10/10) (11.8s) 2.4s | "Regular exercise and a healthy diet are crucial fo" -> "定期的な運動と健康的な食事は、最適な身体的健康を維持するために不可欠です。"
+[0:45:52]          [2753s / 7200s elapsed, 4447s remaining]
+[0:46:04] #230 PASS (10/10) (11.3s) 1.4s | "Art and music weave a tapestry of human emotion, e" -> "芸術と音楽は人間の感情の織物を織りなし、私たちの共有体験を豊かにします。"
+[0:46:04]          [2765s / 7200s elapsed, 4435s remaining]
+[0:46:16] #231 PASS (10/10) (11.5s) 2.4s GLOSS✓ observability | "Good observability allows developers to understand" -> "優れたオブザーバビリティは、開発者が複雑なシステムの振る舞いを簡単に理解できるよ"
+[0:46:16]          [2777s / 7200s elapsed, 4423s remaining]
+[0:46:28] #232 PASS (10/10) (11.6s) 0.7s | "Regular exercise and a balanced diet are key to ma" -> "定期的な運動とバランスの取れた食事は、良好な健康を維持するための鍵です。"
+[0:46:28]          [2789s / 7200s elapsed, 4411s remaining]
+[0:46:40] #233 PASS (10/10) (10.9s) 1.2s | "Lifelong learning fuels curiosity and expands unde" -> "生涯学習は好奇心をかき立て、人生を通じて理解を深めます。"
+[0:46:40]          [2800s / 7200s elapsed, 4400s remaining]
+[0:46:50] #234 FAIL (7/10) (9.9s) 1.1s GLOSS✓ Prometheus | "The titan Prometheus stole fire, a gift for humani" -> "チーターンのPrometheusは、人類への贈り物として火を盗みました、" | The Japanese translation is grammatically awkward and the word order deviates from natural Japanese expression.
+[0:46:50]          [2811s / 7200s elapsed, 4389s remaining]
+[0:47:01] #235 PASS (10/10) (10.5s) 1.1s | "Each morning, I brew coffee and check the news bef" -> "毎朝、仕事を始める前にコーヒーを淹れてニュースをチェックします。"
+[0:47:01]          [2822s / 7200s elapsed, 4378s remaining]
+[0:47:02] dropped 2 event(s) left over from the previous turn
+[0:47:16] #236 PASS (10/10) (14.4s) 4.3s | "Global leaders gathered today to discuss urgent cl" -> "世界の指導者たちは本日、緊急の気候変動対策と国際協力について議論するために集まり"
+[0:47:16]          [2837s / 7200s elapsed, 4363s remaining]
+[0:47:29] #237 PASS (10/10) (12.4s) 2.8s GLOSS✓ Grafana | "We use Grafana dashboards to monitor our applicati" -> "アプリケーションのリアルタイムのパフォーマンス指標を監視するために、Grafan"
+[0:47:29]          [2850s / 7200s elapsed, 4350s remaining]
+[0:47:43] #238 PASS (10/10) (13.1s) 2.6s | "Software engineering leverages technology to build" -> "ソフトウェアエンジニアは、将来に向けて革新的で効率的なデジタルソリューションを構"
+[0:47:43]          [2863s / 7200s elapsed, 4337s remaining]
+[0:47:55] #239 FAIL (7/10) (11.3s) 0.5s | "The Andes mountains form a spectacular spine acros" -> "アンデス山脈は、南アメリカ大陸に、壮大な背骨のように形成され—" | The translation is incomplete and lacks a proper concluding verb, leaving the sentence grammatically unfinished.
+[0:47:55]          [2875s / 7200s elapsed, 4325s remaining]
+[0:47:55] dropped 2 event(s) left over from the previous turn
+[0:48:06] #240 PASS (10/10) (10.7s) 1.3s GLOSS✓ OpenTelemetry | "OpenTelemetry provides a unified way to observe di" -> "OpenTelemetryは、分散システムを観察するための統一された方法を提供し"
+[0:48:06]          [2886s / 7200s elapsed, 4314s remaining]
+[0:48:18] #241 PASS (10/10) (11.7s) 1.4s | "Strategic investments and fiscal discipline drive " -> "戦略的な投資と財政規律は、企業の持続可能な経済成長を促進します。"
+[0:48:18]          [2899s / 7200s elapsed, 4301s remaining]
+[0:48:30] #242 PASS (9/10) (11.3s) 0.9s | "The universe's vastness whispers secrets through t" -> "宇宙の広大さは、自然のデザインの複雑なパターンを通して秘密を囁きます。"
+[0:48:30]          [2910s / 7200s elapsed, 4290s remaining]
+[0:48:40] #243 PASS (10/10) (10.1s) 0.7s GLOSS✗ Helm | "The captain steered the ship from the helm, guidin" -> "船長は舵を取って、嵐の中を導きました。"
+[0:48:40]          [2921s / 7200s elapsed, 4279s remaining]
+[0:48:51] #244 PASS (10/10) (9.9s) 0.9s | "Art and music inspire the soul and ignite the imag" -> "芸術と音楽は魂を鼓舞し、想像力を掻き立てます。"
+[0:48:51]          [2931s / 7200s elapsed, 4269s remaining]
+[0:49:04] #245 PASS (10/10) (12.5s) 1.6s | "Ancient traditions and vibrant modern expressions " -> "古代の伝統と活気あふれる現代の表現が絡み合ひ、国家の独特な文化の織物を形作ってゐ"
+[0:49:04]          [2944s / 7200s elapsed, 4256s remaining]
+[0:49:15] #246 PASS (10/10) (10.8s) 1.2s GLOSS✗ Argo CD | "We deployed the new microservice using Argo CD for" -> "継続的なデリバリーのために、アルゴシナディーを使って新しいマイクロサービスをデプ"
+[0:49:15]          [2956s / 7200s elapsed, 4244s remaining]
+[0:49:26] #247 PASS (10/10) (10.6s) 1.8s | "Lifelong learning fuels personal growth and opens " -> "生涯学習は個人の成長を促し、新しい機会への扉を開きます。"
+[0:49:26]          [2967s / 7200s elapsed, 4233s remaining]
+[0:49:37] #248 PASS (9/10) (10.1s) 1.2s | "Autumn leaves gracefully fall, heralding winter's " -> "秋の葉が優雅に舞い落ち、冬の肌寒い抱擁を告げます。"
+[0:49:37]          [2977s / 7200s elapsed, 4223s remaining]
+[0:49:47] #249 PASS (10/10) (9.9s) 0.9s GLOSS✗ Flux | "The constant flux of the stock market keeps invest" -> "株式市場の絶え間ない変動に、投資家は気が気ではありません。"
+[0:49:47]          [2988s / 7200s elapsed, 4212s remaining]
+[0:49:59] #250 PASS (10/10) (11.4s) 1.9s | "Leaders grapple with escalating global tensions an" -> "指導者たちは、激化する世界的な緊張とその広範囲な経済的影響に頭を悩ませています。"
+[0:49:59]          [3000s / 7200s elapsed, 4200s remaining]
+[0:50:11] #251 PASS (10/10) (11.3s) 1.3s | "Philosophical ethics seeks to understand the princ" -> "哲学的倫理学は、正しい行いと誤った行いを導く原理を理解することを求めます。"
+[0:50:11]          [3011s / 7200s elapsed, 4189s remaining]
+[0:50:23] #252 PASS (10/10) (11.7s) 1.1s GLOSS~ GitOps | "GitOps streamlines deployments by using Git as the" -> "GitOpsは、Gitを信頼できる唯一の情報源として使用し、デプロイを効率化しま"
+[0:50:23]          [3024s / 7200s elapsed, 4176s remaining]
+[0:50:35] #253 PASS (10/10) (11.1s) 2.0s | "Exploring diverse landscapes reveals the planet's " -> "多様な風景を探索すると、地球の驚くべき地理的驚異が明らかになります。"
+[0:50:35]          [3035s / 7200s elapsed, 4165s remaining]
+[0:50:45] #254 PASS (10/10) (9.7s) 1.9s | "The aroma of baking bread filled the cozy kitchen " -> "焼きたてのパンの香りが、居心地の良い台所を温かさで満たしました。"
+[0:50:45]          [3045s / 7200s elapsed, 4155s remaining]
+[0:50:58] #255 PASS (10/10) (12.1s) 1.6s GLOSS✓ infrastructure as code | "Automating cloud deployments with infrastructure a" -> "IaCを使った自動化されたクラウドデプロイは、一貫性と高速なプロビジョニングを保"
+[0:50:58]          [3058s / 7200s elapsed, 4142s remaining]
+[0:51:09] #256 PASS (9/10) (11.1s) 1.2s | "The intricate dance of DNA orchestrates the breath" -> "DNAの複雑な踊りは、自然界に見られる驚くべき多様性を調整します。"
+[0:51:09]          [3070s / 7200s elapsed, 4130s remaining]
+[0:51:20] #257 PASS (10/10) (10.6s) 1.8s | "Regular exercise builds a strong body and a sharp " -> "定期的な運動は、どんな課題にも対処できる強い体と鋭い精神を作ります。"
+[0:51:20]          [3081s / 7200s elapsed, 4119s remaining]
+[0:51:31] #258 PASS (10/10) (10.6s) 2.0s GLOSS✓ Pulumi | "Using Pulumi, we provisioned our cloud infrastruct" -> "Pulumiを使って、再利用可能なコードでクラウドインフラをプロビジョニングしま"
+[0:51:31]          [3092s / 7200s elapsed, 4108s remaining]
+[0:51:43] #259 PASS (10/10) (11.5s) 1.3s | "Ancient art and traditions offer profound insights" -> "古代の芸術と伝統は、過去の文明の信仰について深い洞察を与えてくれます。"
+[0:51:43]          [3104s / 7200s elapsed, 4096s remaining]
+[0:51:55] #260 PASS (10/10) (10.8s) 1.1s | "Regular exercise and a balanced diet are fundament" -> "定期的な運動とバランスの取れた食事は、良好な健康を維持するための基本です。"
+[0:51:55]          [3115s / 7200s elapsed, 4085s remaining]
+[0:52:07] #261 PASS (10/10) (12.1s) 1.4s GLOSS~ Ansible | "Ansible automates server configuration and deploym" -> "Ansibleはサーバー構成とデプロイを自動化し、複雑なITタスクを単純化します"
+[0:52:07]          [3128s / 7200s elapsed, 4072s remaining]
+[0:52:18] #262 PASS (9/10) (10.5s) 0.3s | "Crisp autumn air hints at the approaching beauty o" -> "晩秋の澄んだ空気は、冬の霜の美しさの到来をほのめかします。"
+[0:52:18]          [3139s / 7200s elapsed, 4061s remaining]
+[0:52:19] dropped 2 event(s) left over from the previous turn
+[0:52:30] #263 PASS (9/10) (11.1s) 1.5s | "The alarm clock buzzes, signaling another day's pr" -> "目覚まし時計が鳴ります。また一日の、予測可能で心地よいリズムの合図です。"
+[0:52:30]          [3151s / 7200s elapsed, 4049s remaining]
+[0:52:41] #264 PASS (9/10) (10.5s) 0.8s GLOSS✗ Vault | "The old bank vault protected its precious contents" -> "古い銀行の金庫は、泥棒からその貴重な中身を守りました。"
+[0:52:41]          [3162s / 7200s elapsed, 4038s remaining]
+[0:52:53] #265 PASS (10/10) (11.0s) 1.9s | "Ethical philosophy grapples with defining right ac" -> "倫理哲学は、正しい行いと良い人生の本質を定義することに取り組みます。"
+[0:52:53]          [3173s / 7200s elapsed, 4027s remaining]
+[0:53:04] #266 PASS (9/10) (11.0s) 1.6s | "Software engineering empowers innovative technolog" -> "ソフトウェアエンジニアは、革新的なテクノロジーに力を与え、デジタル世界を形作りま"
+[0:53:04]          [3185s / 7200s elapsed, 4015s remaining]
+[0:53:15] #267 PASS (10/10) (10.4s) 1.0s GLOSS✗ Consul | "The Consul facilitated negotiations between the tw" -> "領事は、対立する二つの派閥間の交渉を仲介しました。"
+[0:53:15]          [3195s / 7200s elapsed, 4005s remaining]
+[0:53:26] #268 PASS (9/10) (10.5s) 1.5s | "Freshly baked bread fills the kitchen with its com" -> "焼きたてのパンの香りが、居心地の良い台所を温かい酵母の匂いで満たします。"
+[0:53:26]          [3206s / 7200s elapsed, 3994s remaining]
+[0:53:38] #269 PASS (10/10) (10.9s) 2.0s | "Effective financial planning ensures sustainable b" -> "財務計画は、持続可能なビジネスの成長と収益性を保証します。"
+[0:53:38]          [3219s / 7200s elapsed, 3981s remaining]
+[0:53:50] #270 PASS (10/10) (11.3s) 1.2s GLOSS✗ Envoy | "The special envoy arrived to negotiate a peaceful " -> "特使は、交戦状態にある国同士の平和的な解決を交渉するために到着しました。"
+[0:53:50]          [3231s / 7200s elapsed, 3969s remaining]
+[0:54:00] session 6: goAway, 50s left
+[0:54:00] session 7: opening
+[0:54:01] session 7: ready
+[0:54:03] #271 PASS (8/10) (12.2s) 0.0s [handover] | "Regular exercise and a healthy diet are crucial fo" -> "定期的な運動と健康的な食事は、最適なスポーツパフォーマンスのために不可欠です。"
+[0:54:03]          [3243s / 7200s elapsed, 3957s remaining]
+[0:54:04] dropped 2 event(s) left over from the previous turn
+[0:54:15] #272 PASS (9/10) (11.4s) 1.6s | "Art and music intertwine, evoking emotions and sto" -> "アートと音楽は絡み合っています。調和の取れた表現で、感情や物語を呼び起こします。"
+[0:54:15]          [3256s / 7200s elapsed, 3944s remaining]
+[0:54:26] #273 PASS (10/10) (10.4s) 1.6s GLOSS✓ Nginx | "We deployed Nginx as a reverse proxy for our web a" -> "ウェブアプリケーションのリバースプロキシとしてNginxをデプロイしました。"
+[0:54:26]          [3267s / 7200s elapsed, 3933s remaining]
+[0:54:37] #274 PASS (10/10) (10.9s) 0.8s | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動とバランスの取れた食事は、健康的なライフスタイルの基本要素です。"
+[0:54:37]          [3278s / 7200s elapsed, 3922s remaining]
+[0:54:49] #275 PASS (10/10) (11.3s) 0.5s | "Lifelong learning unlocks potential, transforming " -> "生涯学習は可能性を開き、個人と社会を変革します。"
+[0:54:49]          [3290s / 7200s elapsed, 3910s remaining]
+[0:54:59] #276 PASS (10/10) (9.4s) 0.7s GLOSS✓ Apache | "The old Apache trail wound through the desert moun" -> "古いApacheトレイルは、砂漠の山々を通る道でした。"
+[0:54:59]          [3300s / 7200s elapsed, 3900s remaining]
+[0:55:10] #277 PASS (10/10) (10.5s) 0.7s | "Each morning, I brew coffee and read the news befo" -> "毎朝、コーヒーを淹れて、仕事を始める前にニュースを読みます。"
+[0:55:10]          [3311s / 7200s elapsed, 3889s remaining]
+[0:55:11] dropped 2 event(s) left over from the previous turn
+[0:55:23] #278 PASS (10/10) (11.9s) 1.7s | "New international sanctions target the country's c" -> "続いている紛争の中、新たに国際制裁が発動され、その国の重要なエネルギー部門が対象"
+[0:55:23]          [3323s / 7200s elapsed, 3877s remaining]
+[0:55:34] #279 PASS (10/10) (10.6s) 1.0s GLOSS✓ Linux | "Many developers prefer Linux for its flexibility a" -> "多くの開発者は、柔軟性とオープンソースであることからLinuxを好みます。"
+[0:55:34]          [3335s / 7200s elapsed, 3865s remaining]
+[0:55:47] #280 PASS (10/10) (12.3s) 1.6s | "Software engineering crafts elegant solutions thro" -> "ソフトウェアエンジニアリングは、規律ある技術と協同的革新を通じて、優雅な解決策を"
+[0:55:47]          [3347s / 7200s elapsed, 3853s remaining]
+[0:55:59] #281 PASS (10/10) (11.5s) 1.6s | "Exploring diverse landscapes reveals the Earth's r" -> "多様な景観を探求すると、地球の豊かで変化に富んだ地理的な織りなす模様が明らかにな"
+[0:55:59]          [3359s / 7200s elapsed, 3841s remaining]
+[0:56:11] #282 FAIL (2/10) (11.4s) 1.3s GLOSS✗ Ubuntu | "My neighbor's commitment to Ubuntu inspires me to " -> "近所の人のAnthosへのコミットメントに触発され、地域コミュニティを育もうとい" | The translation misinterprets "Ubuntu" as "Anthos" and uses a more general term for "neighbor."
+[0:56:11]          [3371s / 7200s elapsed, 3829s remaining]
+[0:56:23] #283 PASS (10/10) (12.0s) 1.2s | "Market volatility requires strategic financial pla" -> "市場の変動には、持続可能な事業成長のための戦略的な財務計画が必要です。"
+[0:56:23]          [3384s / 7200s elapsed, 3816s remaining]
+[0:56:36] #284 PASS (10/10) (12.5s) 1.3s | "Exploring the vastness of space reveals the intric" -> "宇宙の広大さを探索すると、普遍の法則に支配された天体の複雑な踊りが明らかになりま"
+[0:56:36]          [3397s / 7200s elapsed, 3803s remaining]
+[0:56:47] #285 PASS (10/10) (10.3s) 1.0s GLOSS✓ Debian | "I installed the latest Debian version for a stable" -> "安定して信頼性の高いサーバーのために、最新のDebianバージョンをインストール"
+[0:56:47]          [3408s / 7200s elapsed, 3792s remaining]
+[0:56:59] #286 PASS (10/10) (11.5s) 1.3s | "Art and music, often intertwined, evoke emotions a" -> "アートと音楽はしばしば絡み合い、独特な方法で感情を呼び起こし、物語を語ります。"
+[0:56:59]          [3420s / 7200s elapsed, 3780s remaining]
+[0:57:10] #287 PASS (9/10) (10.8s) 1.4s | "Ancient ruins whisper tales of empires and forgott" -> "古代の遺跡は、私たちの世界を揺るがした帝国や忘れ去られた儀式の物語を囁きます。"
+[0:57:10]          [3431s / 7200s elapsed, 3769s remaining]
+[0:57:21] #288 PASS (10/10) (10.4s) 1.0s GLOSS✗ Alpine | "We enjoyed a breathtaking view of the Alpine peaks" -> "心地よい小屋から、アルプスの頂の息を飲むような景色を楽しみました。"
+[0:57:21]          [3442s / 7200s elapsed, 3758s remaining]
+[0:57:33] #289 PASS (10/10) (11.5s) 1.3s | "Lifelong learning empowers individuals to adapt an" -> "生涯学習は、絶えず進化し続ける世界に適応して繁栄する力を個人に与えます。"
+[0:57:33]          [3454s / 7200s elapsed, 3746s remaining]
+[0:57:43] #290 PASS (10/10) (9.4s) 0.8s | "Crisp autumn air signaled the vibrant change of se" -> "きりっとした秋の空気は、季節の鮮やかな変化を示しました。"
+[0:57:43]          [3464s / 7200s elapsed, 3736s remaining]
+[0:57:55] #291 PASS (10/10) (10.8s) 1.2s GLOSS~ Bazel | "The construction crew used Bazel's advanced techni" -> "建設チームは、Bazelの高度な手法を使ってプロジェクトを効率化しました。"
+[0:57:55]          [3475s / 7200s elapsed, 3725s remaining]
+[0:58:06] #292 PASS (10/10) (11.5s) 1.5s | "Global leaders convene to discuss pressing climate" -> "世界の指導者たちは、喫緊の気候変動対策と経済安定について議論するために集まります"
+[0:58:06]          [3487s / 7200s elapsed, 3713s remaining]
+[0:58:18] #293 PASS (10/10) (11.0s) 1.5s | "Ethical philosophy guides our moral compass, defin" -> "倫理哲学は、私たちの道徳的な指針となり、正しい行動と良い人生を定義します。"
+[0:58:18]          [3499s / 7200s elapsed, 3701s remaining]
+[0:58:30] #294 PASS (10/10) (11.6s) 1.8s GLOSS✓ Webpack | "Our team uses Webpack to efficiently bundle all Ja" -> "私たちのチームは、アプリケーションのすべてのJavaScriptモジュールを効率"
+[0:58:30]          [3511s / 7200s elapsed, 3689s remaining]
+[0:58:41] #295 PASS (10/10) (10.8s) 1.1s | "Exploring diverse landscapes reveals the Earth's s" -> "多様な景観を探求すると、地球の素晴らしい地理的な多様性が明らかになります。"
+[0:58:41]          [3522s / 7200s elapsed, 3678s remaining]
+[0:58:52] #296 PASS (10/10) (10.4s) 1.0s | "Freshly baked bread fills the kitchen with a warm," -> "焼きたてのパンは、キッチンを温かく、心地よい香りで満たします。"
+[0:58:52]          [3533s / 7200s elapsed, 3667s remaining]
+[0:59:04] #297 PASS (10/10) (10.7s) 1.3s GLOSS✓ Vite | "The developer decided to Vite to accelerate the fr" -> "開発者は、フロントエンドのビルドプロセスを高速化するために、Viteを使うことに"
+[0:59:04]          [3544s / 7200s elapsed, 3656s remaining]
+[0:59:15] #298 PASS (10/10) (10.6s) 1.0s | "Nature's intricate designs inspire scientific inqu" -> "自然の複雑なデザインは、科学的な探究と発見を促します。"
+[0:59:15]          [3555s / 7200s elapsed, 3645s remaining]
+[0:59:28] #299 PASS (10/10) (12.6s) 1.8s | "Regular exercise and a balanced diet are key to ma" -> "定期的な運動とバランスの取れた食事は、最高の体調と運動能力を維持する鍵です。"
+[0:59:28]          [3568s / 7200s elapsed, 3632s remaining]
+[0:59:39] #300 PASS (10/10) (10.8s) 2.0s GLOSS✓ ESLint | "ESLint helps maintain code quality and consistency" -> "ESLintは、プロジェクト全体のコード品質と一貫性を維持するのに役立ちます。"
+[0:59:39]          [3580s / 7200s elapsed, 3620s remaining]
+[0:59:51] #301 PASS (10/10) (11.0s) 1.6s | "Ancient ruins whisper tales of past civilizations," -> "古代の遺跡は、過去の文明の物語を囁き、現代の私たちの世界を形作っています。"
+[0:59:51]          [3591s / 7200s elapsed, 3609s remaining]
+[1:00:01] #302 PASS (10/10) (10.2s) 0.9s | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動とバランスの取れた食事は、健康のための基本要素です。"
+[1:00:01]          [3602s / 7200s elapsed, 3598s remaining]
+[1:00:13] #303 PASS (10/10) (11.2s) 1.0s GLOSS✓ Kubernetes | "We will deploy our new microservices using Kuberne" -> "効率的なオーケストレーションのために、新たなマイクロサービスをKubernete"
+[1:00:13]          [3614s / 7200s elapsed, 3586s remaining]
+[1:00:24] #304 PASS (9/10) (10.6s) 1.3s | "Crisp autumn air signals the vibrant shift from su" -> "きりっとした秋の空気は、夏の温かさから冬の寒さへの鮮やかな変化を示しました。"
+[1:00:24]          [3625s / 7200s elapsed, 3575s remaining]
+[1:00:34] #305 PASS (10/10) (9.8s) 1.0s | "Each morning, I wake to the sun and brew a warm cu" -> "毎朝、太陽の光で目を覚まし、温かいコーヒーを淹れます。"
+[1:00:34]          [3635s / 7200s elapsed, 3565s remaining]
+[1:00:46] #306 PASS (10/10) (10.7s) 1.2s GLOSS✓ Cloud Run | "We deployed our new microservice to Cloud Run for " -> "簡単なスケーリングと管理のために、新たなマイクロサービスをCloud Runにデ"
+[1:00:46]          [3646s / 7200s elapsed, 3554s remaining]
+[1:00:57] #307 PASS (10/10) (10.8s) 1.8s | "Ethical philosophies explore how we should live an" -> "倫理哲学は、どのように生きるべきか、正しい行動と間違った行動をどのように判断すべ"
+[1:00:57]          [3657s / 7200s elapsed, 3543s remaining]
+[1:01:09] #308 PASS (10/10) (12.0s) 1.3s | "Software engineering builds the digital bridges en" -> "ソフトウェアエンジニアリングは、相互接続された技術世界を可能にするデジタルブリッ"
+[1:01:09]          [3670s / 7200s elapsed, 3530s remaining]
+[1:01:21] #309 PASS (10/10) (11.5s) 1.1s GLOSS✓ Gemini | "The Gemini spacecraft launched successfully, marki" -> "Gemini宇宙船の打ち上げに成功し、有人宇宙飛行の新たな時代を切り開きました。"
+[1:01:21]          [3682s / 7200s elapsed, 3518s remaining]
+[1:01:33] #310 PASS (9/10) (11.1s) 1.2s | "Simmering aromatic herbs and vegetables create a d" -> "香り高いハーブと野菜を煮込むと、シチューに深い味わいのあるだしができます。"
+[1:01:33]          [3694s / 7200s elapsed, 3506s remaining]
+[1:01:46] #311 PASS (10/10) (12.6s) 1.5s | "Strategic investment in emerging markets can yield" -> "新興市場への戦略的な投資は、企業に長期的に大きな財務的利益をもたらす可能性があり"
+[1:01:46]          [3707s / 7200s elapsed, 3493s remaining]
+[1:01:59] #312 PASS (10/10) (12.1s) 1.4s GLOSS✓ Vertex AI | "Vertex AI simplifies machine learning model develo" -> "Vertex AIは、革新的な解決策を求める企業のために、機械学習モデルの開発を"
+[1:01:59]          [3719s / 7200s elapsed, 3481s remaining]
+[1:02:12] #313 PASS (10/10) (12.3s) 1.4s | "Consistent exercise and a balanced diet are key to" -> "定期的な運動とバランスの取れた食事は、最高の体調と全体的な健康を達成する鍵です。"
+[1:02:12]          [3732s / 7200s elapsed, 3468s remaining]
+[1:02:23] #314 PASS (10/10) (10.7s) 1.2s | "Art and music weave emotions into vibrant tapestri" -> "アートと音楽は、感情を人間の経験という鮮やかな織物に織り込みます。"
+[1:02:23]          [3743s / 7200s elapsed, 3457s remaining]
+[1:02:34] #315 PASS (10/10) (10.4s) 2.3s GLOSS✓ TensorFlow | "We'll use TensorFlow to build and train the new ma" -> "TensorFlowを使って、新たな機械学習モデルを構築し、トレーニングします。"
+[1:02:34]          [3754s / 7200s elapsed, 3446s remaining]
+[1:02:45] #316 PASS (10/10) (11.1s) 1.1s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動とバランスの取れた食事は、健康を維持するために極めて重要です。"
+[1:02:45]          [3766s / 7200s elapsed, 3434s remaining]
+[1:02:57] #317 PASS (10/10) (10.7s) 1.1s | "Lifelong learning unlocks new perspectives and opp" -> "生涯学習は、人生を通して新たな視点と機会を開きます。"
+[1:02:57]          [3777s / 7200s elapsed, 3423s remaining]
+[1:03:01] session 7: goAway, 50s left
+[1:03:01] session 8: opening
+[1:03:01] session 8: ready
+[1:03:09] #318 PASS (10/10) (12.4s) 2.7s GLOSS✓ BigQuery [handover] | "We analyzed terabytes of data using BigQuery for o" -> "最新のマーケティングキャンペーンの知見を得るため、BigQueryを使ってテラバ"
+[1:03:09]          [3790s / 7200s elapsed, 3410s remaining]
+[1:03:20] #319 PASS (9/10) (10.1s) 1.7s | "Morning coffee fuels the day's productive rhythm b" -> "朝のコーヒーは、夕方の休息前の、生産的な日常のリズムを高めます。"
+[1:03:20]          [3801s / 7200s elapsed, 3399s remaining]
+[1:03:33] #320 PASS (10/10) (12.1s) 1.4s | "Global leaders convene to address escalating clima" -> "世界のリーダーたちが、深刻さを増す気候変動への懸念や持続可能な開発目標に取り組む"
+[1:03:33]          [3813s / 7200s elapsed, 3387s remaining]
+[1:03:44] #321 PASS (10/10) (11.2s) 1.0s GLOSS✓ Firestore | "We can efficiently store and retrieve user data us" -> "GoogleのFirestoreデータベースを使って、ユーザデータを効率的に保存"
+[1:03:44]          [3825s / 7200s elapsed, 3375s remaining]
+[1:03:56] #322 PASS (10/10) (11.7s) 1.2s | "Software engineering crafts elegant solutions from" -> "ソフトウェアエンジニアリングは、複雑な技術的要素から洗練された解決策を生み出しま"
+[1:03:56]          [3837s / 7200s elapsed, 3363s remaining]
+[1:04:09] #323 PASS (10/10) (11.9s) 2.7s | "Exploring diverse landscapes reveals the interconn" -> "多様な風景を探求すると、世界の地理がどのように繋がっているかが明らかになります。"
+[1:04:09]          [3849s / 7200s elapsed, 3351s remaining]
+[1:04:22] #324 PASS (10/10) (12.8s) 1.3s GLOSS✓ Cloud Spanner | "Our application seamlessly scales its transactiona" -> "私たちのアプリケーションは、Cloud Spannerの分散機能を使って、トラン"
+[1:04:22]          [3863s / 7200s elapsed, 3337s remaining]
+[1:04:34] #325 PASS (10/10) (11.5s) 1.3s | "Strategic investment in emerging markets offers si" -> "新興市場への戦略的投資は、長期的な成長の可能性を大きく提供します。"
+[1:04:34]          [3875s / 7200s elapsed, 3325s remaining]
+[1:04:47] #326 PASS (10/10) (12.8s) 3.1s | "The intricate dance of evolution reveals nature's " -> "進化の複雑な連舞は、自然の永続的な力と科学的な複雑さを明らかにします。"
+[1:04:47]          [3888s / 7200s elapsed, 3312s remaining]
+[1:04:59] #327 PASS (10/10) (11.4s) 0.9s GLOSS✓ Pub/Sub | "The application uses Pub/Sub for efficient communi" -> "そのアプリケーションは、マイクロサービス間の効率的な通信のためにPub/Subを"
+[1:04:59]          [3900s / 7200s elapsed, 3300s remaining]
+[1:05:12] #328 PASS (10/10) (10.7s) 2.0s | "Art and music stir the soul, painting emotions tha" -> "芸術と音楽は魂を揺さぶり、言葉では捉えきれない感情を描きます。"
+[1:05:12]          [3912s / 7200s elapsed, 3288s remaining]
+[1:05:23] #329 PASS (10/10) (11.2s) 1.7s | "Ancient ruins whisper stories of lost civilization" -> "古代の遺跡は、失われた文明や永続的な文化伝統の物語をささやきます。"
+[1:05:23]          [3924s / 7200s elapsed, 3276s remaining]
+[1:05:35] #330 PASS (10/10) (11.2s) 1.5s GLOSS✓ Dataflow | "The Dataflow pipeline efficiently processed the ma" -> "Dataflowパイプラインは、ユーザーインタラクションの膨大な流れを効率的に処"
+[1:05:35]          [3935s / 7200s elapsed, 3265s remaining]
+[1:05:47] #331 PASS (10/10) (11.7s) 2.1s | "Lifelong learning fuels personal growth and societ" -> "生涯学習は、知識と理解を通じて、個人の成長と社会の進歩を後押しします。"
+[1:05:47]          [3948s / 7200s elapsed, 3252s remaining]
+[1:05:59] #332 PASS (9/10) (11.4s) 1.3s | "Autumn leaves fall, painting the world in vibrant " -> "秋の木の葉が落ち、冬の静かな覆いの前に、世界を鮮やかな色で彩ります。"
+[1:05:59]          [3960s / 7200s elapsed, 3240s remaining]
+[1:06:10] #333 PASS (10/10) (10.7s) 1.1s GLOSS✓ Anthos | "The florist arranged a vibrant bouquet featuring d" -> "花屋さんは、繊細なAnthosの花をあしらった、鮮やかな花束を作りました。"
+[1:06:10]          [3971s / 7200s elapsed, 3229s remaining]
+[1:06:21] #334 PASS (10/10) (10.6s) 1.2s | "Global leaders discuss climate change solutions at" -> "世界のリーダーたちが、国際首脳会議で気候変動対策について議論します。"
+[1:06:21]          [3982s / 7200s elapsed, 3218s remaining]
+[1:06:33] #335 PASS (10/10) (11.1s) 1.4s | "Philosophical ethics probes fundamental questions " -> "哲学的倫理学は、正しい行為と間違った行為に関する根源的な問いに迫ります。"
+[1:06:33]          [3993s / 7200s elapsed, 3207s remaining]
+
+[1:06:34] === SUMMARY ===
+Model: gemini-3.1-flash-live-preview | Judge: gemini-2.5-flash-lite | mic/conversation | en → ja | Voice: Samantha
+Duration: 3994s | Iterations: 336 | Passed: 328/336 (97.6%) | Avg score: 9.7/10 | Errors: 1
+Sessions: 8 opened, 8 ready, 0 failed | goAway: 9 | server closes: 0 | handovers mid-sentence: 7
+Glossary: 89/111 terms captioned as configured (80.2%) | 60/111 spoken with the configured pronunciation (54.1%)
+
+  Translation Score (n=335)
+  min=0.00  avg=9.70  p50=10.00  p90=10.00  p99=10.00  max=10.00
+         0-2:    3 (  0.9%) 
+         3-4:    2 (  0.6%) 
+         5-6:    0 (  0.0%) 
+         7-8:   10 (  3.0%) 
+        9-10:  320 ( 95.5%) ##############################
+
+  Glossary Iteration Score (n=111)
+  min=0.00  avg=9.64  p50=10.00  p90=10.00  p99=10.00  max=10.00
+         0-2:    3 (  2.7%) 
+         3-4:    0 (  0.0%) 
+         5-6:    0 (  0.0%) 
+         7-8:    4 (  3.6%) #
+        9-10:  104 ( 93.7%) ##############################
+
+  First Response (speech-end to first audio/transcript) (n=335)
+  min=0.00  avg=0.17  p50=0.00  p90=0.24  p99=2.13  max=24.95
+         =0s:  186 ( 55.5%) ##############################
+      0-0.1s:   97 ( 29.0%) ###############
+    0.1-0.5s:   32 (  9.6%) #####
+      0.5-1s:   13 (  3.9%) ##
+        1-2s:    3 (  0.9%) 
+        2-5s:    3 (  0.9%) 
+         >5s:    1 (  0.3%) 
+
+  Turn Complete (speech-end to full translation) (n=335)
+  min=0.00  avg=1.46  p50=1.31  p90=2.03  p99=4.26  max=25.02
+         <2s:  298 ( 89.0%) ##############################
+        2-3s:   29 (  8.7%) ##
+        3-4s:    4 (  1.2%) 
+        4-5s:    1 (  0.3%) 
+        5-7s:    2 (  0.6%) 
+       7-10s:    0 (  0.0%) 
+        >10s:    1 (  0.3%) 
+
+  Input Transcription Score (n=335)
+  min=1.00  avg=8.44  p50=9.00  p90=10.00  p99=10.00  max=10.00
+         0-2:   12 (  3.6%) #
+         3-4:   15 (  4.5%) ##
+         5-6:   19 (  5.7%) ##
+         7-8:   66 ( 19.7%) ########
+        9-10:  223 ( 66.6%) ##############################
+
+  Total Iteration Time (n=335)
+  min=9.29  avg=11.26  p50=11.14  p90=12.12  p99=14.41  max=35.53
+        <10s:   16 (  4.8%) #
+      10-15s:  317 ( 94.6%) ##############################
+      15-20s:    1 (  0.3%) 
+      20-25s:    0 (  0.0%) 
+      25-30s:    0 (  0.0%) 
+        >30s:    1 (  0.3%) 
+[1:06:34] Metrics log: tests/results/2026-09-26-two-way/continuous-31.jsonl
+[1:06:34] Report: tests/results/2026-09-26-two-way/continuous-31.report

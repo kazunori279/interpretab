@@ -1,0 +1,98 @@
+[0:00:00] model: gemini-3.8-live; judge: gemini-2.5-flash-lite
+[0:00:00] mic (conversation): en → ja, 180s, voice Samantha
+[0:00:00] glossary: 101 entries from /Users/kaz/Documents/GitHub/interpretab/tests/soak-glossary.csv
+[0:00:00] session 1: opening
+[0:00:00] session 1: ready
+[0:00:12] #0 PASS (10/10) (12.2s) 1.5s GLOSS✓ Kubernetes | "We are migrating our containerized applications to" -> "コンテナ化したアプリケーションのスケーラビリティと管理を向上させるため、Kube"
+[0:00:12]          [13s / 180s elapsed, 167s remaining]
+[0:00:25] #1 FAIL (2/10) (11.7s) 1.1s | "Mountains shape landscapes and influence cultures " -> "阿蘇山多様な地理的地域にまたがる文化に、山岳風景がどのように影響を与えるか。" | The Japanese translation is a question about how mountains influence culture, not a statement like the original English sentence.
+[0:00:25]          [25s / 180s elapsed, 155s remaining]
+[0:00:36] #2 PASS (9/10) (10.6s) 0.6s | "Freshly baked bread fills the kitchen with an irre" -> "焼きたてのパンの香りが、たまらなく温かい雰囲気でキッチンを満たしている。"
+[0:00:36]          [36s / 180s elapsed, 144s remaining]
+[0:00:47] #3 PASS (10/10) (10.6s) 2.0s GLOSS✓ Cloud Run | "My team deployed the new microservice on Cloud Run" -> "私のチームは、スケーラビリティのために新しいマイクロサービスをCloud Run"
+[0:00:47]          [47s / 180s elapsed, 133s remaining]
+[0:00:58] #4 PASS (10/10) (11.1s) 1.7s | "Understanding nature's intricate laws unlocks huma" -> "自然の複雑な法則を理解することは、人類の科学的な潜在能力を解き放つことになる。"
+[0:00:58]          [59s / 180s elapsed, 121s remaining]
+[0:01:11] #5 FAIL (4/10) (11.8s) 1.0s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動とバランスの取れた最適な健康状態と体力の維持" | The Japanese translation is a noun phrase fragment and does not form a complete, grammatically correct sentence that conveys the original meaning.
+[0:01:11]          [71s / 180s elapsed, 109s remaining]
+[0:01:22] #6 PASS (9/10) (11.1s) 1.5s GLOSS✓ Gemini | "The Gemini space program achieved remarkable feats" -> "Gemini宇宙計画は、宇宙飛行の歴史において極めて重要なマイルストーンを達成し"
+[0:01:22]          [83s / 180s elapsed, 97s remaining]
+[0:01:34] #7 FAIL (3/10) (11.0s) 2.1s | "Ancient civilizations' enduring monuments reveal t" -> "古代文明が存続したのは、豊かな文化的遺産です。" | The translation incorrectly states that ancient civilizations survived because of their cultural legacies, rather than that their monuments reveal their legacies.
+[0:01:34]          [94s / 180s elapsed, 86s remaining]
+[0:01:46] #8 PASS (8/10) (11.6s) 1.6s | "Regular exercise and a balanced diet are key to ma" -> "定期的な運動と定期的な運動とバランスの良い食事が、健康維持と病気の予防の鍵です。"
+[0:01:46]          [106s / 180s elapsed, 74s remaining]
+[0:01:58] #9 PASS (10/10) (11.7s) 1.5s GLOSS✓ Vertex AI | "Vertex AI provides powerful tools for building and" -> "Vertex AIは、機械学習モデルを効率的に構築およびデプロイするための強力な"
+[0:01:58]          [118s / 180s elapsed, 62s remaining]
+[0:02:08] #10 PASS (10/10) (9.9s) 1.0s | "Crisp autumn air signals the coming of winter's ge" -> "澄んだ秋の空気は、冬の優しく降る雪の訪れを告げている。"
+[0:02:08]          [129s / 180s elapsed, 51s remaining]
+[0:02:19] #11 PASS (10/10) (10.7s) 0.4s | "Each morning, I brew coffee and scan the news befo" -> "毎朝仕事を始める前に、コーヒーを淹れてニュースに目を通します。"
+[0:02:19]          [140s / 180s elapsed, 40s remaining]
+[0:02:30] #12 PASS (10/10) (10.4s) 1.9s GLOSS✓ TensorFlow | "I'm learning to build advanced machine learning mo" -> "TensorFlowを使って高度な機械学習モデルを構築する方法を学んでいます。"
+[0:02:30]          [151s / 180s elapsed, 29s remaining]
+[0:02:42] #13 FAIL (7/10) (11.0s) 1.5s | "Ethical philosophy guides us in discerning right f" -> "、善悪を見極め、徳の高い生き方をするための道徳哲学です。" | The Japanese translation omits the subject "Ethical philosophy" and starts with a comma, making it grammatically incomplete as a standalone sentence.
+[0:02:42]          [162s / 180s elapsed, 18s remaining]
+[0:02:55] #14 FAIL (7/10) (12.2s) 0.9s | "Software engineering transforms complex ideas into" -> "ソフトウェアエンジニアリングは変革をもたらします。革新的なコードを通じて、機能的" | The Japanese translation is fragmented and rearranges the sentence structure, making it less direct and slightly awkward.
+[0:02:55]          [175s / 180s elapsed, 5s remaining]
+[0:02:55] dropped 2 event(s) left over from the previous turn
+[0:03:07] #15 PASS (10/10) (11.1s) 1.7s GLOSS✓ BigQuery | "We analyzed terabytes of data using BigQuery for o" -> "最新のマーケティングインサイトのために、BigQueryを使用してテラバイト単位"
+
+[0:03:07] === SUMMARY ===
+Model: gemini-3.8-live | Judge: gemini-2.5-flash-lite | mic/conversation | en → ja | Voice: Samantha
+Duration: 187s | Iterations: 16 | Passed: 11/16 (68.8%) | Avg score: 8.1/10 | Errors: 0
+Sessions: 1 opened, 1 ready, 0 failed | goAway: 0 | server closes: 0 | handovers mid-sentence: 0
+Glossary: 6/6 terms captioned as configured (100.0%) | 6/6 spoken with the configured pronunciation (100.0%)
+
+  Translation Score (n=16)
+  min=2.00  avg=8.06  p50=10.00  p90=10.00  p99=10.00  max=10.00
+         0-2:    1 (  6.3%) ###
+         3-4:    2 ( 12.5%) ######
+         5-6:    0 (  0.0%) 
+         7-8:    3 ( 18.8%) #########
+        9-10:   10 ( 62.5%) ##############################
+
+  Glossary Iteration Score (n=6)
+  min=9.00  avg=9.83  p50=10.00  p90=10.00  p99=10.00  max=10.00
+         0-2:    0 (  0.0%) 
+         3-4:    0 (  0.0%) 
+         5-6:    0 (  0.0%) 
+         7-8:    0 (  0.0%) 
+        9-10:    6 (100.0%) ##############################
+
+  First Response (speech-end to first audio/transcript) (n=16)
+  min=0.00  avg=0.18  p50=0.00  p90=0.63  p99=0.70  max=0.70
+         =0s:    9 ( 56.3%) ##############################
+      0-0.1s:    0 (  0.0%) 
+    0.1-0.5s:    5 ( 31.3%) ################
+      0.5-1s:    2 ( 12.5%) ######
+        1-2s:    0 (  0.0%) 
+        2-5s:    0 (  0.0%) 
+         >5s:    0 (  0.0%) 
+
+  Turn Complete (speech-end to full translation) (n=16)
+  min=0.39  avg=1.37  p50=1.49  p90=2.04  p99=2.06  max=2.06
+         <2s:   14 ( 87.5%) ##############################
+        2-3s:    2 ( 12.5%) ####
+        3-4s:    0 (  0.0%) 
+        4-5s:    0 (  0.0%) 
+        5-7s:    0 (  0.0%) 
+       7-10s:    0 (  0.0%) 
+        >10s:    0 (  0.0%) 
+
+  Input Transcription Score (n=16)
+  min=1.00  avg=7.31  p50=9.00  p90=10.00  p99=10.00  max=10.00
+         0-2:    2 ( 12.5%) #######
+         3-4:    1 (  6.3%) ###
+         5-6:    2 ( 12.5%) #######
+         7-8:    3 ( 18.8%) ###########
+        9-10:    8 ( 50.0%) ##############################
+
+  Total Iteration Time (n=16)
+  min=9.90  avg=11.15  p50=11.08  p90=12.17  p99=12.19  max=12.19
+        <10s:    1 (  6.3%) ##
+      10-15s:   15 ( 93.8%) ##############################
+      15-20s:    0 (  0.0%) 
+      20-25s:    0 (  0.0%) 
+      25-30s:    0 (  0.0%) 
+        >30s:    0 (  0.0%) 
+[0:03:07] Metrics log: tests/results/2026-09-26-two-way/diagnostic-continuous-38.jsonl
+[0:03:07] Report: tests/results/2026-09-26-two-way/diagnostic-continuous-38.report

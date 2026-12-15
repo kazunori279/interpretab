@@ -41,7 +41,11 @@
  *                           conversation declares a source language to the model
  *                           and can carry a glossary; the tab direction is
  *                           always simultaneous and never can.
- *     --duration 3600       seconds
+ *     --model <id>          candidate model; no fallback
+ *     --replay <jsonl>      reuse sentences from a previous run, once in order
+ *     --follow-replay       wait for appended baseline rows until its summary exists
+ *     --continuous-input    diagnostic: send silence during idle periods, like a live mic
+ *     --duration 3600       seconds (replay also stops at the last sentence)
  *     --source en           the language actually spoken. Always used to pick
  *                           what to say; only declared to the model in
  *                           conversation mode.
@@ -52,12 +56,16 @@
  */
 
 import fs from "node:fs";
-import { buildSetup, isSimul } from "../lib/live-session.js";
+import { parseReplay, validateReplay } from "./soak-inputs.mjs";
+import { createHash } from "node:crypto";
+import { buildSetup, isSimul, modelFor } from "../lib/live-session.js";
 import { SessionLoop } from "../lib/session-loop.js";
 import { DEFAULTS } from "../lib/settings.js";
 import { LANGUAGES, SIMUL_LANGUAGES } from "../lib/languages.js";
 import { applyDisplayMap, buildDisplayMap, normalizeEntry, parseGlossaryCsv } from "../lib/glossary.js";
 import {
+  CHUNK,
+  JUDGE_MODEL,
   SCORE_BUCKETS,
   argOf,
   clock,
@@ -140,6 +148,12 @@ if (!["simul", "conversation"].includes(micMode)) {
   process.exit(2);
 }
 
+if (!Number.isFinite(durationSec) || durationSec <= 0) throw new Error("--duration must be positive");
+const replayPath = argOf("--replay");
+const followReplay = process.argv.includes("--follow-replay");
+const continuousInput = process.argv.includes("--continuous-input");
+let replay = replayPath ? parseReplay(fs.readFileSync(replayPath, "utf8"), { follow: followReplay }) : null;
+if (followReplay && !replayPath) throw new Error("--follow-replay requires --replay");
 const apiKey = readKey(keyFile);
 
 /**
@@ -174,14 +188,24 @@ const glossary = parseGlossaryCsv(fs.readFileSync(glossaryFile, "utf8"))
 const useGlossary = !simul;
 const displayMap = buildDisplayMap(useGlossary ? glossary : []);
 
+const model = argOf("--model", modelFor(direction, settings)).replace(/^models\//, "");
+if (!/^gemini-[a-z0-9.-]+$/.test(model)) throw new Error("Invalid --model id");
+const hash = value => createHash("sha256").update(value).digest("hex");
+const setup = buildSetup(direction, settings, useGlossary ? glossary : []);
+const setupHash = hash(JSON.stringify({ ...setup.setup, model: undefined }));
+const run = { model, source, target, voice, direction, micMode, judge: JUDGE_MODEL, setupHash,
+  inputMode: continuousInput ? "continuous" : "legacy-pauses" };
+if (replay) validateReplay(replay, run, glossary);
 const t0 = Date.now();
 const log = (line) => console.log(`[${clock(t0)}] ${line}`);
-const logFile = fs.createWriteStream(logPath, { flags: "a" });
+// Refuse to mix experiments or overwrite a replay source.
+const logFile = fs.createWriteStream(logPath, { fd: fs.openSync(logPath, "wx") });
 
 // ------------------------------------------------------------------- the loop
 
 /** Where events land. Swapped per iteration; null while the stream is settling. */
 let turn = null;
+let streamingInput = false;
 let staleEvents = 0;
 let lastEventAt = 0;
 
@@ -193,6 +217,7 @@ function newTurn() {
     outputPartial: "",
     audioBytes: 0,
     firstResponseAt: 0,
+    firstAudioAt: 0,
     lastTextAt: 0,
     turnCompleteAt: 0,
     complete: false,
@@ -204,18 +229,25 @@ const settle = (finals, partial) => (finals.length ? finals[finals.length - 1] :
 
 const { SessionClass, counts } = trackedSessionClass(log);
 
-let onReady;
-const ready = new Promise((resolve) => {
+let onReady, onFailure;
+const ready = new Promise((resolve, reject) => {
   onReady = resolve;
+  onFailure = reject;
 });
+let fatalError = null;
 
 const loop = new SessionLoop({
   apiKey,
-  setup: buildSetup(direction, settings, useGlossary ? glossary : []),
+  models: [model],
+  setup,
   SessionClass,
   now: () => Date.now(),
   onStatus: (state, detail) => {
     if (state === "connected") onReady();
+    if (state === "failed") {
+      fatalError = detail || "session failed";
+      onFailure(new Error(fatalError));
+    }
     if (state === "error" || state === "disconnected") log(`status: ${state}${detail ? ` (${detail})` : ""}`);
   },
   onEvent: (ev) => {
@@ -226,6 +258,7 @@ const loop = new SessionLoop({
     }
     if (ev.type === "audio") {
       turn.audioBytes += ev.buffer.byteLength;
+      turn.firstAudioAt ||= Date.now();
       turn.firstResponseAt ||= Date.now();
       return;
     }
@@ -329,6 +362,12 @@ async function runIteration(index, entry) {
   const goAwaysBefore = counts.goAways;
   const result = {
     index,
+    run,
+    audioBytes: 0,
+    firstAudioFromStreamStartSec: null,
+    firstResponseFromStreamStartSec: null,
+    firstResponseFromStreamEndSec: null,
+    responseComplete: false,
     original: "",
     inputTranscription: null,
     outputTranscription: null,
@@ -352,7 +391,7 @@ async function runIteration(index, entry) {
   };
 
   try {
-    result.original = await generateSentence(index, entry?.source);
+    result.original = replay ? replay[index].original : await generateSentence(index, entry?.source);
   } catch (err) {
     result.error = `generate: ${err.message}`;
     return finish();
@@ -361,18 +400,25 @@ async function runIteration(index, entry) {
   let pcm;
   try {
     pcm = speak(result.original, { voice });
+    result.pcmHash = hash(pcm);
+    if (replay && result.pcmHash !== replay[index].pcmHash) {
+      throw new Error("Replay PCM differs from baseline; use the same installed say voice");
+    }
   } catch (err) {
     result.error = `tts: ${err.message}`;
     return finish();
   }
 
   turn = newTurn();
+  const streamStartedAt = Date.now();
+  streamingInput = true;
   await streamPcm(loop, pcm);
   const speechDoneAt = Date.now();
   await streamSilence(loop, SILENCE_AFTER_SPEECH_MS);
+  streamingInput = false;
 
   const deadline = Date.now() + RESPONSE_TIMEOUT_MS;
-  while (Date.now() < deadline && !turn.complete) {
+  while (Date.now() < deadline && !turn.complete && !fatalError) {
     await sleep(100);
     // No turn boundary is coming for simultaneous translation, so the
     // transcript falling quiet ends it — back-dated to the last text, which
@@ -384,6 +430,14 @@ async function runIteration(index, entry) {
   }
 
   const done = turn;
+  turn = null; // Judge requests must not absorb frames into this result.
+  result.audioBytes = done.audioBytes;
+  result.responseComplete = Boolean(done.turnCompleteAt);
+  if (done.firstAudioAt) result.firstAudioFromStreamStartSec = (done.firstAudioAt - streamStartedAt) / 1000;
+  if (done.firstResponseAt) {
+    result.firstResponseFromStreamStartSec = (done.firstResponseAt - streamStartedAt) / 1000;
+    result.firstResponseFromStreamEndSec = (done.firstResponseAt - speechDoneAt) / 1000;
+  }
   const inputText = settle(done.inputFinals, done.inputPartial);
   const rawOutput = settle(done.outputFinals, done.outputPartial);
   // The same post-processing the side panel and the captions see, so a glossary
@@ -417,8 +471,8 @@ async function runIteration(index, entry) {
     }
   }
 
-  if (!outputText) {
-    result.error = "no response";
+  if (fatalError || !outputText || !done.audioBytes || !result.responseComplete) {
+    result.error = fatalError || (!outputText ? "no response" : !done.audioBytes ? "no audio" : "response timeout");
     return finish();
   }
 
@@ -432,6 +486,7 @@ async function runIteration(index, entry) {
 
 // ---------------------------------------------------------------------- start
 
+log(`model: ${model}; judge: ${JUDGE_MODEL}`);
 log(
   `${direction}${direction === "mic" ? ` (${micMode})` : ""}: ` +
     `${source} → ${target}, ${durationSec}s, voice ${voice}`
@@ -443,8 +498,21 @@ log(
       : "not applicable to the simultaneous-translation model"
   }`
 );
+const startupTimer = setTimeout(() => onFailure(new Error("setup timed out after 45s")), 45000);
 loop.start();
-await ready;
+try {
+  await ready;
+} catch (err) {
+  loop.close();
+  logFile.end();
+  clearTimeout(startupTimer);
+  console.error(`Soak startup failed: ${err.message}`);
+  process.exit(1);
+}
+clearTimeout(startupTimer);
+const silenceTimer = continuousInput ? setInterval(() => {
+  if (!streamingInput) loop.send(new ArrayBuffer(CHUNK));
+}, 32) : null;
 
 const stats = {
   iterations: 0,
@@ -458,11 +526,28 @@ const stats = {
 let iteration = 0;
 let glossaryCursor = 0;
 
-while ((Date.now() - t0) / 1000 < durationSec) {
+while ((Date.now() - t0) / 1000 < durationSec && !fatalError) {
+  if (replay && iteration >= replay.length) {
+    if (!followReplay) break;
+    // Only complete newline-delimited records are safe while the baseline writes.
+    await sleep(1000);
+    const data = fs.readFileSync(replayPath, "utf8");
+    try {
+      replay = validateReplay(parseReplay(data, { follow: true }), run, glossary, replay);
+    } catch (err) {
+      fatalError = err.message;
+      break;
+    }
+    if (iteration >= replay.length) {
+      if (fs.existsSync(replayPath.replace(/\.jsonl$/, "") + ".summary.json")) break;
+      continue;
+    }
+  }
   await settleStream();
   // Every third sentence carries a term, taken in order rather than at random,
   // so a run covers the whole CSV instead of re-testing the same few entries.
   const entry =
+    replay ? glossary.find(e => e.source === replay[iteration].glossaryTerm) :
     useGlossary && iteration % GLOSSARY_EVERY === 0
       ? glossary[glossaryCursor++ % glossary.length]
       : null;
@@ -501,7 +586,10 @@ while ((Date.now() - t0) / 1000 < durationSec) {
   if (remaining > 0) log(`         [${(durationSec - remaining).toFixed(0)}s / ${durationSec}s elapsed, ${remaining.toFixed(0)}s remaining]`);
 }
 
+clearInterval(silenceTimer);
 loop.close();
+// The summary is the follower's completion marker: flush every row before publishing it.
+await new Promise(resolve => logFile.end(resolve));
 
 // --------------------------------------------------------------------- report
 
@@ -509,6 +597,12 @@ const ok = stats.results.filter((r) => !r.error);
 const scored = stats.passed + stats.failed;
 const report = [];
 report.push(`\n[${clock(t0)}] === SUMMARY ===`);
+report.push(`Model: ${model} | Judge: ${JUDGE_MODEL} | ${direction}/${micMode} | ${source} → ${target} | Voice: ${voice}`);
+if (fatalError) report.push(`Terminal session failure: ${fatalError}`);
+fs.writeFileSync(logPath.replace(/\.jsonl$/, "") + ".summary.json", JSON.stringify({
+  run, durationSec: (Date.now() - t0) / 1000, counts, fatalError,
+  iterations: stats.iterations, passed: stats.passed, errors: stats.errors,
+}, null, 2) + "\n");
 report.push(
   `Duration: ${((Date.now() - t0) / 1000).toFixed(0)}s | Iterations: ${stats.iterations} | ` +
     `Passed: ${stats.passed}/${stats.iterations} (${((100 * stats.passed) / (stats.iterations || 1)).toFixed(1)}%) | ` +
@@ -581,9 +675,8 @@ for (const line of report) console.log(line);
 
 const reportPath = logPath.replace(/\.jsonl$/, "") + ".report";
 fs.writeFileSync(reportPath, report.join("\n") + "\n");
-logFile.end();
 log(`Metrics log: ${logPath}`);
 log(`Report: ${reportPath}`);
 
 await sleep(100); // let the sockets go before the process does
-process.exit(stats.errors === 0 && stats.passed > 0 ? 0 : 1);
+process.exit(!fatalError && stats.errors === 0 && stats.failed === 0 && stats.passed > 0 ? 0 : 1);

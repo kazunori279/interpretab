@@ -1532,6 +1532,12 @@ Japanese often enough to be the less reliable witness. Everything else remains c
 What the original could not report, this does: the session count and the handovers, because
 `SessionLoop` runs in-process. Iterations that straddled a handover are marked in the log.
 
+To evaluate a replacement before changing client defaults, see
+[the model comparison procedure](tests/MODEL-COMPARISON.md). The soak accepts `--model`
+without fallback and `--replay` to reuse a baseline's sentences. Logs must have new filenames;
+each row records the model, setup fingerprint and input PCM fingerprint. A `.summary.json`
+beside each log records session counts and terminal failures.
+
 **`tests/conversation.mjs` — does it hear both people?**
 
 ```bash
@@ -2042,6 +2048,54 @@ Zero errors across 350 combined turns. Both models saw only **one `goAway` in th
 server closes. On `gemini-4-live`, glossary adherence improved substantially: **51/61 (83.6%)**
 captioned as configured and **44/61 (72.1%)** spoken with the configured pronunciation (up from 30%
 spoken pronunciation in the earlier soak below), with a 9.69/10 average score on glossary turns.
+
+### Model comparison — September 26, 2026, two-way conversation
+
+**Keep the current conversation default.** We compared `gemini-3.1-flash-live-preview`
+with `gemini-3.8-live` using the production conversation setup. Each condition replayed
+336 identical English → Japanese inputs, with matching audio PCM hashes, synthetic speech
+and a 101-entry glossary. Each run lasted approximately 66–70 minutes.
+
+| Input condition | Metric | 3.1 | 3.8 |
+|---|---|---:|---:|
+| Continuous PCM, including idle silence | Passed | 328/336 (97.6%) | 261/336 (77.7%) |
+| Continuous PCM, including idle silence | Mean score / 10 | 9.704 | 8.530 |
+| Continuous PCM, including idle silence | First audio p95 | 0.590 s | 1.025 s |
+| Continuous PCM, including idle silence | Missing responses | 1 | 0 |
+| Existing soak input pattern | Passed | 330/336 (98.2%) | 311/336 (92.6%) |
+| Existing soak input pattern | Mean score / 10 | 9.804 | 9.588 |
+| Existing soak input pattern | First audio p95 | 0.168 s | 1.083 s |
+| Existing soak input pattern | Missing responses | 0 | 6 |
+
+Latency is measured from the end of input audio streaming, including one second of trailing
+silence; missing responses are excluded from latency statistics. Pass rates include all
+attempts, while mean scores include only scored responses. Scoring uses output transcripts
+and `gemini-2.5-flash-lite`, rather than independent listening to the output audio.
+
+3.8 matched more configured glossary pronunciations in its transcripts: 88/112 versus
+60/112 with continuous input, and 96/112 versus 72/112 with the existing input pattern.
+That improvement came with more incomplete or broken translations; continuous input also
+produced unwanted “no speech” caption markers on seven 3.8 turns, versus none on 3.1.
+All opened sessions became ready, with no connection failures or server disconnects.
+
+A separate 12-utterance English/Japanese conversation test, with the duplex gate and playback
+waiting modeled, had no ignored utterances or source-language restatements on either model.
+Mean scores were 9.83 for 3.1 and 9.42 for 3.8. The long soaks used one-way inputs without
+the gate, so they do not establish hour-long alternating-conversation reliability.
+
+The existing soak pauses audio without sending `audioStreamEnd`, which limits attribution
+of its missing responses to the model. The continuous-input control avoids that pause.
+3.8 also emitted `generationComplete` and `turnComplete` separately, approximately five
+seconds apart in a wire sample; the client currently maps both to an internal completion
+event. Turn handling and actual browser audio, captions and echo suppression need further
+investigation before a default change. These results describe this client configuration
+and synthetic language pair, not model quality in isolation.
+
+The defaults remain **3.1 for two-way conversation** and **3.5 for simultaneous translation**;
+3.8 was tested only with the conversation setup. Full results, examples and limitations:
+[English report](tests/results/2026-09-26-two-way/REPORT.en.md) ·
+[日本語レポート](tests/results/2026-09-26-two-way/REPORT.ja.md).
+See the [comparison procedure](tests/MODEL-COMPARISON.md) to reproduce the tests.
 
 ### Soak results — 1 hour, microphone, the conversation model, en → ja
 

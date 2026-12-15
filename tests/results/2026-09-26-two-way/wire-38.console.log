@@ -1,0 +1,498 @@
+[0.1s] preflight: key accepted, identified as interpretab/1.0.4
+[0.1s] session 1: opening
+[0.1s] status: connecting
+[0.3s] session 1 frame: {
+  "setupComplete": {}
+}
+
+[0.3s] status: connected
+[0.3s] mic (conversation) on gemini-3.8-live: streaming 4.7s of speech
+[0.3s] session 1: ready
+[0.5s] session 1 frame: {
+  "sessionResumptionUpdate": {
+      "newHandle": "[redacted]"
+    "resumable": true
+  }
+}
+
+[0.7s] session 1 frame: {
+  "voiceActivity": {
+    "type": "ACTIVITY_START",
+    "audioOffset": "0.160s"
+  }
+}
+
+[6.4s] session 1 frame: {}
+
+[6.4s] session 1 frame: {}
+
+[6.4s] session 1 frame: {}
+
+[6.4s] session 1 frame: {
+  "serverContent": {
+    "inputTranscription": {
+      "text": "We need to confirm the factory visit for next Wednesday before booking our train tickets."
+    }
+  }
+}
+
+[6.4s] session 1 frame: {
+  "voiceActivity": {
+    "type": "ACTIVITY_END",
+    "audioOffset": "5.800s"
+  }
+}
+
+[6.4s] session 1 frame: {
+  "serverContent": {}
+}
+
+[6.4s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    },
+    "outputTranscription": {
+      "text": "来週水曜日の工場訪問につ"
+    }
+  }
+}
+
+[6.4s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[6.4s] session 1 frame: {}
+
+[6.4s] session 1 frame: {}
+
+[6.4s] session 1 frame: {}
+
+[6.4s] session 1 frame: {}
+
+[6.4s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[6.4s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[6.4s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[6.4s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[6.5s] session 1 frame: {}
+
+[6.5s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    },
+    "outputTranscription": {}
+  }
+}
+
+[6.5s] session 1 frame: {}
+
+[6.5s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[6.5s] session 1 frame: {}
+
+[6.5s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[6.7s] session 1 frame: {}
+
+[6.7s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    },
+    "outputTranscription": {
+      "text": "いて、電車の切"
+    }
+  }
+}
+
+[6.7s] session 1 frame: {}
+
+[6.7s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[6.7s] session 1 frame: {}
+
+[6.7s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[7.0s] session 1 frame: {}
+
+[7.0s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    },
+    "outputTranscription": {
+      "text": "符を予約する前"
+    }
+  }
+}
+
+[7.0s] session 1 frame: {}
+
+[7.0s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[7.1s] session 1 frame: {}
+
+[7.1s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    },
+    "outputTranscription": {
+      "text": "に確認しておかな"
+    }
+  }
+}
+
+[7.2s] session 1 frame: {}
+
+[7.2s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[7.3s] session 1 frame: {}
+
+[7.3s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[7.4s] session 1 frame: {}
+
+[7.4s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    },
+    "outputTranscription": {
+      "text": "ければなりません。"
+    }
+  }
+}
+
+[7.4s] session 1 frame: {}
+
+[7.4s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[7.5s] session 1 frame: {}
+
+[7.5s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[7.5s] session 1 frame: {}
+
+[7.5s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[7.6s] session 1 frame: {}
+
+[7.6s] session 1 frame: {
+  "serverContent": {
+    "modelTurn": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "audio/pcm;rate=24000",
+            "data":"…"
+          }
+        }
+      ],
+      "role": "model"
+    }
+  }
+}
+
+[7.6s] session 1 frame: {
+  "serverContent": {
+    "generationComplete": true
+  }
+}
+
+[7.6s] event: {"type":"turnComplete"}
+[12.7s] session 1 frame: {
+  "serverContent": {
+    "turnComplete": true
+  },
+  "usageMetadata": {
+    "promptTokenCount": 1083,
+    "responseTokenCount": 162,
+    "totalTokenCount": 1245,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 729
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 327
+      }
+    ],
+    "responseTokensDetails": [
+      {
+        "modality":
+[12.7s] event: {"type":"turnComplete"}
+
+--- after 20.8s ---
+heard   : We need to confirm the factory visit for next Wednesday before booking our train tickets.
+said    : 来週水曜日の工場訪問について、電車の切符を予約する前に確認しておかなければなりません。
+audio   : 300482 bytes ≈ 6.3s at 24 kHz
+turns   : 2
+sessions: 1 opened, 1 ready, 0 failed
+goAways : 0 | server closes: 0
+max gap : 0.0s between output audio frames
+usage   : 20s in, 6s out ≈ $0.01 on gemini-3.8-live — what the side panel shows
+  server: 1 frames — summed 1245, largest 1245, last 1245; the audio clock says 649
+  per-frame totals never fell — cumulative, unless every turn happened to be longer than the last

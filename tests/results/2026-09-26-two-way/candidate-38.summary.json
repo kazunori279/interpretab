@@ -1,0 +1,24 @@
+{
+  "run": {
+    "model": "gemini-3.8-live",
+    "source": "en",
+    "target": "ja",
+    "voice": "Samantha",
+    "direction": "mic",
+    "micMode": "conversation",
+    "judge": "gemini-2.5-flash-lite",
+    "setupHash": "87e36499a58643969ae12c9f30b3cbfe03641916ac34ff585d276c71353da01b"
+  },
+  "durationSec": 4216.529,
+  "counts": {
+    "opened": 2,
+    "ready": 2,
+    "failed": 0,
+    "closed": 0,
+    "goAways": 1
+  },
+  "fatalError": null,
+  "iterations": 336,
+  "passed": 311,
+  "errors": 6
+}

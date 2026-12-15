@@ -1,0 +1,59 @@
+
+[1:10:16] === SUMMARY ===
+Model: gemini-3.8-live | Judge: gemini-2.5-flash-lite | mic/conversation | en → ja | Voice: Samantha
+Duration: 4217s | Iterations: 336 | Passed: 311/336 (92.6%) | Avg score: 9.6/10 | Errors: 6
+Sessions: 2 opened, 2 ready, 0 failed | goAway: 1 | server closes: 0 | handovers mid-sentence: 1
+Glossary: 96/111 terms captioned as configured (86.5%) | 96/111 spoken with the configured pronunciation (86.5%)
+
+  Translation Score (n=330)
+  min=0.00  avg=9.59  p50=10.00  p90=10.00  p99=10.00  max=10.00
+         0-2:    4 (  1.2%) 
+         3-4:    2 (  0.6%) 
+         5-6:    9 (  2.7%) 
+         7-8:    9 (  2.7%) 
+        9-10:  306 ( 92.7%) ##############################
+
+  Glossary Iteration Score (n=111)
+  min=2.00  avg=9.66  p50=10.00  p90=10.00  p99=10.00  max=10.00
+         0-2:    1 (  0.9%) 
+         3-4:    0 (  0.0%) 
+         5-6:    4 (  3.6%) #
+         7-8:    3 (  2.7%) 
+        9-10:  103 ( 92.8%) ##############################
+
+  First Response (speech-end to first audio/transcript) (n=330)
+  min=0.00  avg=0.34  p50=0.15  p90=0.97  p99=1.33  max=2.22
+         =0s:   99 ( 30.0%) ##############################
+      0-0.1s:   46 ( 13.9%) #############
+    0.1-0.5s:   81 ( 24.5%) ########################
+      0.5-1s:   75 ( 22.7%) ######################
+        1-2s:   27 (  8.2%) ########
+        2-5s:    2 (  0.6%) 
+         >5s:    0 (  0.0%) 
+
+  Turn Complete (speech-end to full translation) (n=330)
+  min=0.00  avg=1.60  p50=1.55  p90=2.43  p99=3.04  max=3.42
+         <2s:  237 ( 71.8%) ##############################
+        2-3s:   89 ( 27.0%) ###########
+        3-4s:    4 (  1.2%) 
+        4-5s:    0 (  0.0%) 
+        5-7s:    0 (  0.0%) 
+       7-10s:    0 (  0.0%) 
+        >10s:    0 (  0.0%) 
+
+  Input Transcription Score (n=336)
+  min=1.00  avg=9.22  p50=10.00  p90=10.00  p99=10.00  max=10.00
+         0-2:    8 (  2.4%) 
+         3-4:    7 (  2.1%) 
+         5-6:    6 (  1.8%) 
+         7-8:   36 ( 10.7%) ###
+        9-10:  279 ( 83.0%) ##############################
+
+  Total Iteration Time (n=330)
+  min=9.26  avg=11.23  p50=11.17  p90=12.31  p99=13.34  max=13.73
+        <10s:   17 (  5.2%) #
+      10-15s:  313 ( 94.8%) ##############################
+      15-20s:    0 (  0.0%) 
+      20-25s:    0 (  0.0%) 
+      25-30s:    0 (  0.0%) 
+        >30s:    0 (  0.0%) 

@@ -1,0 +1,53 @@
+[0:00:00] model: gemini-3.1-flash-live-preview
+[0:00:00] conversation mode: English (A, Samantha) ↔ Japanese (B, Kyoko)
+[0:00:00] duplex gate: on, as it ships | reply gap: 300ms after the interpreter stops | turns: 12
+[0:00:00] dialogue: 12 lines, 6 from A
+[0:00:07] session 1: opening
+[0:00:07] session 1: ready
+[0:00:16] #0 A/en answered | "We need to schedule that factory visit for n" -> "来月、工場訪問を予約しなきゃいけませんよね?"
+[0:00:26] #1 B/ja answered | "はい、そうなんです、いつが一番いいかなと思ってたんです。" -> "Yes, that's right. I was wondering when woul"
+[0:00:36] #2 A/en answered | "How about the second week, perhaps Tuesday o" -> "2週目はどうでしょうか?火曜か水曜とか?"
+[0:00:47] #3 B/ja answered | "どちらの日も大丈夫なんですが、水曜日の方が少し良いかもしれません。" -> "Either day works for me, but Wednesday might"
+[0:00:58] #4 A/en answered | "Great, let’s aim for Wednesday then, assumin" -> "いいですね、では水曜日にしましょう。確認が取れたらの話ですが。"
+[0:01:10] #5 B/ja answered | "今日、工場長に都合を確認して連絡しますね。" -> "I'll check with the factory manager today to"
+[0:01:19] #6 A/en answered | "Will they need any specific information from" -> "事前に何か特別な情報が必要になりますかね?"
+[0:01:31] #7 B/ja answered | "いつも参加者の大まかな人数と、私たちの目的を聞きたがりますから。" -> "They usually want to know the rough number o"
+[0:01:42] #8 A/en answered | "I can put together a quick list of who will " -> "参加予定者の簡単なリストを作れますよ。"
+[0:01:52] #9 B/ja answered | "素晴らしいです、私も希望の時間帯を確認しておきます。" -> "That's perfect. I'll also check on the prefe"
+[0:02:02] #10 A/en answered | "We should probably book our travel arrangeme" -> "確認が取れたら、早いうちに旅程を予約しないといけませんね。"
+[0:02:14] #11 B/ja answered | "もちろんです、最終的な日程が決まったら、それらを整理します。" -> "Of course. I'll arrange those once we have t"
+[0:02:14] scoring 12 answered utterance(s)
+
+[0:02:24] === SUMMARY ===
+Model: gemini-3.1-flash-live-preview
+English ↔ Japanese, conversation mode | duplex gate on | reply gap 300ms | 12 utterances
+Sessions: 1 opened, 1 ready, 0 failed | goAway: 0 | server closes: 0
+
+  Per speaker
+  A — English     6 spoken | ignored  0 (  0.0%) | restated  0 | avg score 9.7/10
+  B — Japanese    6 spoken | ignored  0 (  0.0%) | restated  0 | avg score 10.0/10
+
+  Cause
+  duplex gate  — 0 utterance(s) lost speech off the front (0 of those ignored); 12 went out whole (0 ignored)
+  echo guard   — of the 12 that went out whole: 0/11 ignored after the interpreter had just spoken that speaker's own language, 0/1 otherwise
+
+  Interpretation Score (n=12)
+  min=9.00  avg=9.83  p50=10.00  p90=10.00  p99=10.00  max=10.00
+         0-2:    0 (  0.0%) 
+         3-4:    0 (  0.0%) 
+         5-6:    0 (  0.0%) 
+         7-8:    0 (  0.0%) 
+        9-10:   12 (100.0%) ##############################
+
+  First Response (speech-end to first audio/transcript) (n=12)
+  min=0.08  avg=0.19  p50=0.18  p90=0.32  p99=0.36  max=0.36
+         =0s:    0 (  0.0%) 
+      0-0.5s:   12 (100.0%) ##############################
+      0.5-1s:    0 (  0.0%) 
+        1-2s:    0 (  0.0%) 
+        2-5s:    0 (  0.0%) 
+         >5s:    0 (  0.0%) 
+
+Not reproduced this run: every utterance came back interpreted.
+[0:02:24] Metrics log: tests/results/2026-09-26-two-way/conversation-31.jsonl
+[0:02:24] Report: tests/results/2026-09-26-two-way/conversation-31.report

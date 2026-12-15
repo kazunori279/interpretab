@@ -1,0 +1,758 @@
+[0:00:00] model: gemini-3.8-live; judge: gemini-2.5-flash-lite
+[0:00:00] mic (conversation): en → ja, 7200s, voice Samantha
+[0:00:00] glossary: 101 entries from /Users/kaz/Documents/GitHub/interpretab/tests/soak-glossary.csv
+[0:00:00] session 1: opening
+[0:00:00] session 1: ready
+[0:00:13] #0 PASS (10/10) (12.4s) 1.5s GLOSS✓ Kubernetes | "We are migrating our containerized applications to" -> "スケーラビリティと管理を向上させるため、コンテナ化されたアプリケーションをKub"
+[0:00:13]          [13s / 7200s elapsed, 7187s remaining]
+[0:00:25] #1 FAIL (1/10) (11.9s) 1.0s | "Mountains shape landscapes and influence cultures " -> "ヌーサイトランド山さまざまな地理的地域にわたる文化を考察します。" | The translation incorrectly interprets "Mountains" as a proper noun and misinterprets "shape landscapes and influence cultures" as "considers cultures."
+[0:00:25]          [26s / 7200s elapsed, 7174s remaining]
+[0:00:36] #2 PASS (10/10) (10.9s) 1.4s | "Freshly baked bread fills the kitchen with an irre" -> "焼きたてのパンの、たまらなくあたたかい香りがキッチンを満たします。"
+[0:00:36]          [37s / 7200s elapsed, 7163s remaining]
+[0:00:48] #3 PASS (10/10) (10.7s) 0.6s GLOSS✓ Cloud Run | "My team deployed the new microservice on Cloud Run" -> "チームは、そのスケーラビリティを活かすために、新しいマイクロサービスをCloud"
+[0:00:48]          [48s / 7200s elapsed, 7152s remaining]
+[0:00:59] #4 PASS (9/10) (11.2s) 1.3s | "Understanding nature's intricate laws unlocks huma" -> "自然の複雑さを理解することで、人類の科学的可能性が引き出されます。"
+[0:00:59]          [60s / 7200s elapsed, 7140s remaining]
+[0:01:12] #5 PASS (10/10) (11.8s) 1.3s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動とバランスの良い食事は、健康と体調を最適に保つために不可欠です。"
+[0:01:12]          [72s / 7200s elapsed, 7128s remaining]
+[0:01:24] #6 PASS (10/10) (11.5s) 1.0s GLOSS✓ Gemini | "The Gemini space program achieved remarkable feats" -> "Gemini宇宙計画は、有人宇宙飛行の歴史において目覚ましい偉業を達成しました。"
+[0:01:24]          [84s / 7200s elapsed, 7116s remaining]
+[0:01:35] #7 PASS (10/10) (11.0s) 1.7s | "Ancient civilizations' enduring monuments reveal t" -> "古代文明の不朽のモニュメントは、その豊かな文化的遺産を明らかにしています。"
+[0:01:35]          [96s / 7200s elapsed, 7104s remaining]
+[0:01:47] #8 FAIL (0/10) (11.7s) 0.8s | "Regular exercise and a balanced diet are key to ma" -> "<no speech detected>健康を維持し、病気を予防するための鍵です" | The Japanese translation is incomplete and missing the subject phrase "Regular exercise and a balanced diet".
+[0:01:47]          [108s / 7200s elapsed, 7092s remaining]
+[0:02:00] #9 PASS (10/10) (11.7s) 1.8s GLOSS✓ Vertex AI | "Vertex AI provides powerful tools for building and" -> "Vertex AIは、機械学習モデルを効率的に構築およびデプロイするための強力な"
+[0:02:00]          [120s / 7200s elapsed, 7080s remaining]
+[0:02:10] #10 PASS (10/10) (10.0s) 1.1s | "Crisp autumn air signals the coming of winter's ge" -> "冷涼な秋の空気は、冬の穏やかな降雪の訪れを告げています。"
+[0:02:10]          [131s / 7200s elapsed, 7069s remaining]
+[0:02:21] #11 PASS (10/10) (10.8s) 1.1s | "Each morning, I brew coffee and scan the news befo" -> "毎朝、仕事の前にコーヒーを淹れてニュースをチェックします。"
+[0:02:21]          [142s / 7200s elapsed, 7058s remaining]
+[0:02:23] dropped 2 event(s) left over from the previous turn
+[0:02:33] #12 PASS (10/10) (10.5s) 2.0s GLOSS✓ TensorFlow | "I'm learning to build advanced machine learning mo" -> "TensorFlowを使って高度な機械学習モデルを構築する方法を学んでいます。"
+[0:02:33]          [154s / 7200s elapsed, 7046s remaining]
+[0:02:45] #13 PASS (10/10) (11.6s) 2.5s | "Ethical philosophy guides us in discerning right f" -> "倫理哲学は、正しいことと間違っていることを見分ける指針となり、徳のある生き方を導"
+[0:02:45]          [166s / 7200s elapsed, 7034s remaining]
+[0:02:58] #14 PASS (9/10) (12.5s) 1.1s | "Software engineering transforms complex ideas into" -> "ソフトウェアエンジニアリング革新的なコードを通じて、アイデアを機能的な技術に変え"
+[0:02:58]          [179s / 7200s elapsed, 7021s remaining]
+[0:03:10] #15 PASS (10/10) (11.3s) 2.1s GLOSS✓ BigQuery | "We analyzed terabytes of data using BigQuery for o" -> "最新のマーケティングインサイトを得るため、BigQueryを使用してテラバイト単"
+[0:03:10]          [190s / 7200s elapsed, 7010s remaining]
+[0:03:21] #16 PASS (10/10) (10.5s) 1.4s | "Freshly baked bread fills the kitchen with a warm," -> "焼きたてのパンの温かく心地よい香りが、キッチンを満たします。"
+[0:03:21]          [201s / 7200s elapsed, 6999s remaining]
+[0:03:32] #17 PASS (10/10) (10.9s) 1.9s | "Strategic investments fuel long-term business grow" -> "戦略的投資は、長期的なビジネスの成長と財務の安定を促進します。"
+[0:03:32]          [213s / 7200s elapsed, 6987s remaining]
+[0:03:44] #18 FAIL (3/10) (11.3s) 0.7s GLOSS✗ Firestore | "The new app uses Firestore to efficiently store an" -> "リアルタイムでユーザーデータを取得するため、" | The translation is incomplete and only covers a portion of the original sentence.
+[0:03:44]          [225s / 7200s elapsed, 6975s remaining]
+[0:03:56] #19 PASS (10/10) (11.6s) 1.3s | "Regular exercise and a balanced diet are essential" -> "定期的な運動とバランスの良い食事は、健康的でアクティブなライフスタイルの鍵です。"
+[0:03:56]          [237s / 7200s elapsed, 6963s remaining]
+[0:04:09] #20 PASS (10/10) (12.1s) 2.1s | "Art and music together create a symphony for the s" -> "アートと音楽が融合し、五感のための交響曲、つまり視覚と聴覚の美しい対話が生まれま"
+[0:04:09]          [249s / 7200s elapsed, 6951s remaining]
+[0:04:21] #21 PASS (10/10) (12.0s) 1.2s GLOSS✓ Cloud Spanner | "Our application leverages Cloud Spanner for consis" -> "私たちのアプリケーションは、一貫性のあるグローバルなデータベーストランザクション"
+[0:04:21]          [262s / 7200s elapsed, 6938s remaining]
+[0:04:33] #22 PASS (9/10) (11.7s) 0.3s | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動とバランスの良い食事は、予防医学の基本です。"
+[0:04:33]          [274s / 7200s elapsed, 6926s remaining]
+[0:04:46] #23 PASS (10/10) (12.0s) 1.3s | "Lifelong learning fuels curiosity, transforming ch" -> "生涯学習は好奇心を刺激し、困難を成長の機会に変えます。"
+[0:04:46]          [287s / 7200s elapsed, 6913s remaining]
+[0:04:58] #24 FAIL (4/10) (11.8s) 1.1s GLOSS✗ Pub/Sub | "The new system uses Pub/Sub to efficiently deliver" -> "接続されているすべてのクライアントにリアルタイムの更新を配信します。" | The Japanese translation omits the crucial detail that the "new system" uses "Pub/Sub" for efficient delivery.
+[0:04:58]          [299s / 7200s elapsed, 6901s remaining]
+[0:05:10] #25 PASS (10/10) (11.2s) 0.9s | "Morning coffee and a quiet read usually start my b" -> "朝のコーヒーと静かな読書が、私の忙しく生産的な一日をいつも始めてくれます。"
+[0:05:10]          [311s / 7200s elapsed, 6889s remaining]
+[0:05:23] #26 PASS (10/10) (12.1s) 1.8s | "Global leaders convene to address escalating clima" -> "世界の指導者たちは、拡大する気候変動の影響や国際的な協力に対処するために集まりま"
+[0:05:23]          [323s / 7200s elapsed, 6877s remaining]
+[0:05:34] #27 PASS (10/10) (10.9s) 2.2s GLOSS✓ Dataflow | "The Dataflow pipeline efficiently processed stream" -> "Dataflow パイプラインは、低レイテンシーでストリーミングデータを効率的に"
+[0:05:34]          [335s / 7200s elapsed, 6865s remaining]
+[0:05:45] #28 PASS (10/10) (10.5s) 1.4s | "Software engineering crafts intricate digital worl" -> "ソフトウェアエンジニアリングは、思慮深いコードを通じて複雑なデジタル世界を構築し"
+[0:05:45]          [346s / 7200s elapsed, 6854s remaining]
+[0:05:57] #29 PASS (10/10) (11.3s) 1.3s | "Vast mountain ranges shape continents and influenc" -> "雄大な山脈は大陸の形を形成し、人類の移動の流れに影響を与えます。"
+[0:05:57]          [357s / 7200s elapsed, 6843s remaining]
+[0:06:07] #30 PASS (10/10) (10.1s) 1.0s GLOSS✓ Anthos | "The young Anthos seedling thrived under the bright" -> "Anthosの若い苗は、明るい温室の光の下で元気に育ちました。"
+[0:06:07]          [368s / 7200s elapsed, 6832s remaining]
+[0:06:19] #31 PASS (9/10) (10.7s) 0.7s | "Investors often seek stable returns in uncertain e" -> "投資家は安定した経済環境を求める傾向があります。"
+[0:06:19]          [379s / 7200s elapsed, 6821s remaining]
+[0:06:31] #32 PASS (10/10) (11.8s) 1.5s | "Observing nature's intricate patterns reveals the " -> "自然の複雑なパターンを観察することで、科学の原則が実際に機能している姿の優雅さが"
+[0:06:31]          [391s / 7200s elapsed, 6809s remaining]
+[0:06:42] #33 FAIL (4/10) (10.6s) 0.0s GLOSS✓ Istio | "We use Istio to manage and secure our microservice" -> "私たちはIstioを利用して、当社の" | The Japanese translation is incomplete and does not convey the full meaning of the original English sentence.
+[0:06:42]          [403s / 7200s elapsed, 6797s remaining]
+[0:06:43] dropped 2 event(s) left over from the previous turn
+[0:06:54] #34 PASS (10/10) (11.4s) 1.8s | "Art and music share a profound ability to evoke em" -> "アートと音楽は、言葉を用いずに感情を呼び起こし、物語を語るという深い能力を共有し"
+[0:06:54]          [415s / 7200s elapsed, 6785s remaining]
+[0:07:07] #35 FAIL (3/10) (11.7s) 0.8s | "Ancient civilizations shaped our modern world thro" -> "古代文明永続的な革新と多様な伝統。" | The Japanese translation is a literal word-for-word translation that omits the crucial grammatical structure and verb, making it incomplete and nonsensical.
+[0:07:07]          [427s / 7200s elapsed, 6773s remaining]
+[0:07:19] #36 PASS (9/10) (11.9s) 1.3s GLOSS✓ gRPC | "We're building a new microservice architecture usi" -> "新しいマイクロサービスを構築しています。効率的な通信にはgRPCを使用します。"
+[0:07:19]          [439s / 7200s elapsed, 6761s remaining]
+[0:07:31] #37 PASS (10/10) (11.6s) 1.2s | "Lifelong learning empowers individuals to adapt an" -> "生涯学習は、人々が絶え間なく変化する世界に適応し、成長することを可能にします。"
+[0:07:31]          [452s / 7200s elapsed, 6748s remaining]
+[0:07:42] #38 PASS (10/10) (10.6s) 1.3s | "Autumn leaves painted the landscape in vibrant hue" -> "空気が冷涼になるにつれて、紅葉が風景を鮮やかな色に染め上げました。"
+[0:07:42]          [463s / 7200s elapsed, 6737s remaining]
+[0:07:53] #39 FAIL (3/10) (10.6s) 0.7s GLOSS✗ Protocol Buffers | "We implemented Protocol Buffers for efficient inte" -> "実装しました効率的なサービス間の通信を" | The Japanese translation is grammatically incorrect and the word order makes it difficult to understand the intended meaning.
+[0:07:53]          [474s / 7200s elapsed, 6726s remaining]
+[0:08:06] #40 PASS (10/10) (11.9s) 1.4s | "World leaders convened for urgent talks addressing" -> "世界の指導者たちは、深刻化する世界的な経済課題に対処するための緊急協議に集まりま"
+[0:08:06]          [486s / 7200s elapsed, 6714s remaining]
+[0:08:18] #41 PASS (10/10) (11.4s) 1.2s | "Ethical philosophy guides our choices, exploring w" -> "倫理哲学は私たちの選択を導き、何が正しく、どのように行動すべきかを探求します。"
+[0:08:18]          [498s / 7200s elapsed, 6702s remaining]
+[0:08:29] #42 PASS (10/10) (10.8s) 1.2s GLOSS✓ Docker | "I will use Docker to containerize the new applicat" -> "デプロイを簡単にするために、Dockerを使用して新しいアプリケーションをコンテ"
+[0:08:29]          [509s / 7200s elapsed, 6691s remaining]
+[0:08:41] #43 PASS (10/10) (11.3s) 1.3s | "Exploring diverse landscapes reveals the Earth's i" -> "さまざまな風景を探索することで、地球の信じられないような地理的驚異が明らかになり"
+[0:08:41]          [521s / 7200s elapsed, 6679s remaining]
+[0:08:53] #44 FAIL (7/10) (11.3s) 0.7s | "Fresh herbs elevate simple dishes into culinary ma" -> "新鮮なハーブが引き立てる鮮やかな風味で料理の傑作を引き立てる。" | The translation is slightly awkward as it uses "elevate" twice, once literally translated as "引き立てる" (hikitateru) and then again as a verb modifying "masterpieces."
+[0:08:53]          [533s / 7200s elapsed, 6667s remaining]
+[0:09:04] #45 PASS (10/10) (10.7s) 1.5s GLOSS✗ Terraform | "The goal is to someday terraform Mars into a habit" -> "目標は、いつか火星をテラフォーミングして、人類の居住可能な新しい住処にすることで"
+[0:09:04]          [544s / 7200s elapsed, 6656s remaining]
+[0:09:15] #46 FAIL (4/10) (11.1s) 1.2s | "The forest's intricate ecosystem thrives on the de" -> "森生と死の微妙なバランスによって成り立っています。" | The translation omits a significant portion of the original meaning, specifically the concept of an "intricate ecosystem" and "thrives".
+[0:09:15]          [556s / 7200s elapsed, 6644s remaining]
+[0:09:27] #47 FAIL (5/10) (11.5s) 1.8s | "Regular exercise boosts energy levels and improves" -> "定期的な運動は活力を定期的な運動は、エネルギーレベルや全体的な身体的・精神的な健" | The Japanese translation contains a significant repetition of the phrase "定期的な運動は" (regular exercise), making it grammatically incorrect and awkward.
+[0:09:27]          [568s / 7200s elapsed, 6632s remaining]
+[0:09:39] #48 PASS (10/10) (11.0s) 1.7s GLOSS✓ Jenkins | "The team relies on Jenkins to automate their daily" -> "チームはJenkinsを活用して、日々のソフトウェアビルドとデプロイを自動化して"
+[0:09:39]          [579s / 7200s elapsed, 6621s remaining]
+[0:09:51] #49 FAIL (4/10) (11.3s) 1.3s | "Ancient ruins whisper tales of forgotten empires a" -> "古代遺跡帝国、そして活気に満ちた不朽の伝統。" | The Japanese translation omits the verb "whisper tales of" and the conjunction "and" before "vibrant," resulting in an incomplete and grammatically awkward sentence.
+[0:09:51]          [591s / 7200s elapsed, 6609s remaining]
+[0:09:52] dropped 2 event(s) left over from the previous turn
+[0:10:02] #50 PASS (10/10) (10.8s) 1.0s | "Regular exercise and a balanced diet are cornersto" -> "<no speech></no><no speech detected>定期的な"
+[0:10:02]          [603s / 7200s elapsed, 6597s remaining]
+[0:10:14] #51 PASS (10/10) (11.2s) 1.7s GLOSS✓ GitHub Actions | "Automating our build process with GitHub Actions s" -> "GitHub Actionsを使ってビルドプロセスを自動化したことで、貴重な開発"
+[0:10:14]          [614s / 7200s elapsed, 6586s remaining]
+[0:10:25] #52 PASS (9/10) (10.7s) 1.2s | "Crisp autumn air signals a beautiful transition in" -> "冷涼な秋の空気は、居心地の良い冬の月々への美しい移行を告げています。"
+[0:10:25]          [626s / 7200s elapsed, 6574s remaining]
+[0:10:36] #53 PASS (10/10) (10.3s) 0.8s | "Each morning, the aroma of coffee gently wakes me " -> "毎朝、コーヒーの香りが優しく私を眠りから目覚めさせます。"
+[0:10:36]          [636s / 7200s elapsed, 6564s remaining]
+[0:10:48] #54 FAIL (6/10) (11.7s) 0.9s GLOSS✓ Visual Studio Code | "I prefer using Visual Studio Code for its excellen" -> "VS Codeを使うのが好きです。VS Codeの開発機能を好みます。" | The Japanese translation is awkward and redundant, splitting the original single thought into two less fluent sentences and losing some of the nuance of "excellent JavaScript development features."
+[0:10:48]          [649s / 7200s elapsed, 6551s remaining]
+[0:10:58] #55 PASS (10/10) (9.8s) 1.2s | "Exploring the nature of good and right guides our " -> "善と正しさの本質を探求することは、私たちの道徳的選択を導きます。"
+[0:10:58]          [659s / 7200s elapsed, 6541s remaining]
+[0:11:11] #56 PASS (8/10) (12.2s) 0.0s | "Software engineering enables the creation of compl" -> "ソフトウェアエンジニアリングは、複雑な技術の作成を可能にします。"
+[0:11:11]          [672s / 7200s elapsed, 6528s remaining]
+[0:11:22] #57 PASS (10/10) (10.0s) 1.0s GLOSS✓ IntelliJ | "I prefer using IntelliJ for my Java development pr" -> "ジャバの開発プロジェクトには、IntelliJを使うのを好みます。"
+[0:11:22]          [682s / 7200s elapsed, 6518s remaining]
+[0:11:33] #58 PASS (10/10) (11.0s) 1.3s | "Freshly baked bread fills the kitchen with its irr" -> "焼きたてのパンの、たまらなく心地よい香りがキッチンに広がります。"
+[0:11:33]          [694s / 7200s elapsed, 6506s remaining]
+[0:11:46] #59 PASS (10/10) (12.4s) 1.6s | "Strategic investments drive sustainable growth and" -> "戦略的投資は、金融市場において持続可能な成長を促進し、株主価値を最大化します。"
+[0:11:46]          [707s / 7200s elapsed, 6493s remaining]
+[0:11:58] #60 FAIL (3/10) (11.3s) 1.3s GLOSS✓ PostgreSQL | "We are migrating our data warehousing needs to Pos" -> "私たちは、データウェアハウスの要件をPostgreSQLに移行のニーズをPost" | The Japanese translation is grammatically incorrect and redundant, making it difficult to understand the original meaning.
+[0:11:58]          [718s / 7200s elapsed, 6482s remaining]
+[0:12:09] #61 PASS (7/10) (11.1s) 1.4s | "Consistent exercise and a healthy diet are key to " -> "継続的な運動継続的な運動は、最高のフィジカルフィットネスに到達するための鍵です。"
+[0:12:09]          [730s / 7200s elapsed, 6470s remaining]
+[0:12:22] #62 PASS (10/10) (12.2s) 1.7s | "Art and music, the soul's expression, evoke deep e" -> "アートと音楽は魂の表現であり、深い感情を呼び起こし、無限の創造力をかき立てます。"
+[0:12:22]          [743s / 7200s elapsed, 6457s remaining]
+[0:12:34] #63 FAIL (4/10) (11.2s) 1.1s GLOSS✓ MongoDB | "We chose MongoDB for its flexible schema and scala" -> "〜の理由で、MongoDBを選びました。新しいプロジェクトにおけるスケーラビリテ" | The Japanese translation is incomplete and awkward, failing to accurately convey the original meaning and omitting key information.
+[0:12:34]          [754s / 7200s elapsed, 6446s remaining]
+[0:12:45] #64 FAIL (3/10) (10.9s) 2.1s | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動とバランスの良い食事健康と幸福。" | The Japanese translation is missing essential connecting particles and words to form a grammatically correct and coherent sentence.
+[0:12:45]          [766s / 7200s elapsed, 6434s remaining]
+[0:12:57] #65 PASS (10/10) (10.9s) 1.1s | "Lifelong learning fuels personal growth and opens " -> "生涯学習は、個人の成長と新しい機会を促進します。"
+[0:12:57]          [777s / 7200s elapsed, 6423s remaining]
+[0:12:57] dropped 2 event(s) left over from the previous turn
+[0:13:08] #66 PASS (10/10) (11.0s) 1.2s GLOSS✓ Redis | "We will use Redis to cache frequently accessed use" -> "読み込みを高速化するために、よくアクセスされるユーザーデータをキャッシュする目的"
+[0:13:08]          [789s / 7200s elapsed, 6411s remaining]
+[0:13:20] #67 PASS (10/10) (11.3s) 1.3s | "Every morning, I enjoy a quiet cup of coffee befor" -> "毎朝、忙しい仕事が始まる前に、静かにコーヒーを一杯楽しんでいます。"
+[0:13:20]          [801s / 7200s elapsed, 6399s remaining]
+[0:13:33] #68 PASS (10/10) (12.3s) 2.4s | "Global leaders convene to address pressing climate" -> "世界の指導者たちは、差し迫った気候変動の課題や経済的な不安定さに対処するために集"
+[0:13:33]          [813s / 7200s elapsed, 6387s remaining]
+[0:13:44] #69 FAIL (3/10) (11.0s) 1.9s GLOSS✓ Elasticsearch | "We use Elasticsearch to efficiently index and sear" -> "Elasticsearchを用いてログデータの" | The Japanese translation is incomplete and cuts off mid-sentence, failing to convey the full meaning of the original.
+[0:13:44]          [825s / 7200s elapsed, 6375s remaining]
+[0:13:58] #70 PASS (10/10) (12.8s) 2.0s | "Software engineering leverages technology to build" -> "ソフトウェアエンジニアリングは技術を活用し、現代社会の革新的で効率的なデジタルソ"
+[0:13:58]          [838s / 7200s elapsed, 6362s remaining]
+[0:14:12] #71 PASS (10/10) (12.3s) 2.1s | "Exploring diverse landscapes reveals the planet's " -> "多様な風景を探索することは、地球の驚くべき地理的な美しさと文化的なタペストリーを"
+[0:14:12]          [852s / 7200s elapsed, 6348s remaining]
+[0:14:24] #72 PASS (10/10) (11.7s) 2.2s GLOSS✓ Kafka | "The bureaucratic process felt incredibly Kafkaesqu" -> "官僚的な手続きは信じられないほどKafka的で、終わりのない書類の迷宮のようでし"
+[0:14:24]          [864s / 7200s elapsed, 6336s remaining]
+[0:14:36] #73 PASS (10/10) (11.7s) 1.1s | "Smart investors diversify their portfolios to miti" -> "賢い投資家は分散投資を行い、リスクを軽減し、リターンを最大化します。"
+[0:14:36]          [876s / 7200s elapsed, 6324s remaining]
+[0:14:37] dropped 2 event(s) left over from the previous turn
+[0:14:49] #74 FAIL (3/10) (11.8s) 1.2s | "Life's intricate dance, guided by nature's laws, f" -> "Life-centric.自然の法則は、科学的発見の原動力となります。" | The Japanese translation only partially captures the meaning of the original English sentence, omitting the first phrase and misinterpreting the connection between life and scientific discovery.
+[0:14:49]          [889s / 7200s elapsed, 6311s remaining]
+[0:15:02] #75 PASS (10/10) (12.5s) 2.5s GLOSS✓ RabbitMQ | "Our application uses RabbitMQ to reliably queue an" -> "私たちのアプリケーションは、非同期メッセージを確実にキューに格納して処理するため"
+[0:15:02]          [902s / 7200s elapsed, 6298s remaining]
+[0:15:13] #76 FAIL (8/10) (10.6s) 0.7s | "Art and music together create a powerful symphony " -> "アートと音楽が一体となって人間の表現の交響曲" | The translation is grammatically incomplete and omits the verb "create" and the adjective "powerful".
+[0:15:13]          [913s / 7200s elapsed, 6287s remaining]
+[0:15:26] #77 PASS (10/10) (12.7s) 1.8s | "Ancient civilizations shaped future societies thro" -> "古代文明は芸術、統治、哲学における革新を通じて、将来の社会を形成しました。"
+[0:15:26]          [926s / 7200s elapsed, 6274s remaining]
+[0:15:38] #78 FAIL (4/10) (11.1s) 0.7s GLOSS✓ GraphQL | "We are exploring GraphQL for our new project's fle" -> "新しい(もの)に向けて、GraphQLを検討していデータクエリのニーズ" | The Japanese translation is grammatically incorrect and lacks essential components, making it nonsensical and not conveying the original meaning.
+[0:15:38]          [938s / 7200s elapsed, 6262s remaining]
+[0:15:49] #79 PASS (10/10) (10.9s) 1.0s | "Lifelong learning unlocks new perspectives and fue" -> "生涯学習は新しい視点を開き、継続的な個人の成長を促進します。"
+[0:15:49]          [950s / 7200s elapsed, 6250s remaining]
+[0:16:00] #80 PASS (10/10) (10.0s) 1.1s | "Autumn leaves gracefully fall as winter's chill be" -> "冬の寒さが本格的になり始め、紅葉が優雅に舞い散ります。"
+[0:16:00]          [960s / 7200s elapsed, 6240s remaining]
+[0:16:11] #81 PASS (10/10) (10.5s) 1.0s GLOSS✓ REST API | "Developers often use a REST API to integrate servi" -> "開発者は、シームレスにサービスを統合するために、よくREST APIを利用します"
+[0:16:11]          [971s / 7200s elapsed, 6229s remaining]
+[0:16:23] #82 PASS (10/10) (12.1s) 2.2s | "Global leaders convene to address escalating clima" -> "世界の指導者たちが集まり、拡大する気候変動の影響と経済的な不安定さに対処します。"
+[0:16:23]          [984s / 7200s elapsed, 6216s remaining]
+[0:16:35] #83 FAIL (7/10) (11.3s) 1.1s | "Ethical philosophy explores the principles that gu" -> "倫理哲学は探求します私たちの道徳的選択や判断を導きます。" | The Japanese translation is grammatically awkward and sounds like a direct, word-for-word translation rather than natural Japanese.
+[0:16:35]          [996s / 7200s elapsed, 6204s remaining]
+[0:16:36] dropped 2 event(s) left over from the previous turn
+[0:16:48] #84 PASS (10/10) (11.9s) 0.7s GLOSS✓ WebSocket | "The real-time chat application leverages WebSocket" -> "リアルタイムチャットアプリケーションは、インスタントメッセージの配信にWebSo"
+[0:16:48]          [1008s / 7200s elapsed, 6192s remaining]
+[0:16:59] #85 PASS (10/10) (11.3s) 2.3s | "Exploring diverse landscapes reveals the planet's " -> "多様な風景を探索することで、地球の壮大な地理的驚異が明らかになります。"
+[0:16:59]          [1020s / 7200s elapsed, 6180s remaining]
+[0:17:11] #86 PASS (10/10) (11.2s) 1.7s | "Aromatic spices transform simple ingredients into " -> "香り豊かなスパイスは、シンプルな食材を料理の傑作へと生まれ変わらせます。"
+[0:17:11]          [1032s / 7200s elapsed, 6168s remaining]
+[0:17:23] #87 PASS (10/10) (11.3s) 2.3s GLOSS✓ OAuth | "Developers often use OAuth to securely grant third" -> "開発者は、サードパーティにユーザーデータへのアクセスを安全に許可するためによくO"
+[0:17:23]          [1043s / 7200s elapsed, 6157s remaining]
+[0:17:35] #88 PASS (10/10) (11.2s) 1.1s | "Nature's intricate design reveals the elegant laws" -> "自然の複雑なデザインは、すべての生命において科学の優雅な法則を明らかにします。"
+[0:17:35]          [1055s / 7200s elapsed, 6145s remaining]
+[0:17:46] #89 PASS (10/10) (11.0s) 1.4s | "Regular exercise strengthens the body and sharpens" -> "定期的な運動は体を鍛え、最高のパフォーマンスを発揮するために精神を研ぎ澄まします"
+[0:17:46]          [1067s / 7200s elapsed, 6133s remaining]
+[0:17:58] #90 PASS (10/10) (11.1s) 1.1s GLOSS✓ JWT | "The application securely authenticates users using" -> "そのアプリケーションは、JWTを使用してユーザーを安全に認証します。"
+[0:17:58]          [1078s / 7200s elapsed, 6122s remaining]
+[0:18:11] #91 PASS (9/10) (12.6s) 1.1s | "Ancient civilizations shaped modern society throug" -> "古代文明は現代社会の文化的伝統や歴史的革新を形成しています。"
+[0:18:11]          [1091s / 7200s elapsed, 6109s remaining]
+[0:18:22] #92 PASS (10/10) (10.9s) 1.6s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動とバランスの良い食事は、健康を維持するために不可欠です。"
+[0:18:22]          [1103s / 7200s elapsed, 6097s remaining]
+[0:18:34] #93 FAIL (4/10) (10.9s) 0.7s GLOSS✓ SSL | "Ensuring an SSL certificate is vital for secure on" -> "SSLを確実にオンライン取引を安全にします。" | The Japanese translation is grammatically incorrect and does not accurately convey the meaning of the original English sentence.
+[0:18:34]          [1114s / 7200s elapsed, 6086s remaining]
+[0:18:45] #94 PASS (10/10) (11.4s) 1.5s | "Autumn leaves paint the landscape in vibrant hues " -> "冬の穏やかな訪れの前に、紅葉が風景を鮮やかな色で彩ります。"
+[0:18:45]          [1126s / 7200s elapsed, 6074s remaining]
+[0:18:57] #95 PASS (9/10) (10.8s) 1.6s | "Each morning, the coffee brews, signaling the star" -> "毎朝、コーヒーを淹れることで、また忙しい一日の始まりが告げられます。"
+[0:18:57]          [1137s / 7200s elapsed, 6063s remaining]
+[0:19:08] #96 FAIL (4/10) (11.1s) 0.8s GLOSS✓ DNS | "The DNS server maps domain names to IP addresses f" -> "DNSサーバーインターネットナビゲーション用のアイピーアドレス" | The translation is incomplete, omitting the crucial verb "maps" and the phrase "domain names to".
+[0:19:08]          [1149s / 7200s elapsed, 6051s remaining]
+[0:19:19] #97 FAIL (6/10) (10.5s) 0.8s | "Ethical philosophies guide our moral compass, shap" -> "倫理哲学は導きます。正義と善を形作る。" | The Japanese translation is grammatically awkward and lacks the flow and nuance of the original English sentence.
+[0:19:19]          [1160s / 7200s elapsed, 6040s remaining]
+[0:19:32] #98 PASS (10/10) (12.6s) 1.8s | "Software engineering enables building complex tech" -> "ソフトウェアエンジニアリングは、規律ある設計と開発を通じて、複雑な技術的ソリュー"
+[0:19:32]          [1173s / 7200s elapsed, 6027s remaining]
+[0:19:44] #99 PASS (10/10) (11.6s) 1.5s GLOSS✓ CDN | "Content delivery networks help websites load much " -> "CDNは、世界中のユーザーにとってウェブサイトの読み込み速度を大幅に高めるのに役"
+[0:19:44]          [1185s / 7200s elapsed, 6015s remaining]
+[0:19:56] #100 FAIL (3/10) (10.9s) 1.1s | "Simmering the onions until deeply caramelized unlo" -> "玉ねぎを〜まで煮込む甘く濃厚な風味を引き出します。" | The translation is incomplete and grammatically incorrect, omitting the crucial part of the original sentence about the onions being "deeply caramelized."
+[0:19:56]          [1196s / 7200s elapsed, 6004s remaining]
+[0:20:07] #101 PASS (8/10) (11.1s) 1.6s | "Investing wisely in diverse portfolios can secure " -> "多様なポートフォリオへの賢明な投資は成長を確保できます。"
+[0:20:07]          [1208s / 7200s elapsed, 5992s remaining]
+[0:20:19] #102 PASS (10/10) (11.0s) 1.7s GLOSS✓ load balancer | "The load balancer distributes incoming traffic to " -> "ロードバランサーは、最適なサーバーパフォーマンスを維持するために着信トラフィック"
+[0:20:19]          [1219s / 7200s elapsed, 5981s remaining]
+[0:20:31] #103 PASS (10/10) (11.5s) 1.5s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動とバランスの良い食事は、最高の体調を保つために不可欠です。"
+[0:20:31]          [1232s / 7200s elapsed, 5968s remaining]
+[0:20:43] #104 PASS (10/10) (11.6s) 2.2s | "Art and music unite, painting emotions and composi" -> "アートと音楽が融合し、感情を描き出し、活気に満ちて心に響く物語を紡ぎ出します。"
+[0:20:43]          [1244s / 7200s elapsed, 5956s remaining]
+[0:20:56] #105 FAIL (6/10) (11.9s) 1.6s GLOSS✓ microservices | "The team architected the platform using microservi" -> "チームはその設計を行いました。チームは、スケーラビリティと柔軟性を向上させるため" | The translation repeats "the team designed" and disconnects the platform from the microservices design, making it less concise and accurate.
+[0:20:56]          [1256s / 7200s elapsed, 5944s remaining]
+[0:21:07] #106 PASS (10/10) (11.2s) 1.2s | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動、そしてバランスの良い食事は、健康維持と病気予防の基本です。"
+[0:21:07]          [1268s / 7200s elapsed, 5932s remaining]
+[0:21:19] #107 PASS (10/10) (11.4s) 1.4s | "Lifelong learning is essential for navigating our " -> "常に変化する世界を賢明に、かつ適応力を持って生き抜くためには、生涯学習が不可欠で"
+[0:21:19]          [1280s / 7200s elapsed, 5920s remaining]
+[0:21:32] #108 PASS (10/10) (12.5s) 1.9s GLOSS✓ serverless | "Developers appreciate serverless architectures for" -> "開発者は、デプロイの単純化と運用オーバーヘッドの軽減につながるサーバーレスアーキ"
+[0:21:32]          [1293s / 7200s elapsed, 5907s remaining]
+[0:21:45] #109 PASS (10/10) (12.1s) 2.5s | "Mornings often begin with coffee, a quiet breakfas" -> "朝はコーヒーで始まることが多いです。静かな朝食をとり、これからの1日に向けた準備"
+[0:21:45]          [1305s / 7200s elapsed, 5895s remaining]
+[0:21:57] #110 PASS (10/10) (11.5s) 2.2s | "Global leaders discuss urgent climate action amids" -> "世界の指導者たちは、環境への懸念が高まる中で、緊急の気候変動対策について議論して"
+[0:21:57]          [1317s / 7200s elapsed, 5883s remaining]
+[0:22:08] #111 FAIL (6/10) (11.1s) 0.8s GLOSS✗ CI/CD | "Automating deployments with CI/CD is crucial for m" -> "〜を使ったデプロイの自動化現代のソフトウェア開発において不可欠です。" | The Japanese translation is incomplete, missing the phrase "CI/CD" and the subject of the sentence.
+[0:22:08]          [1329s / 7200s elapsed, 5871s remaining]
+[0:22:09] dropped 2 event(s) left over from the previous turn
+[0:22:21] #112 FAIL (1/10) (12.1s) 0.9s | "Software engineering principles guide the creation" -> "ソフトウェアエンジニアリング堅牢でスケーラブルな技術的ソリューションの。" | The Japanese translation is incomplete and grammatically incorrect, failing to convey the original meaning.
+[0:22:21]          [1342s / 7200s elapsed, 5858s remaining]
+[0:22:34] #113 PASS (10/10) (12.3s) 2.2s | "Exploring diverse landscapes reveals Earth's capti" -> "多様な風景を探索することは、地球の魅惑的な地理的美しさと文化的豊かさを明らかにし"
+[0:22:34]          [1354s / 7200s elapsed, 5846s remaining]
+[0:22:47] #114 FAIL (7/10) (12.3s) 1.4s GLOSS✓ DevOps | "DevOps practices streamline software delivery and " -> "DevOpsの実践はDevOpsは、現代の企業における配信と運用の効率性を合理化" | The Japanese translation is slightly redundant with the repetition of "DevOps" and an awkward phrasing of "配信と運用の効率性".
+[0:22:47]          [1367s / 7200s elapsed, 5833s remaining]
+[0:22:58] #115 PASS (10/10) (11.0s) 2.1s | "Strategic financial planning drives sustainable bu" -> "戦略的な財務計画は、持続可能なビジネスの成長と収益性を促進します。"
+[0:22:58]          [1379s / 7200s elapsed, 5821s remaining]
+[0:23:10] #116 PASS (10/10) (11.3s) 1.9s | "Observing nature's intricate patterns reveals prof" -> "自然の複雑なパターンを観察することで、働いている深淵な科学的原則が明らかになりま"
+[0:23:10]          [1390s / 7200s elapsed, 5810s remaining]
+[0:23:21] #117 PASS (10/10) (10.6s) 1.8s GLOSS~ SRE | "Our SRE team ensures our services remain highly av" -> "当社のSREチームは、サービスが高い可用性とパフォーマンスを維持できるようにして"
+[0:23:21]          [1402s / 7200s elapsed, 5798s remaining]
+[0:23:32] #118 FAIL (7/10) (10.3s) 0.4s | "Art and music weave together to stir the soul and " -> "アートと音楽が織りなす新しい視点を刺激する。" | The translation omits the phrase "to stir the soul" which is a key part of the original sentence's meaning.
+[0:23:32]          [1412s / 7200s elapsed, 5788s remaining]
+[0:23:44] #119 PASS (10/10) (11.9s) 2.0s | "Ancient ruins whisper stories of forgotten civiliz" -> "古代遺跡は忘れ去られた文明の物語をささやき、現代世界のタペストリーを形作っていま"
+[0:23:44]          [1425s / 7200s elapsed, 5775s remaining]
+[0:23:55] #120 PASS (10/10) (10.0s) 2.0s GLOSS✓ Agile | "The team adopted an Agile approach for faster deve" -> "チームは開発サイクルを早めるためにAgileアプローチを採用しました。"
+[0:23:55]          [1435s / 7200s elapsed, 5765s remaining]
+[0:24:07] #121 PASS (10/10) (11.3s) 1.0s | "Lifelong learning fuels curiosity and opens doors " -> "生涯学習は好奇心を刺激し、成長への扉を開きます。"
+[0:24:07]          [1447s / 7200s elapsed, 5753s remaining]
+[0:24:07] dropped 2 event(s) left over from the previous turn
+[0:24:17] #122 PASS (10/10) (9.9s) 1.4s | "Autumn leaves fall in a vibrant dance as winter's " -> "冬の寒さが近づき、落ち葉が鮮やかに舞い散ります。"
+[0:24:17]          [1458s / 7200s elapsed, 5742s remaining]
+[0:24:29] #123 PASS (10/10) (11.0s) 1.9s GLOSS✓ Scrum | "Our team uses Scrum to deliver agile software deve" -> "私たちのチームは、Scrumを使って2週間のスプリントでAgileソフトウェア開"
+[0:24:29]          [1469s / 7200s elapsed, 5731s remaining]
+[0:24:41] #124 PASS (10/10) (11.5s) 1.9s | "Global leaders discuss climate change solutions am" -> "世界の指導者たちは、環境問題への懸念が高まる中、気候変動の解決策について議論して"
+[0:24:41]          [1481s / 7200s elapsed, 5719s remaining]
+[0:24:52] #125 PASS (8/10) (10.9s) 1.2s | "Ethics explores right action, guiding us toward a " -> "倫理学は探求します。道義的な目的を持った人生へと私たちを導いてくれます。"
+[0:24:52]          [1493s / 7200s elapsed, 5707s remaining]
+[0:25:03] #126 FAIL (0/10) (10.5s) 1.7s GLOSS✓ Kanban | "Our team uses Kanban to visualize workflow and imp" -> "私たちのチームはKanbanを使用インフレ" | The Japanese translation is nonsensical and does not convey the meaning of the original English sentence.
+[0:25:03]          [1504s / 7200s elapsed, 5696s remaining]
+[0:25:14] #127 PASS (10/10) (10.8s) 1.5s | "Exploring diverse landscapes reveals the Earth's i" -> "多様な風景を探索することは、地球の驚異的な地理的美しさを明らかにします。"
+[0:25:14]          [1515s / 7200s elapsed, 5685s remaining]
+[0:25:26] #128 PASS (10/10) (10.7s) 1.6s | "Aromatic herbs infuse the simmering stew with rich" -> "香り高いハーブが、煮込んでいるシチューに豊かで心地よい風味をもたらします。"
+[0:25:26]          [1526s / 7200s elapsed, 5674s remaining]
+[0:25:35] #129 PASS (10/10) (9.3s) 1.1s GLOSS✗ sprint | "We will sprint to the finish line to beat the comp" -> "競争に勝つために、ゴールまで全力でダッシュします。"
+[0:25:35]          [1536s / 7200s elapsed, 5664s remaining]
+[0:25:36] dropped 2 event(s) left over from the previous turn
+[0:25:47] #130 PASS (10/10) (11.0s) 0.0s | "Studying nature reveals the intricate science behi" -> "自然を研究することは、生命の背後にある複雑な科学を明らかにします。"
+[0:25:47]          [1548s / 7200s elapsed, 5652s remaining]
+[0:25:59] #131 FAIL (7/10) (11.5s) 1.4s | "Regular exercise builds strength and improves over" -> "定期的な運動は体力—定期的な運動は体力と、より健康的な生活のための幸福感を高めま" | The Japanese translation redundantly repeats "regular exercise" and uses a slightly awkward phrasing for "overall well-being."
+[0:25:59]          [1560s / 7200s elapsed, 5640s remaining]
+[0:26:11] #132 PASS (10/10) (11.0s) 1.2s GLOSS✓ backlog | "We need to clear the backlog of customer requests " -> "四半期末までに顧客からの要望のバックログを解消する必要があります。"
+[0:26:11]          [1571s / 7200s elapsed, 5629s remaining]
+[0:26:22] #133 FAIL (3/10) (10.4s) 0.9s | "Ancient ruins whisper stories of civilizations sha" -> "古代遺跡は—現代世界を形作る" | The Japanese translation is incomplete and omits a significant portion of the original English sentence, rendering it nonsensical.
+[0:26:22]          [1582s / 7200s elapsed, 5618s remaining]
+[0:26:34] #134 PASS (9/10) (12.0s) 1.1s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動とバランス—の良い食事は、健康維持と病気予防の基本です。"
+[0:26:34]          [1595s / 7200s elapsed, 5605s remaining]
+[0:26:35] dropped 2 event(s) left over from the previous turn
+[0:26:45] #135 PASS (10/10) (10.1s) 0.8s GLOSS✗ React | "I will React to the changes in the user interface " -> "ユーザーインターフェースの変更には、熱意を持って対応します。"
+[0:26:45]          [1606s / 7200s elapsed, 5594s remaining]
+[0:26:46] dropped 2 event(s) left over from the previous turn
+[0:26:57] #136 PASS (10/10) (11.4s) 0.9s | "Autumn leaves paint the landscape in vibrant hues " -> "冬の静かな眠りが訪れる前に、紅葉が風景を鮮やかな色で染め上げます。"
+[0:26:57]          [1618s / 7200s elapsed, 5582s remaining]
+[0:27:09] #137 PASS (10/10) (10.8s) 2.0s | "Every morning, I brew coffee, read the news, and t" -> "毎朝、コーヒーを淹れてニュースを読み、それから仕事を始めます。"
+[0:27:09]          [1630s / 7200s elapsed, 5570s remaining]
+[0:27:20] #138 PASS (10/10) (9.7s) 1.7s GLOSS✗ Angular | "The architect considered the angular design of the" -> "建築家は新築ビルの角ばった設計を検討しました。"
+[0:27:20]          [1640s / 7200s elapsed, 5560s remaining]
+[0:27:31] #139 PASS (10/10) (10.6s) 1.3s | "Ethical philosophy explores how to live a good lif" -> "倫理哲学は、どのように良い人生を送り、正しい決断を下すかを探求します。"
+[0:27:31]          [1651s / 7200s elapsed, 5549s remaining]
+[0:27:43] #140 PASS (10/10) (11.4s) 2.0s | "Software engineering enables innovation, building " -> "ソフトウェアエンジニアリングはイノベーションを可能にし、洗練されたコードで複雑な"
+[0:27:43]          [1663s / 7200s elapsed, 5537s remaining]
+[0:27:53] #141 PASS (10/10) (10.0s) 1.1s GLOSS✓ Vue.js | "I'm learning to build modern web interfaces using " -> "Vue.jsを使ってモダンなウェブインターフェースを構築する方法を学んでいます。"
+[0:27:53]          [1674s / 7200s elapsed, 5526s remaining]
+[0:28:04] #142 PASS (8/10) (10.3s) 1.0s | "Sizzling garlic and onions filled the kitchen with" -> "ニンニクと玉ねぎを炒めるジューシーな香りが、キッチンを満たしました。"
+[0:28:04]          [1684s / 7200s elapsed, 5516s remaining]
+[0:28:16] #143 FAIL (7/10) (11.6s) 0.2s | "Strategic financial planning drives sustainable bu" -> "戦略的な財務計画は、持続可能なビジネスの成長を促進し、" | The Japanese translation is incomplete and cuts off mid-sentence, failing to convey the full meaning of the original English.
+[0:28:16]          [1696s / 7200s elapsed, 5504s remaining]
+[0:28:27] #144 PASS (10/10) (10.3s) 1.0s GLOSS✓ Next.js | "I'm learning to build modern web applications with" -> "Next.jsを使って、モダンなウェブアプリケーションを構築する方法を学んでいま"
+[0:28:27]          [1707s / 7200s elapsed, 5493s remaining]
+[0:28:39] #145 FAIL (3/10) (11.6s) 1.8s | "Consistent exercise and a balanced diet are key to" -> "一貫したbalanced diet are key to maintaining" | The Japanese translation is incomplete and retains English words, failing to convey the full meaning accurately.
+[0:28:39]          [1719s / 7200s elapsed, 5481s remaining]
+[0:28:51] #146 PASS (10/10) (11.4s) 1.8s | "Art and music, intertwined, paint vibrant emotions" -> "アートと音楽が融合し、私たちの心のキャンバスに鮮やかな感情を描き出します。"
+[0:28:51]          [1731s / 7200s elapsed, 5469s remaining]
+[0:29:04] #147 PASS (10/10) (12.3s) 2.0s GLOSS✓ Node.js | "Developers frequently use Node.js for building fas" -> "開発者は、高速で拡張性の高いサーバーサイドアプリケーションを構築するために、No"
+[0:29:04]          [1744s / 7200s elapsed, 5456s remaining]
+[0:29:16] #148 PASS (10/10) (11.8s) 1.1s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動とバランスの良い食事は、健康を維持し、病気を防ぐために不可欠です。"
+[0:29:16]          [1756s / 7200s elapsed, 5444s remaining]
+[0:29:27] #149 PASS (10/10) (10.7s) 0.7s | "Lifelong learning fuels personal growth and opens " -> "生涯学習は、個人の成長と新しい機会を促進します。"
+[0:29:27]          [1768s / 7200s elapsed, 5432s remaining]
+[0:29:39] #150 PASS (10/10) (10.8s) 2.1s GLOSS✓ TypeScript | "Learning TypeScript will greatly enhance your Java" -> "TypeScriptを学ぶことは、ジャバスクリプトの開発体験を大きく向上させます"
+[0:29:39]          [1779s / 7200s elapsed, 5421s remaining]
+[0:29:50] #151 PASS (10/10) (11.4s) 2.1s | "Waking up early, I always start my day with a cup " -> "早く起きると、いつもコーヒーを飲んで、さっとニュースをチェックして一日を始めます"
+[0:29:50]          [1791s / 7200s elapsed, 5409s remaining]
+[0:30:04] #152 PASS (10/10) (12.8s) 2.6s | "Global leaders convene today to address escalating" -> "世界の指導者たちが今日集まり、高まる気候変動の懸念に対処し、統一的な解決策を模索"
+[0:30:04]          [1804s / 7200s elapsed, 5396s remaining]
+[0:30:15] #153 PASS (10/10) (11.0s) 2.1s GLOSS✓ Python | "I'm learning to code in Python, a versatile and po" -> "汎用性が高く、人気のあるプログラミング言語であるPythonでコーディングを学ん"
+[0:30:15]          [1816s / 7200s elapsed, 5384s remaining]
+[0:30:27] #154 PASS (10/10) (11.8s) 1.7s | "Software engineering drives innovation, building t" -> "ソフトウェアエンジニアリングは革新を推進し、現代世界を形作るデジタルツールを構築"
+[0:30:27]          [1828s / 7200s elapsed, 5372s remaining]
+[0:30:39] #155 PASS (9/10) (11.5s) 1.2s | "Exploring diverse landscapes reveals the interconn" -> "さまざまな風景を探索することは、地球の地理的な相互関係を明らかにします。"
+[0:30:39]          [1840s / 7200s elapsed, 5360s remaining]
+[0:30:50] #156 PASS (10/10) (10.4s) 0.0s GLOSS✓ Golang | "I'm learning Golang to build efficient backend ser" -> "効率的なバックエンドサービスを構築するためにGoを学んでいます。"
+[0:30:50]          [1851s / 7200s elapsed, 5349s remaining]
+[0:31:02] #157 PASS (10/10) (11.2s) 2.2s | "Effective financial management drives sustainable " -> "効果的な財務管理は、持続可能なビジネスの成長と収益性を促進します。"
+[0:31:02]          [1863s / 7200s elapsed, 5337s remaining]
+[0:31:14] #158 PASS (10/10) (11.9s) 2.6s | "Nature's intricate design reveals the elegant prin" -> "自然の精巧なデザインは、私たちの周りで実際に働く科学の優雅な原則を明らかにしてい"
+[0:31:14]          [1875s / 7200s elapsed, 5325s remaining]
+[0:31:25] #159 FAIL (3/10) (10.3s) 1.5s GLOSS✗ Rust | "The programmer chose Rust for its safety and perfo" -> "プログラマーは—を選び—ました。性能保証" | The translation is extremely incomplete and does not convey the full meaning of the original sentence.
+[0:31:25]          [1886s / 7200s elapsed, 5314s remaining]
+[0:31:36] #160 PASS (8/10) (10.4s) 1.6s | "Art and music together create a harmonious dialogu" -> "アートと音楽が融合し、調調和のとれた心の饗宴を生み出します。"
+[0:31:36]          [1897s / 7200s elapsed, 5303s remaining]
+[0:31:48] #161 FAIL (6/10) (11.3s) 0.5s | "Ancient civilizations laid the groundwork for mode" -> "古代文明は基盤を築きました。革新と芸術を通じて。" | The Japanese translation splits the sentence into two, and while the meaning is mostly conveyed, it loses the direct causal link between the groundwork being laid *through* innovation and art.
+[0:31:48]          [1909s / 7200s elapsed, 5291s remaining]
+[0:31:58] #162 PASS (10/10) (9.7s) 2.3s GLOSS✗ Swift | "The swift movement of the hummingbird impressed ev" -> "ハチドリの素早い動きは、見ていた全員を感銘させました。"
+[0:31:58]          [1919s / 7200s elapsed, 5281s remaining]
+[0:32:10] #163 FAIL (4/10) (11.4s) 1.1s | "Continuous learning fuels personal growth and unlo" -> "継続的な学習そして成功への無限の機会を解き放ちます。" | The translation is grammatically awkward and misses the connection between personal growth and opportunities.
+[0:32:10]          [1931s / 7200s elapsed, 5269s remaining]
+[0:32:11] dropped 2 event(s) left over from the previous turn
+[0:32:21] #164 PASS (9/10) (9.5s) 1.5s | "Crisp autumn air heralds the coming of winter's sn" -> "冷涼な秋の空気は、冬の雪に包まれる季節の訪れを告げています。"
+[0:32:21]          [1941s / 7200s elapsed, 5259s remaining]
+[0:32:32] #165 PASS (10/10) (10.5s) 0.9s GLOSS✓ Kotlin | "I am learning Kotlin to develop modern Android app" -> "効率的にモダンなアンドロイドアプリケーションを開発するために、Kotlinを学ん"
+[0:32:32]          [1952s / 7200s elapsed, 5248s remaining]
+[0:32:44] #166 PASS (10/10) (12.1s) 2.5s | "Global leaders gather to address escalating climat" -> "世界の指導者たちが集まり、深刻化する気候変動の影響と経済的な不安定さに対処します"
+[0:32:44]          [1965s / 7200s elapsed, 5235s remaining]
+[0:32:57] #167 FAIL (7/10) (11.8s) 0.9s | "Exploring moral principles helps us understand our" -> "道徳的探求自分自身や他の人に対する責任を理解する。" | The Japanese translation is grammatically incomplete and misses a crucial verb, making it difficult to fully convey the original meaning.
+[0:32:57]          [1977s / 7200s elapsed, 5223s remaining]
+[0:33:07] #168 PASS (10/10) (10.4s) 1.2s GLOSS✗ Flutter | "The butterfly's vibrant wings began to flutter in " -> "温かい春の風の中で、蝶の鮮やかな羽がひらひらと動き始めました。"
+[0:33:07]          [1988s / 7200s elapsed, 5212s remaining]
+[0:33:19] #169 PASS (10/10) (11.2s) 2.6s | "Exploring new landscapes reveals the world's stunn" -> "新しい風景を探索することは、世界の驚くべき地理的多様性を明らかにします。"
+[0:33:19]          [2000s / 7200s elapsed, 5200s remaining]
+[0:33:30] #170 PASS (10/10) (10.5s) 0.7s | "Simmering slowly, a rich stew filled the kitchen w" -> "ゆっくりと煮込まれ、コクのあるシチューが心地よい香りでキッチンを満たしました。"
+[0:33:30]          [2011s / 7200s elapsed, 5189s remaining]
+[0:33:41] #171 PASS (10/10) (10.6s) 2.5s GLOSS✗ Dart | "The dart landed squarely in the bullseye, earning " -> "ダーツは見事にブルズアイに命中し、彼に勝利のポイントをもたらしました。"
+[0:33:41]          [2022s / 7200s elapsed, 5178s remaining]
+[0:33:53] #172 PASS (10/10) (11.0s) 1.2s | "Exploring the universe reveals nature's intricate " -> "宇宙を探求することは、自然の精巧なデザインと科学的な驚異を明らかにします。"
+[0:33:53]          [2033s / 7200s elapsed, 5167s remaining]
+[0:34:05] #173 FAIL (2/10) (11.3s) 1.5s | "Regular exercise boosts energy and improves overal" -> "定期的な運動は活力をアルベアル・ライフ" | The Japanese translation is incomplete and nonsensical, failing to convey the original meaning.
+[0:34:05]          [2045s / 7200s elapsed, 5155s remaining]
+[0:34:16] #174 FAIL (6/10) (10.5s) 1.6s GLOSS✓ machine learning | "Machine learning algorithms help us discover patte" -> "機械学習のアルゴリズムは、私たちを助けます。機械学習のアルゴリズムは、複雑なデー" | The Japanese translation is fragmented and repeats information, failing to accurately convey the original meaning in a natural way.
+[0:34:16]          [2056s / 7200s elapsed, 5144s remaining]
+[0:34:28] #175 PASS (10/10) (11.6s) 2.5s | "Ancient Roman roads facilitated trade and spread c" -> "古代ローマの道路は広大な帝国全土で貿易を促進し、文化を拡散させました。"
+[0:34:28]          [2068s / 7200s elapsed, 5132s remaining]
+[0:34:39] #176 FAIL (4/10) (10.4s) 1.9s | "Regular exercise and a balanced diet are key to ma" -> "定期的な運動とバランスの健康を維持する" | The Japanese translation omits the key concept of "balanced diet" and the verb "maintaining."
+[0:34:39]          [2079s / 7200s elapsed, 5121s remaining]
+[0:34:51] #177 PASS (10/10) (11.7s) 1.4s GLOSS✓ deep learning | "Deep learning algorithms are revolutionizing image" -> "深層学習のアルゴリズムは、画像認識と自然言語処理に革命をもたらしています。"
+[0:34:51]          [2091s / 7200s elapsed, 5109s remaining]
+[0:35:02] #178 PASS (8/10) (10.4s) 0.2s | "Crisp autumn air brings vibrant leaves and shorter" -> "冷涼な秋の空気は、鮮やかな紅葉と日の暮れを早め、冬の—"
+[0:35:02]          [2102s / 7200s elapsed, 5098s remaining]
+[0:35:13] #179 PASS (10/10) (10.7s) 1.8s | "Each morning, the alarm blares, signaling the star" -> "毎朝、アラームが鳴り響き、また忙しい一日の始まりを告げます。"
+[0:35:13]          [2113s / 7200s elapsed, 5087s remaining]
+[0:35:24] #180 FAIL (3/10) (10.9s) 0.6s GLOSS✗ neural network | "The scientist explained how the neural network lea" -> "科学者はどのように—データ内のパターンを認識する—" | The Japanese translation is incomplete and omits a crucial part of the original sentence, specifically the "explained how" aspect.
+[0:35:24]          [2125s / 7200s elapsed, 5075s remaining]
+[0:35:36] #181 PASS (10/10) (11.4s) 2.2s | "Ethical dilemmas challenge us to define what is ri" -> "複雑な状況の中で、何が正しく善いことなのかを定義するよう、私たちは倫理的なジレン"
+[0:35:36]          [2137s / 7200s elapsed, 5063s remaining]
+[0:35:48] #182 PASS (10/10) (11.8s) 1.6s | "Agile methodologies empower software engineers to " -> "Agile手法により、ソフトウェアエンジニアは効率的に革新的なソリューションを提"
+[0:35:48]          [2149s / 7200s elapsed, 5051s remaining]
+[0:36:00] #183 PASS (7/10) (10.6s) 1.1s GLOSS✗ transformer | "The new electric transformer hummed softly, poweri" -> "新しい変圧器近隣地域全体に電力を供給します。"
+[0:36:00]          [2160s / 7200s elapsed, 5040s remaining]
+[0:36:10] #184 PASS (9/10) (10.3s) 0.6s | "The aroma of garlic and onions sautéing filled the" -> "ニンニクと玉ねぎの香りキッチンを温かさで満たしました。"
+[0:36:10]          [2171s / 7200s elapsed, 5029s remaining]
+[0:36:23] #185 PASS (10/10) (12.2s) 1.7s | "Diversification is a key strategy to mitigate risk" -> "分散投資は、金融投資においてリスクを軽減し、リターンを最適化するための重要な戦略"
+[0:36:23]          [2184s / 7200s elapsed, 5016s remaining]
+[0:36:34] #186 PASS (10/10) (10.1s) 1.1s GLOSS✓ fine-tuning | "The data scientists are fine-tuning the model for " -> "データサイエンティストたちは、パフォーマンスを向上させるためにモデルのファインチ"
+[0:36:34]          [2194s / 7200s elapsed, 5006s remaining]
+[0:36:45] #187 PASS (7/10) (11.2s) 1.9s | "Regular exercise builds strength and endurance for" -> "定期的な運動は体力—と、より健康的で活動的な生活のための幸福感を高めます。"
+[0:36:45]          [2206s / 7200s elapsed, 4994s remaining]
+[0:36:56] #188 PASS (10/10) (10.2s) 1.8s | "Art and music together stir the soul with profound" -> "アートと音楽は一体となって、深く心に響く感情で魂を揺さぶります。"
+[0:36:56]          [2217s / 7200s elapsed, 4983s remaining]
+[0:37:07] #189 PASS (10/10) (10.5s) 1.4s GLOSS✓ embedding | "The AI model uses a word embedding to understand t" -> "そのAIモデルは、言語のニュアンスを理解するためにエンベディングを使用します。"
+[0:37:07]          [2228s / 7200s elapsed, 4972s remaining]
+[0:37:19] #190 PASS (10/10) (11.3s) 1.3s | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動とバランスの良い食事は、健康維持と病気予防の鍵です。"
+[0:37:19]          [2239s / 7200s elapsed, 4961s remaining]
+[0:37:30] #191 PASS (9/10) (10.9s) 0.9s | "Lifelong learning fuels personal growth and opens " -> "生涯学習は個人の成長そして無限の機会をもたらします。"
+[0:37:30]          [2251s / 7200s elapsed, 4949s remaining]
+[0:37:42] #192 PASS (10/10) (10.7s) 1.5s GLOSS✓ RAG | "The new RAG system significantly improved our ques" -> "新しいRAGシステムにより、質問回答の精度が大幅に向上しました。"
+[0:37:42]          [2262s / 7200s elapsed, 4938s remaining]
+[0:37:53] #193 PASS (10/10) (10.5s) 2.0s | "Every morning, I brew coffee, read the news, and p" -> "毎朝、コーヒーを淹れてニュースを読み、一日の計画を立てます。"
+[0:37:53]          [2273s / 7200s elapsed, 4927s remaining]
+[0:38:05] #194 PASS (10/10) (12.2s) 3.0s | "Global leaders convene for urgent climate talks am" -> "世界の指導者たちが集まり、環境への懸念が高まる中、気候変動に関する緊急協議のため"
+[0:38:05]          [2286s / 7200s elapsed, 4914s remaining]
+[0:38:16] #195 PASS (10/10) (10.5s) 1.5s GLOSS✓ LLM | "The LLM quickly generated a coherent story based o" -> "LLMは、私のプロンプトに基づいて、一貫性のあるストーリーをすばやく生成しました"
+[0:38:16]          [2297s / 7200s elapsed, 4903s remaining]
+[0:38:29] #196 PASS (10/10) (12.0s) 1.3s | "Software engineering drives innovation, building t" -> "ソフトウェアエンジニアリングは革新を推進し、デジタル世界を動かす複雑なシステムを"
+[0:38:29]          [2309s / 7200s elapsed, 4891s remaining]
+[0:38:42] #197 FAIL (7/10) (12.7s) 0.1s | "Exploring ancient ruins reveals fascinating storie" -> "古代遺跡の探索は、過去の文明とそれらの地理的な..." | The Japanese translation is incomplete, omitting the second half of the sentence.
+[0:38:42]          [2322s / 7200s elapsed, 4878s remaining]
+[0:38:53] #198 PASS (10/10) (11.0s) 1.3s GLOSS✓ GPT | "The GPT's impressive writing capabilities are tran" -> "GPTの優れた文章作成能力が、コンテンツ制作を変革しています。"
+[0:38:53]          [2334s / 7200s elapsed, 4866s remaining]
+[0:39:06] #199 FAIL (7/10) (12.0s) 1.5s | "Successful businesses strategically manage their f" -> "成功している企業は、戦略持続可能な成長と収益性を目指して戦略的に管理します。" | The Japanese translation uses an awkward phrasing that implies the businesses are aiming for growth and profitability *by* managing strategically, rather than managing strategically *for* the purpose of growth and profitability.
+[0:39:06]          [2346s / 7200s elapsed, 4854s remaining]
+[0:39:19] #200 PASS (10/10) (11.1s) 2.0s | "Exploring the vastness of space reveals the intric" -> "宇宙の広大さを探求することで、宇宙現象の複雑な美しさが明らかになります。"
+[0:39:19]          [2359s / 7200s elapsed, 4841s remaining]
+[0:39:29] #201 PASS (10/10) (10.2s) 1.2s GLOSS✓ Claude | "I asked Claude to help me brainstorm ideas for my " -> "新しいプロジェクトのアイデア出しを手伝ってもらうよう、Claudeに頼みました。"
+[0:39:29]          [2370s / 7200s elapsed, 4830s remaining]
+[0:39:41] #202 PASS (9/10) (11.7s) 2.4s | "Art and music weave a tapestry of human emotion, e" -> "芸術と音楽は人間の感情のタペストリーを織りなし、一筆一音の全てがそれに不可欠な糸"
+[0:39:41]          [2382s / 7200s elapsed, 4818s remaining]
+[0:39:52] #203 FAIL (3/10) (10.5s) 0.9s | "Ancient ruins whisper stories of civilizations tha" -> "古代遺跡は—の物語現代の世界を形作っています。" | The Japanese translation is incomplete and grammatically incorrect, missing crucial words and conjunctions.
+[0:39:52]          [2393s / 7200s elapsed, 4807s remaining]
+[0:40:04] #204 FAIL (5/10) (10.7s) 2.0s GLOSS✗ ChatGPT | "I used ChatGPT to help brainstorm ideas for my nex" -> "次のプロジェクトのアイデア出しを—" | The Japanese translation is incomplete, cutting off mid-sentence and leaving the core meaning unfinished.
+[0:40:04]          [2404s / 7200s elapsed, 4796s remaining]
+[0:40:15] #205 FAIL (2/10) (10.4s) 2.0s | "Lifelong learning fuels personal growth and a deep" -> "生涯学習は個人の成長世界のリーダー。" | The Japanese translation is semantically inaccurate as it uses "leader" instead of "deeper understanding of the world," fundamentally altering the meaning.
+[0:40:15]          [2415s / 7200s elapsed, 4785s remaining]
+[0:40:26] #206 FAIL (3/10) (10.6s) 1.1s | "Crisp autumn air signals the coming of colorful le" -> "冷涼な秋の空気は、紅日。" | The Japanese translation is incomplete and only conveys "cool autumn air signals red leaves," omitting the mention of cooler days and failing to fully express the original meaning.
+[0:40:26]          [2426s / 7200s elapsed, 4774s remaining]
+[0:40:38] #207 PASS (9/10) (11.3s) 1.2s GLOSS✓ Hugging Face | "I used the Hugging Face library for my latest natu" -> "Hugging Faceを—自然言語処理プロジェクトのために、Hugging F"
+[0:40:38]          [2438s / 7200s elapsed, 4762s remaining]
+[0:40:50] #208 PASS (9/10) (11.8s) 1.1s | "Global leaders convene to address escalating clima" -> "世界の指導者たちが集まり、拡大する気候変動の課題と経済的な不安定さに対処します。"
+[0:40:50]          [2450s / 7200s elapsed, 4750s remaining]
+[0:41:02] #209 PASS (10/10) (11.5s) 1.7s | "Moral principles guide our ethical choices, shapin" -> "道徳的原則は倫理的な選択を導き、正義と意味のある存在を形成します。"
+[0:41:02]          [2462s / 7200s elapsed, 4738s remaining]
+[0:41:13] #210 FAIL (7/10) (10.6s) 1.6s GLOSS✓ PyTorch | "I'm learning to build neural networks with PyTorch" -> "ニューラルネットワークを構築する方法機械学習プロジェクトのために、PyTorch" | The Japanese translation is redundant and grammatically awkward, repeating "ニューラルネットワークを構築する方法" unnecessarily.
+[0:41:13]          [2473s / 7200s elapsed, 4727s remaining]
+[0:41:25] #211 PASS (9/10) (11.5s) 1.4s | "Exploring diverse landscapes reveals the intricate" -> "多様な地形を探索することは、地球の地理の複雑なタペストリーを明らかにします。"
+[0:41:25]          [2485s / 7200s elapsed, 4715s remaining]
+[0:41:36] #212 FAIL (4/10) (10.8s) 1.0s | "Simmering fragrant spices creates a rich aroma fil" -> "香り高いスパイスを煮込む香り高いスパイスを煮込み、キッチンを温かさで満たす。" | The Japanese translation repeats the phrase "fragrant spices" and omits the concept of "rich aroma."
+[0:41:36]          [2497s / 7200s elapsed, 4703s remaining]
+[0:41:37] dropped 2 event(s) left over from the previous turn
+[0:41:49] #213 FAIL (4/10) (12.1s) 1.4s GLOSS✓ JAX | "The researchers leveraged JAX for efficient parall" -> "研究者たちは—を活用複雑な機械学習モデルを効率的に計算するためにJAXを活用しま" | The Japanese translation is grammatically incorrect and the word order is unnatural, making it difficult to understand the intended meaning.
+[0:41:49]          [2510s / 7200s elapsed, 4690s remaining]
+[0:42:01] #214 PASS (10/10) (11.4s) 1.2s | "The intricate web of life reveals nature's elegant" -> "生命の複雑な網は、あらゆるところで自然の優雅な科学の原則を明らかにしています。"
+[0:42:01]          [2522s / 7200s elapsed, 4678s remaining]
+[0:42:13] #215 PASS (10/10) (11.3s) 2.3s | "Consistent exercise and healthy eating are key to " -> "継続的な運動とバランスの良い食事は、最高の身体的健康を維持するための鍵です。"
+[0:42:13]          [2534s / 7200s elapsed, 4666s remaining]
+[0:42:25] #216 FAIL (5/10) (11.4s) 0.5s GLOSS✗ CUDA | "Researchers leveraged CUDA to accelerate complex s" -> "研究者たちは—を活用—強力なGPUでのシミュレーション" | The Japanese translation is incomplete, missing crucial information about what was leveraged and what was accelerated.
+[0:42:25]          [2546s / 7200s elapsed, 4654s remaining]
+[0:42:37] #217 PASS (10/10) (11.8s) 2.0s | "Ancient civilizations shaped modern culture throug" -> "古代文明は、永続的な革新と芸術的表現を通じて、現代文化を形作っています。"
+[0:42:37]          [2558s / 7200s elapsed, 4642s remaining]
+[0:42:49] #218 PASS (10/10) (10.8s) 1.2s | "Regular exercise and a balanced diet are fundament" -> "定期的な運動とバランスの良い食事は、健康を維持するために不可欠です。"
+[0:42:49]          [2569s / 7200s elapsed, 4631s remaining]
+[0:43:01] #219 FAIL (2/10) (12.0s) 1.0s GLOSS✓ TPU | "The research team leveraged a TPU to accelerate th" -> "研究チームはTPUを活用学習モデルのトレーニングを大幅に" | The Japanese translation is incomplete and grammatically incorrect, cutting off abruptly without finishing the sentence.
+[0:43:01]          [2582s / 7200s elapsed, 4618s remaining]
+[0:43:13] #220 PASS (10/10) (11.0s) 1.0s | "Autumn leaves painted the landscape in vibrant hue" -> "冬の静かな訪れを前に、紅葉が風景を鮮やかな色で染め上げました。"
+[0:43:13]          [2593s / 7200s elapsed, 4607s remaining]
+[0:43:25] #221 FAIL (7/10) (11.6s) 0.8s | "Each morning begins with coffee, news, and a quiet" -> "毎朝コーヒーから始まります。一日の仕事前のニュースと静かな時間。" | The Japanese translation accurately conveys the meaning but uses a slightly disjointed structure with two separate sentences.
+[0:43:25]          [2605s / 7200s elapsed, 4595s remaining]
+[0:43:36] #222 PASS (10/10) (11.2s) 2.0s GLOSS✓ GPU | "My new computer's powerful GPU dramatically speeds" -> "新しいコンピューターの強力なGPUは、動画編集の処理速度を劇的に向上させます。"
+[0:43:36]          [2617s / 7200s elapsed, 4583s remaining]
+[0:43:48] #223 PASS (10/10) (10.8s) 1.6s | "Moral philosophy explores how we ought to live, gu" -> "倫理哲学は、私たちがどう生きるべきかを探求し、倫理的な選択を導きます。"
+[0:43:48]          [2628s / 7200s elapsed, 4572s remaining]
+[0:44:00] #224 FAIL (2/10) (11.7s) 0.8s | "Software engineering crafts the invisible architec" -> "ソフトウェアエンジニアリングは見えないますますデジタル化が進む世界" | The Japanese translation is incomplete and grammatically incorrect, omitting the crucial verb and subject of the second clause.
+[0:44:00]          [2640s / 7200s elapsed, 4560s remaining]
+[0:44:12] #225 PASS (10/10) (11.9s) 2.1s GLOSS✓ API gateway | "The API gateway simplifies managing and securing m" -> "APIゲートウェイは、開発者にとってマイクロサービスアクセスの管理と保護を簡素化"
+[0:44:12]          [2653s / 7200s elapsed, 4547s remaining]
+[0:44:23] #226 PASS (10/10) (10.3s) 1.2s | "Aromatic herbs elevate simple dishes into culinary" -> "香り高いハーブは、シンプルな料理を料理の傑作へと高めます。"
+[0:44:23]          [2664s / 7200s elapsed, 4536s remaining]
+[0:44:35] #227 PASS (10/10) (11.7s) 1.7s | "Market volatility requires careful investment stra" -> "市場の変動には、持続可能な財務成長のために慎重な投資戦略が必要です。"
+[0:44:35]          [2676s / 7200s elapsed, 4524s remaining]
+[0:44:47] #228 PASS (10/10) (11.4s) 2.3s GLOSS✓ service mesh | "The service mesh simplifies complex microservice c" -> "サービスメッシュは、複雑なマイクロサービスの通信とオブザーバビリティを簡素化しま"
+[0:44:47]          [2688s / 7200s elapsed, 4512s remaining]
+[0:44:59] #229 PASS (10/10) (11.6s) 1.6s | "Regular exercise and a healthy diet are crucial fo" -> "<no speech>定期的な運動とバランスの良い食事は、最高の健康と体調を維持"
+[0:44:59]          [2700s / 7200s elapsed, 4500s remaining]
+[0:45:11] #230 PASS (10/10) (11.5s) 2.3s | "Art and music weave a tapestry of human emotion, e" -> "アートと音楽は人間の感情のタペストリーを織りなし、私たちの共有する人間体験を豊か"
+[0:45:11]          [2712s / 7200s elapsed, 4488s remaining]
+[0:45:23] #231 PASS (10/10) (11.3s) 1.2s GLOSS✓ observability | "Good observability allows developers to understand" -> "優れたオブザーバビリティにより、開発者は複雑なシステムの挙動を容易に理解できるよ"
+[0:45:23]          [2724s / 7200s elapsed, 4476s remaining]
+[0:45:35] #232 PASS (8/10) (11.7s) 1.0s | "Regular exercise and a balanced diet are key to ma" -> "<no speech>健康を維持し、病気を予防するための鍵です。"
+[0:45:35]          [2736s / 7200s elapsed, 4464s remaining]
+[0:45:47] #233 PASS (10/10) (10.8s) 1.5s | "Lifelong learning fuels curiosity and expands unde" -> "生涯学習は好奇心を刺激し、人生を通じて理解を広げます。"
+[0:45:47]          [2747s / 7200s elapsed, 4453s remaining]
+[0:45:57] #234 FAIL (7/10) (10.0s) 1.2s GLOSS✓ Prometheus | "The titan Prometheus stole fire, a gift for humani" -> "ティタン神Prometheusは、贈り物として人類に火を与えました。" | The translation uses "gave" instead of "stole," which significantly alters the meaning of the original sentence.
+[0:45:57]          [2758s / 7200s elapsed, 4442s remaining]
+[0:45:58] dropped 2 event(s) left over from the previous turn
+[0:46:09] #235 PASS (10/10) (10.7s) 0.3s | "Each morning, I brew coffee and check the news bef" -> "毎朝、仕事の前にコーヒーを淹れてニュースをチェックします。"
+[0:46:09]          [2769s / 7200s elapsed, 4431s remaining]
+[0:46:26] #236 PASS (10/10) (16.5s) SLOW(6.4s) | "Global leaders gathered today to discuss urgent cl" -> "今日の気候変動に関する緊急の取り組みと国際協力を議論するために、世界の指導者たち"
+[0:46:26]          [2786s / 7200s elapsed, 4414s remaining]
+[0:46:38] #237 FAIL (6/10) (11.7s) 1.5s GLOSS✓ Grafana | "We use Grafana dashboards to monitor our applicati" -> "Grafanaのダッシュボードを使用して監視しています。私たちは、パフォーマンス" | The translation splits the original sentence into two separate sentences and is slightly redundant, making it less natural than a single, concise translation.
+[0:46:38]          [2799s / 7200s elapsed, 4401s remaining]
+[0:46:52] #238 PASS (10/10) (13.0s) 2.8s | "Software engineering leverages technology to build" -> "ソフトウェアエンジニアリングはテクノロジーを活用し、未来のための革新的で効率的な"
+[0:46:52]          [2812s / 7200s elapsed, 4388s remaining]
+[0:47:03] #239 PASS (10/10) (11.3s) 1.6s | "The Andes mountains form a spectacular spine acros" -> "アンデス山脈は、南アメリカ大陸の西端に沿って、背骨のように連なっています。"
+[0:47:03]          [2824s / 7200s elapsed, 4376s remaining]
+[0:47:15] #240 PASS (10/10) (10.6s) 1.4s GLOSS✓ OpenTelemetry | "OpenTelemetry provides a unified way to observe di" -> "OpenTelemetryは、分散システムを観測するための統合された方法を提供し"
+[0:47:15]          [2835s / 7200s elapsed, 4365s remaining]
+[0:47:27] #241 PASS (10/10) (11.6s) 1.3s | "Strategic investments and fiscal discipline drive " -> "戦略的投資と財務規律は、企業の持続可能な経済成長を推進します。"
+[0:47:27]          [2847s / 7200s elapsed, 4353s remaining]
+[0:47:38] #242 PASS (9/10) (11.0s) 1.2s | "The universe's vastness whispers secrets through t" -> "宇宙の広大さは、自然のデザインの複雑なパターンを通して、秘密をささやきます。"
+[0:47:38]          [2859s / 7200s elapsed, 4341s remaining]
+[0:47:49] #243 PASS (10/10) (10.0s) 1.3s GLOSS✗ Helm | "The captain steered the ship from the helm, guidin" -> "船長は操舵室から船を操縦し、嵐の中を導きました。"
+[0:47:49]          [2869s / 7200s elapsed, 4331s remaining]
+[0:47:59] #244 PASS (10/10) (9.7s) 2.0s | "Art and music inspire the soul and ignite the imag" -> "アートと音楽は魂を鼓舞し、想像力をかき立てます。"
+[0:47:59]          [2880s / 7200s elapsed, 4320s remaining]
+[0:48:12] #245 FAIL (3/10) (12.5s) 1.3s | "Ancient traditions and vibrant modern expressions " -> "伝統的な慣習と生き生きとした現代の表現には、文化的なタペストリーが必要です。" | The Japanese translation omits the concept of "intertwining" and incorrectly states that "cultural tapestry is needed."
+[0:48:12]          [2893s / 7200s elapsed, 4307s remaining]
+[0:48:23] #246 PASS (10/10) (10.9s) 1.1s GLOSS✓ Argo CD | "We deployed the new microservice using Argo CD for" -> "継続的デリバリーのために、Argo CDを使用して新しいマイクロサービスをデプロ"
+[0:48:23]          [2904s / 7200s elapsed, 4296s remaining]
+[0:48:35] #247 FAIL (5/10) (10.7s) 0.8s | "Lifelong learning fuels personal growth and opens " -> "生涯学習は個人の成長を促進します。そして新しい機会。" | The translation is incomplete as it omits the second part of the original sentence about opening doors to new opportunities.
+[0:48:35]          [2915s / 7200s elapsed, 4285s remaining]
+[0:48:45] #248 PASS (10/10) (10.2s) 1.5s | "Autumn leaves gracefully fall, heralding winter's " -> "紅葉が優雅に舞い落ち、冬の冷たい抱擁の訪れを告げています。"
+[0:48:45]          [2926s / 7200s elapsed, 4274s remaining]
+[0:48:56] #249 PASS (10/10) (10.1s) 1.3s GLOSS✗ Flux | "The constant flux of the stock market keeps invest" -> "株式市場の絶え間ない変動は投資家を不安にさせます。"
+[0:48:56]          [2936s / 7200s elapsed, 4264s remaining]
+[0:49:09] #250 FAIL (6/10) (12.9s) 3.6s | "Leaders grapple with escalating global tensions an" -> "リーダーたちは、エスカレートする世界的な緊張と、広範囲" | The Japanese translation is incomplete, cutting off mid-sentence and failing to convey the full meaning of the original English.
+[0:49:09]          [2950s / 7200s elapsed, 4250s remaining]
+[0:49:21] #251 FAIL (3/10) (11.2s) 0.7s | "Philosophical ethics seeks to understand the princ" -> "哲学的な倫理学は—を求め—善悪の行動を導く。" | The translation is incomplete and does not convey the full meaning of the original sentence.
+[0:49:21]          [2962s / 7200s elapsed, 4238s remaining]
+[0:49:33] #252 FAIL (3/10) (11.5s) 1.6s GLOSS✓ GitOps | "GitOps streamlines deployments by using Git as the" -> "GitOpsは合理化し—インフRustラクチャの信頼できる唯一の情報源としてGi" | The Japanese translation is ungrammatical and uses incorrect Kanji, significantly distorting the original meaning.
+[0:49:33]          [2974s / 7200s elapsed, 4226s remaining]
+[0:49:45] #253 PASS (10/10) (11.2s) 1.5s | "Exploring diverse landscapes reveals the planet's " -> "多様な風景を探索することで、地球の信じられないような地理的驚異が明らかになります"
+[0:49:45]          [2985s / 7200s elapsed, 4215s remaining]
+[0:49:55] #254 PASS (10/10) (9.8s) 1.6s | "The aroma of baking bread filled the cozy kitchen " -> "<no speech detected>焼きたてのパンの温かく心地よい香りが、キ"
+[0:49:55]          [2996s / 7200s elapsed, 4204s remaining]
+[0:50:08] #255 PASS (10/10) (11.9s) 2.1s GLOSS✓ infrastructure as code | "Automating cloud deployments with infrastructure a" -> "IaCを使ったクラウドデプロイの自動化は、一貫性と迅速なプロビジョニングを保証し"
+[0:50:08]          [3008s / 7200s elapsed, 4192s remaining]
+[0:50:19] #256 FAIL (3/10) (11.2s) 1.0s | "The intricate dance of DNA orchestrates the breath" -> "...の入り組んだダンス自然に見られる、息をのむような多様性。" | The Japanese translation is grammatically incorrect and omits a crucial part of the original sentence, failing to convey the intended meaning.
+[0:50:19]          [3020s / 7200s elapsed, 4180s remaining]
+[0:50:31] #257 PASS (10/10) (10.6s) 1.5s | "Regular exercise builds a strong body and a sharp " -> "定期的な運動は、あらゆる困難に立ち向かうための強い体と鋭い精神を築きます。"
+[0:50:31]          [3031s / 7200s elapsed, 4169s remaining]
+[0:50:43] #258 PASS (9/10) (11.2s) 2.2s GLOSS✓ Pulumi | "Using Pulumi, we provisioned our cloud infrastruct" -> "Pulumiを使用して、再利用可能なコードでクラウドインフRustラクチャをプロ"
+[0:50:43]          [3044s / 7200s elapsed, 4156s remaining]
+[0:50:55] #259 PASS (10/10) (11.4s) 2.0s | "Ancient art and traditions offer profound insights" -> "古代の芸術や伝統は、過去の文明の信仰や考え方について、深い洞察を与えてくれます。"
+[0:50:55]          [3056s / 7200s elapsed, 4144s remaining]
+[0:51:07] #260 FAIL (2/10) (10.9s) 1.2s | "Regular exercise and a balanced diet are fundament" -> "<no speech>健康を維持するために不可欠です。" | The Japanese translation is incomplete as it is missing the subject, making it grammatically incorrect and semantically inaccurate.
+[0:51:07]          [3067s / 7200s elapsed, 4133s remaining]
+[0:51:19] #261 PASS (10/10) (12.0s) 1.3s GLOSS✓ Ansible | "Ansible automates server configuration and deploym" -> "Ansibleはサーバーの構成とデプロイを自動化し、複雑なITタスクを簡素化しま"
+[0:51:19]          [3080s / 7200s elapsed, 4120s remaining]
+[0:51:30] #262 PASS (9/10) (10.3s) 1.6s | "Crisp autumn air hints at the approaching beauty o" -> "冷涼な秋の空気は、冬の凍てつく抱擁の訪れを予感させます。"
+[0:51:30]          [3090s / 7200s elapsed, 4110s remaining]
+[0:51:41] #263 PASS (9/10) (11.0s) 1.1s | "The alarm clock buzzes, signaling another day's pr" -> "目覚まし時計が鳴り響き、普段通りの心地よい一日が始まる合図となります。"
+[0:51:41]          [3102s / 7200s elapsed, 4098s remaining]
+[0:51:53] #264 PASS (10/10) (10.8s) 2.2s GLOSS✗ Vault | "The old bank vault protected its precious contents" -> "古い銀行の金庫室は、泥棒の侵入から貴重な中身を守りました。"
+[0:51:53]          [3113s / 7200s elapsed, 4087s remaining]
+[0:52:04] #265 PASS (10/10) (10.9s) 1.8s | "Ethical philosophy grapples with defining right ac" -> "倫理哲学は正しい行動の定義と良い人生の本質を探求することに取り組んでいます。"
+[0:52:04]          [3125s / 7200s elapsed, 4075s remaining]
+[0:52:16] #266 PASS (9/10) (11.1s) 2.1s | "Software engineering empowers innovative technolog" -> "ソフトウェアエンジニアリングは革新的な技術を強化し、私たちのデジタル世界を形作り"
+[0:52:16]          [3136s / 7200s elapsed, 4064s remaining]
+[0:52:27] #267 PASS (10/10) (10.5s) 1.4s GLOSS✗ Consul | "The Consul facilitated negotiations between the tw" -> "領事は争っている二つの派閥間の交渉を仲介しました。"
+[0:52:27]          [3147s / 7200s elapsed, 4053s remaining]
+[0:52:38] #268 PASS (10/10) (10.5s) 2.0s | "Freshly baked bread fills the kitchen with its com" -> "焼きたてのパンの、ホッとするようなイーストの香りがキッチンを満たしています。"
+[0:52:38]          [3158s / 7200s elapsed, 4042s remaining]
+[0:52:49] #269 PASS (10/10) (10.9s) 1.8s | "Effective financial planning ensures sustainable b" -> "効果的な財務計画は、持続可能なビジネスの成長と収益性を確保します。"
+[0:52:49]          [3170s / 7200s elapsed, 4030s remaining]
+[0:53:01] #270 FAIL (7/10) (11.6s) 1.7s GLOSS✗ Envoy | "The special envoy arrived to negotiate a peaceful " -> "特使が交渉のために到着—交戦国間で。" | The Japanese translation is grammatically awkward and omits key information about the purpose of the negotiation.
+[0:53:01]          [3182s / 7200s elapsed, 4018s remaining]
+[0:53:14] #271 FAIL (0/10) (12.2s) 1.4s | "Regular exercise and a healthy diet are crucial fo" -> "<no speech>最適な運動パフォーマンスと全体的な健康のために不可欠です。" | The Japanese translation is incomplete, missing the subject of the sentence, which refers to regular exercise and a healthy diet.
+[0:53:14]          [3194s / 7200s elapsed, 4006s remaining]
+[0:53:26] #272 PASS (10/10) (11.3s) 1.9s | "Art and music intertwine, evoking emotions and sto" -> "アートと音楽が融合し、調和のとれた表現で感情や物語を呼び起こします。"
+[0:53:26]          [3206s / 7200s elapsed, 3994s remaining]
+[0:53:37] #273 PASS (10/10) (10.3s) 2.3s GLOSS✓ Nginx | "We deployed Nginx as a reverse proxy for our web a" -> "私たちのウェブアプリケーションのリバースプロキシとして、Nginxをデプロイしま"
+[0:53:37]          [3217s / 7200s elapsed, 3983s remaining]
+[0:53:48] #274 PASS (9/10) (11.1s) 0.0s | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動とバランスの良い食事は、健康的なライフスタイル"
+[0:53:48]          [3229s / 7200s elapsed, 3971s remaining]
+[0:54:00] #275 PASS (10/10) (11.1s) 1.5s | "Lifelong learning unlocks potential, transforming " -> "生涯学習は潜在能力を引き出し、社会を変革します。"
+[0:54:00]          [3240s / 7200s elapsed, 3960s remaining]
+[0:54:10] #276 PASS (10/10) (9.3s) 0.9s GLOSS✓ Apache | "The old Apache trail wound through the desert moun" -> "古いApacheトレイルは砂漠の山々を曲がりくねって続いていました。"
+[0:54:10]          [3250s / 7200s elapsed, 3950s remaining]
+[0:54:20] #277 PASS (10/10) (10.4s) 1.3s | "Each morning, I brew coffee and read the news befo" -> "毎朝、仕事の前にコーヒーを淹れてニュースをチェックします。"
+[0:54:20]          [3261s / 7200s elapsed, 3939s remaining]
+[0:54:33] #278 PASS (8/10) (11.9s) 1.8s | "New international sanctions target the country's c" -> "新しい国際制裁は、その国の重要なエネルギー部門と継続中の紛争を標的にしています。"
+[0:54:33]          [3273s / 7200s elapsed, 3927s remaining]
+[0:54:44] #279 FAIL (5/10) (10.7s) 1.2s GLOSS✓ Linux | "Many developers prefer Linux for its flexibility a" -> "多くの開発者はLinuxその安定性とオープンソースな性質を好みます。" | The translation mistakenly substitutes "flexibility" with "stability" in Japanese.
+[0:54:44]          [3285s / 7200s elapsed, 3915s remaining]
+[0:54:45] dropped 2 event(s) left over from the previous turn
+[0:54:57] #280 PASS (9/10) (12.2s) 2.1s | "Software engineering crafts elegant solutions thro" -> "ソフトウェアエンジニアリングは、規律ある技術とコラボレーションを通じて、洗練され"
+[0:54:57]          [3298s / 7200s elapsed, 3902s remaining]
+[0:55:10] #281 PASS (10/10) (12.1s) 2.7s | "Exploring diverse landscapes reveals the Earth's r" -> "さまざまな風景を探索することは、地球の豊かで多様な地理的情景を明らかにします。"
+[0:55:10]          [3311s / 7200s elapsed, 3889s remaining]
+[0:55:22] #282 PASS (8/10) (11.1s) 1.3s GLOSS✓ Ubuntu | "My neighbor's commitment to Ubuntu inspires me to " -> "隣人のUbuntuへの取り組みは、私たちの地域社会にインスピレーションを与えてい"
+[0:55:22]          [3322s / 7200s elapsed, 3878s remaining]
+[0:55:23] dropped 2 event(s) left over from the previous turn
+[0:55:34] #283 PASS (8/10) (11.6s) 1.4s | "Market volatility requires strategic financial pla" -> "市場の変動には—持続可能な財務成長のために慎重な投資戦略が必要です。"
+[0:55:34]          [3335s / 7200s elapsed, 3865s remaining]
+[0:55:47] #284 PASS (10/10) (12.6s) 2.0s | "Exploring the vastness of space reveals the intric" -> "宇宙の広大さを探求すると、普遍的な法則に支配された天体の複雑な舞いが明らかになり"
+[0:55:47]          [3348s / 7200s elapsed, 3852s remaining]
+[0:55:58] #285 FAIL (7/10) (10.4s) 0.4s GLOSS✓ Debian | "I installed the latest Debian version for a stable" -> "安定した—のために、最新のDebianバージョンをインストールしました。" | The Japanese translation is incomplete, omitting the crucial phrase "and reliable" from the original English sentence.
+[0:55:58]          [3359s / 7200s elapsed, 3841s remaining]
+[0:56:11] #286 PASS (10/10) (12.1s) 2.4s | "Art and music, often intertwined, evoke emotions a" -> "芸術と音楽はしばしば絡み合い、感情を呼び起こし、独自の方法で物語を伝えます。"
+[0:56:11]          [3371s / 7200s elapsed, 3829s remaining]
+[0:56:22] #287 PASS (10/10) (10.9s) 1.7s | "Ancient ruins whisper tales of empires and forgott" -> "古代遺跡は、私たちの世界を形作った帝国と忘れ去られた儀式の物語をささやいています"
+[0:56:22]          [3383s / 7200s elapsed, 3817s remaining]
+[0:56:33] #288 PASS (10/10) (10.5s) 1.5s GLOSS✗ Alpine | "We enjoyed a breathtaking view of the Alpine peaks" -> "居心地の良いシャレーから、アルプスの峰々の息をのむような絶景を楽しみました。"
+[0:56:33]          [3394s / 7200s elapsed, 3806s remaining]
+[0:56:45] #289 PASS (10/10) (11.5s) 1.7s | "Lifelong learning empowers individuals to adapt an" -> "生涯学習は、絶え間なく変化する世界に適応し、成長することを可能にします。"
+[0:56:45]          [3406s / 7200s elapsed, 3794s remaining]
+[0:56:55] #290 PASS (10/10) (9.4s) 1.1s | "Crisp autumn air signaled the vibrant change of se" -> "冷涼な秋の空気は、季節の鮮やかな変化を告げています。"
+[0:56:55]          [3416s / 7200s elapsed, 3784s remaining]
+[0:57:06] #291 PASS (10/10) (10.7s) 1.9s GLOSS✓ Bazel | "The construction crew used Bazel's advanced techni" -> "建設チームは、プロジェクトを効率化するためにBazelの高度な技術を使用しました"
+[0:57:06]          [3427s / 7200s elapsed, 3773s remaining]
+[0:57:10] session 1: goAway, 50s left
+[0:57:10] session 2: opening
+[0:57:10] session 2: ready
+[0:57:19] #292 PASS (10/10) (12.4s) 2.8s [handover] | "Global leaders convene to discuss pressing climate" -> "指導者たちが、喫緊の気候変動対策と経済の安定について議論するために集まりました。"
+[0:57:19]          [3440s / 7200s elapsed, 3760s remaining]
+[0:57:31] #293 FAIL (5/10) (11.2s) 0.9s | "Ethical philosophy guides our moral compass, defin" -> "倫理的哲学が導く。正しい行動と良き人生を定義すること。" | The translation is fragmented and doesn't fully convey the continuous flow of the original sentence.
+[0:57:31]          [3451s / 7200s elapsed, 3749s remaining]
+[0:57:43] #294 PASS (10/10) (11.6s) 2.0s GLOSS✓ Webpack | "Our team uses Webpack to efficiently bundle all Ja" -> "私たちのチームは、アプリケーションのすべてのJavaScriptモジュールを効率"
+[0:57:43]          [3463s / 7200s elapsed, 3737s remaining]
+[0:57:55] #295 PASS (10/10) (11.4s) 2.3s | "Exploring diverse landscapes reveals the Earth's s" -> "多様な風景を探索することで、地球の驚くべき地理的多様性が明らかになります。"
+[0:57:55]          [3475s / 7200s elapsed, 3725s remaining]
+[0:58:06] #296 PASS (10/10) (10.3s) 1.5s | "Freshly baked bread fills the kitchen with a warm," -> "焼き立てのパンの香りが、キッチンを温かく心地よい匂いで満たしています。"
+[0:58:06]          [3486s / 7200s elapsed, 3714s remaining]
+[0:58:17] #297 PASS (10/10) (10.8s) 0.5s GLOSS✓ Vite | "The developer decided to Vite to accelerate the fr" -> "開発者は、フロントエンドのビルドを高速化するためにViteを採用することに決めま"
+[0:58:17]          [3497s / 7200s elapsed, 3703s remaining]
+[0:58:28] #298 PASS (8/10) (10.6s) 0.5s | "Nature's intricate designs inspire scientific inqu" -> "自然の織りなす複雑なデザイン。探求と発見へと繋がる。"
+[0:58:28]          [3508s / 7200s elapsed, 3692s remaining]
+[0:58:41] #299 PASS (10/10) (12.5s) 1.7s | "Regular exercise and a balanced diet are key to ma" -> "定期的な運動とバランスの取れた食事が、最高の体力と運動能力を維持する鍵となります"
+[0:58:41]          [3522s / 7200s elapsed, 3678s remaining]
+[0:58:52] #300 PASS (10/10) (10.8s) 1.4s GLOSS✓ ESLint | "ESLint helps maintain code quality and consistency" -> "ESLintは、プロジェクト全体でコードの品質と一貫性を維持するのに役立ちます。"
+[0:58:52]          [3533s / 7200s elapsed, 3667s remaining]
+[0:59:04] #301 PASS (10/10) (11.4s) 1.2s | "Ancient ruins whisper tales of past civilizations," -> "古代の遺跡は過去の文明の物語をささやき、現代の世界を形作っています。"
+[0:59:04]          [3545s / 7200s elapsed, 3655s remaining]
+[0:59:15] #302 PASS (10/10) (10.4s) 1.4s | "Regular exercise and a balanced diet are cornersto" -> "定期的な運動とバランスのとれた食事が、良好な健康の基盤です。"
+[0:59:15]          [3556s / 7200s elapsed, 3644s remaining]
+[0:59:27] #303 PASS (10/10) (11.0s) 1.3s GLOSS✓ Kubernetes | "We will deploy our new microservices using Kuberne" -> "効率的なオーケストレーションのために、Kubernetesを使用して新しいマイク"
+[0:59:27]          [3567s / 7200s elapsed, 3633s remaining]
+[0:59:38] #304 PASS (10/10) (10.6s) 1.1s | "Crisp autumn air signals the vibrant shift from su" -> "秋の澄んだ空気は、夏の暖かさから冬の寒さへの、鮮やかな変化を告げています。"
+[0:59:38]          [3578s / 7200s elapsed, 3622s remaining]
+[0:59:48] #305 PASS (10/10) (9.8s) 1.7s | "Each morning, I wake to the sun and brew a warm cu" -> "毎朝、日の出と共に目覚め、温かいコーヒーを淹れます。"
+[0:59:48]          [3589s / 7200s elapsed, 3611s remaining]
+[0:59:59] #306 PASS (10/10) (10.7s) 1.1s GLOSS✓ Cloud Run | "We deployed our new microservice to Cloud Run for " -> "簡単にスケーリングや管理ができるよう、新しいマイクロサービスをCloud Run"
+[0:59:59]          [3600s / 7200s elapsed, 3600s remaining]
+[1:00:11] #307 FAIL (6/10) (10.9s) 1.1s | "Ethical philosophies explore how we should live an" -> "倫理的哲学は、正しい行動と間違った行動を判断します。" | The Japanese translation omits the crucial "how we should live" aspect of ethical philosophy.
+[1:00:11]          [3611s / 7200s elapsed, 3589s remaining]
+[1:00:11] dropped 2 event(s) left over from the previous turn
+[1:00:23] #308 PASS (9/10) (11.7s) 1.9s | "Software engineering builds the digital bridges en" -> "ソフトウェアエンジニアリングは、私たちの相互に接続された技術世界を支えるデジタル"
+[1:00:23]          [3624s / 7200s elapsed, 3576s remaining]
+[1:00:35] #309 PASS (10/10) (11.5s) 0.9s GLOSS✓ Gemini | "The Gemini spacecraft launched successfully, marki" -> "Gemini宇宙船の打ち上げが成功し、有人宇宙飛行の新たな時代の幕開けとなりまし"
+[1:00:35]          [3636s / 7200s elapsed, 3564s remaining]
+[1:00:47] #310 PASS (9/10) (11.0s) 1.5s | "Simmering aromatic herbs and vegetables create a d" -> "香味野菜やハーブを煮込むことで、シチューのスープに深い味わいが加わります。"
+[1:00:47]          [3647s / 7200s elapsed, 3553s remaining]
+[1:01:00] #311 PASS (7/10) (12.5s) 1.0s | "Strategic investment in emerging markets can yield" -> "新興市場への戦略的な投資。投資は、企業の長期的な経済的利益をもたらします。"
+[1:01:00]          [3660s / 7200s elapsed, 3540s remaining]
+[1:01:12] #312 PASS (10/10) (12.2s) 1.8s GLOSS✓ Vertex AI | "Vertex AI simplifies machine learning model develo" -> "Vertex AIは、革新的なソリューションを求める企業の機械学習モデル開発を簡"
+[1:01:12]          [3673s / 7200s elapsed, 3527s remaining]
+[1:01:25] #313 PASS (10/10) (12.4s) 1.9s | "Consistent exercise and a balanced diet are key to" -> "継続的な運動とバランスの取れた食事が、最高の体力と総合的な健康を維持する鍵となり"
+[1:01:25]          [3686s / 7200s elapsed, 3514s remaining]
+[1:01:38] #314 PASS (10/10) (10.9s) 1.9s | "Art and music weave emotions into vibrant tapestri" -> "芸術と音楽は、感情を人間の経験の鮮やかなタペストリーへと織りなします。"
+[1:01:38]          [3698s / 7200s elapsed, 3502s remaining]
+[1:01:48] #315 PASS (10/10) (10.0s) 1.9s GLOSS✓ TensorFlow | "We'll use TensorFlow to build and train the new ma" -> "私たちは新しい機械学習モデルを構築し、トレーニングするためにTensorFlow"
+[1:01:48]          [3709s / 7200s elapsed, 3491s remaining]
+[1:01:59] #316 PASS (10/10) (10.7s) 1.4s | "Regular exercise and a balanced diet are crucial f" -> "定期的な運動とバランスの取れた食事が、健康を維持するために不可欠です。"
+[1:01:59]          [3720s / 7200s elapsed, 3480s remaining]
+[1:02:11] #317 PASS (10/10) (11.0s) 1.7s | "Lifelong learning unlocks new perspectives and opp" -> "生涯学習は、私たちの人生を通じて、新しい視点や機会をもたらします。"
+[1:02:11]          [3731s / 7200s elapsed, 3469s remaining]
+[1:02:23] #318 FAIL (6/10) (11.7s) 1.9s GLOSS✓ BigQuery | "We analyzed terabytes of data using BigQuery for o" -> "私たちは、BigQueryを使用してテラを使ってテラバイトデータの分析を行い、マ" | The translation is awkward and uses a redundant phrase "テラを使ってテラバイト" which literally translates to "using tera terabytes."
+[1:02:23]          [3743s / 7200s elapsed, 3457s remaining]
+[1:02:34] #319 PASS (9/10) (10.2s) 0.1s | "Morning coffee fuels the day's productive rhythm b" -> "朝のコーヒーは、一日の生産的なリズムを生み出す燃料となります。"
+[1:02:34]          [3754s / 7200s elapsed, 3446s remaining]
+[1:02:47] #320 PASS (10/10) (12.6s) 1.1s | "Global leaders convene to address escalating clima" -> "世界の指導者たちが集まり、深刻化する気候変動の問題と持続可能な開発の目標に取り組"
+[1:02:47]          [3767s / 7200s elapsed, 3433s remaining]
+[1:02:58] #321 PASS (10/10) (11.2s) 1.7s GLOSS✓ Firestore | "We can efficiently store and retrieve user data us" -> "GoogleのFirestoreデータベースを使用して、ユーザーデータを効率的に"
+[1:02:58]          [3779s / 7200s elapsed, 3421s remaining]
+[1:03:11] #322 PASS (10/10) (11.7s) 2.0s | "Software engineering crafts elegant solutions from" -> "ソフトウェアエンジニアリングは、複雑な技術的構成要素から洗練されたソリューション"
+[1:03:11]          [3791s / 7200s elapsed, 3409s remaining]
+[1:03:22] #323 PASS (10/10) (11.2s) 1.5s | "Exploring diverse landscapes reveals the interconn" -> "多様な風景を探索することで、世界の地理の相互のつながりが明らかになります。"
+[1:03:22]          [3803s / 7200s elapsed, 3397s remaining]
+[1:03:36] #324 PASS (10/10) (12.8s) 1.8s GLOSS✓ Cloud Spanner | "Our application seamlessly scales its transactiona" -> "私たちのアプリケーションは、Cloud Spannerの分散機能を利用して、トラ"
+[1:03:36]          [3816s / 7200s elapsed, 3384s remaining]
+[1:03:48] #325 FAIL (0/10) (11.5s) 1.4s | "Strategic investment in emerging markets offers si" -> "に成長の可能性を提供します。" | The Japanese translation is incomplete and does not convey the original meaning.
+[1:03:48]          [3828s / 7200s elapsed, 3372s remaining]
+[1:04:00] #326 FAIL (3/10) (11.5s) 1.0s | "The intricate dance of evolution reveals nature's " -> "複雑なダンス。普遍的な力と科学的な複雑さ。" | The translation is too fragmented and omits key semantic elements of the original sentence, failing to convey the concept of evolution.
+[1:04:00]          [3840s / 7200s elapsed, 3360s remaining]
+[1:04:11] #327 PASS (10/10) (11.1s) 1.9s GLOSS✓ Pub/Sub | "The application uses Pub/Sub for efficient communi" -> "このアプリケーションは、マイクロサービス間の効率的な通信のためにPub/Subを"
+[1:04:11]          [3852s / 7200s elapsed, 3348s remaining]
+[1:04:22] #328 PASS (10/10) (10.6s) 2.0s | "Art and music stir the soul, painting emotions tha" -> "芸術と音楽は魂を揺さぶり、言葉では捉えられない感情を描き出します。"
+[1:04:22]          [3863s / 7200s elapsed, 3337s remaining]
+[1:04:34] #329 FAIL (2/10) (11.2s) 0.8s | "Ancient ruins whisper stories of lost civilization" -> "古代の遺跡は失われた...文化的な伝統。" | The Japanese translation is incomplete, cutting off mid-sentence and omitting key information.
+[1:04:34]          [3875s / 7200s elapsed, 3325s remaining]
+[1:04:46] #330 PASS (10/10) (11.4s) 1.7s GLOSS✓ Dataflow | "The Dataflow pipeline efficiently processed the ma" -> "Dataflowパイプラインは、膨大なユーザーインタラクションのストリームを効率"
+[1:04:46]          [3886s / 7200s elapsed, 3314s remaining]
+[1:04:58] #331 PASS (10/10) (11.5s) 1.6s | "Lifelong learning fuels personal growth and societ" -> "生涯学習は、知識と理解を通じて個人の成長と社会の進歩を促進します。"
+[1:04:58]          [3898s / 7200s elapsed, 3302s remaining]
+[1:05:10] #332 PASS (10/10) (11.1s) 1.9s | "Autumn leaves fall, painting the world in vibrant " -> "紅葉が散り、冬の静かな訪れの前に、世界を鮮やかな色彩で染め上げていきます。"
+[1:05:10]          [3910s / 7200s elapsed, 3290s remaining]
+[1:05:21] #333 PASS (10/10) (10.7s) 1.4s GLOSS✗ Anthos | "The florist arranged a vibrant bouquet featuring d" -> "花屋は、繊細なアンティスの花を盛り込んだ、鮮やかな花束をアレンジしました。"
+[1:05:21]          [3921s / 7200s elapsed, 3279s remaining]
+[1:05:32] #334 PASS (10/10) (10.7s) 2.0s | "Global leaders discuss climate change solutions at" -> "世界の指導者たちが国際サミットで気候変動の解決策について議論しています。"
+[1:05:32]          [3933s / 7200s elapsed, 3267s remaining]
+[1:05:44] #335 FAIL (2/10) (11.0s) 1.1s | "Philosophical ethics probes fundamental questions " -> "哲学的倫理学の判断について考察します。" | The translation omits the core meaning of "fundamental questions about right and wrong actions" and focuses only on the act of "considering judgments."
+[1:05:44]          [3944s / 7200s elapsed, 3256s remaining]
+
+[1:05:45] === SUMMARY ===
+Model: gemini-3.8-live | Judge: gemini-2.5-flash-lite | mic/conversation | en → ja | Voice: Samantha
+Duration: 3945s | Iterations: 336 | Passed: 261/336 (77.7%) | Avg score: 8.5/10 | Errors: 0
+Sessions: 2 opened, 2 ready, 0 failed | goAway: 1 | server closes: 0 | handovers mid-sentence: 1
+Glossary: 89/112 terms captioned as configured (79.5%) | 88/112 spoken with the configured pronunciation (78.6%)
+
+  Translation Score (n=336)
+  min=0.00  avg=8.53  p50=10.00  p90=10.00  p99=10.00  max=10.00
+         0-2:   13 (  3.9%) #
+         3-4:   31 (  9.2%) ###
+         5-6:   16 (  4.8%) #
+         7-8:   30 (  8.9%) ###
+        9-10:  246 ( 73.2%) ##############################
+
+  Glossary Iteration Score (n=112)
+  min=0.00  avg=8.47  p50=10.00  p90=10.00  p99=10.00  max=10.00
+         0-2:    2 (  1.8%) 
+         3-4:   14 ( 12.5%) #####
+         5-6:    9 (  8.0%) ###
+         7-8:    7 (  6.3%) ##
+        9-10:   80 ( 71.4%) ##############################
+
+  First Response (speech-end to first audio/transcript) (n=336)
+  min=0.00  avg=0.29  p50=0.09  p90=0.88  p99=1.49  max=4.32
+         =0s:  148 ( 44.0%) ##############################
+      0-0.1s:   21 (  6.3%) ####
+    0.1-0.5s:   96 ( 28.6%) ###################
+      0.5-1s:   54 ( 16.1%) ##########
+        1-2s:   14 (  4.2%) ##
+        2-5s:    3 (  0.9%) 
+         >5s:    0 (  0.0%) 
+
+  Turn Complete (speech-end to full translation) (n=336)
+  min=0.00  avg=1.47  p50=1.43  p90=2.18  p99=2.82  max=6.38
+         <2s:  277 ( 82.4%) ##############################
+        2-3s:   57 ( 17.0%) ######
+        3-4s:    1 (  0.3%) 
+        4-5s:    0 (  0.0%) 
+        5-7s:    1 (  0.3%) 
+       7-10s:    0 (  0.0%) 
+        >10s:    0 (  0.0%) 
+
+  Input Transcription Score (n=336)
+  min=1.00  avg=7.77  p50=9.00  p90=10.00  p99=10.00  max=10.00
+         0-2:   17 (  5.1%) ##
+         3-4:   50 ( 14.9%) #######
+         5-6:   27 (  8.0%) ####
+         7-8:   44 ( 13.1%) ######
+        9-10:  198 ( 58.9%) ##############################
+
+  Total Iteration Time (n=336)
+  min=9.27  avg=11.20  p50=11.16  p90=12.15  p99=12.82  max=16.48
+        <10s:   15 (  4.5%) #
+      10-15s:  320 ( 95.2%) ##############################
+      15-20s:    1 (  0.3%) 
+      20-25s:    0 (  0.0%) 
+      25-30s:    0 (  0.0%) 
+        >30s:    0 (  0.0%) 
+[1:05:45] Metrics log: tests/results/2026-09-26-two-way/continuous-38.jsonl
+[1:05:45] Report: tests/results/2026-09-26-two-way/continuous-38.report

@@ -44,6 +44,8 @@
  *   node tests/conversation.mjs <key-file> [options]
  *
  *     --turns 12            how many utterances the dialogue has
+ *     --model <id>          pin a candidate without changing client defaults
+ *     --replay <jsonl>      reuse a previous conversation's words and speaker order
  *     --source en           the language you speak — `micSource`
  *     --target ja           the language the other person speaks — `micTarget`
  *     --source-voice Samantha   a `say` voice for --source
@@ -57,7 +59,7 @@
  */
 
 import fs from "node:fs";
-import { UPLINK_RATE, buildSetup } from "../lib/live-session.js";
+import { UPLINK_RATE, buildSetup, modelFor } from "../lib/live-session.js";
 import { SessionLoop } from "../lib/session-loop.js";
 import { DEFAULTS } from "../lib/settings.js";
 import { LANGUAGES } from "../lib/languages.js";
@@ -112,6 +114,9 @@ const gateOn = argOf("--gate", "on") !== "off";
 const replyGapMs = Number(argOf("--reply-gap", 300));
 const topic = argOf("--topic", "arranging a factory visit next month");
 const logPath = argOf("--log", `conversation_${source}_${target}${gateOn ? "" : "_ungated"}.jsonl`);
+// Pin candidates independently of production settings; reuse a dialogue for A/B checks.
+const modelOverride = argOf("--model");
+const replayPath = argOf("--replay");
 
 const apiKey = readKey(keyFile);
 
@@ -190,6 +195,7 @@ const ready = new Promise((resolve) => {
 
 const loop = new SessionLoop({
   apiKey,
+  models: [modelOverride || modelFor("mic", settings)],
   setup: buildSetup("mic", settings, []),
   SessionClass,
   now: () => Date.now(),
@@ -373,6 +379,7 @@ async function runTurn(index, line, pcm) {
   const speaker = SPEAKERS[line.who];
   const result = {
     index,
+    model: modelOverride || modelFor("mic", settings),
     who: line.who,
     spoken: speaker.code,
     original: line.text,
@@ -469,13 +476,23 @@ async function scoreTurns(results) {
 
 // ---------------------------------------------------------------------- start
 
+log(`model: ${modelOverride || modelFor("mic", settings)}`);
 log(`conversation mode: ${sourceName} (A, ${sourceVoice}) ↔ ${targetName} (B, ${targetVoice})`);
 log(
   `duplex gate: ${gateOn ? "on, as it ships" : "off"} | ` +
     `reply gap: ${replyGapMs}ms after the interpreter stops | turns: ${turnCount}`
 );
 
-const dialogue = await writeDialogue();
+const dialogue = replayPath
+  ? fs.readFileSync(replayPath, "utf8").trim().split("\n").map((text, index) => {
+      const row = JSON.parse(text);
+      if (row.index !== index || !SPEAKERS[row.who] ||
+          row.spoken !== SPEAKERS[row.who].code || !row.original?.trim()) {
+        throw new Error(`Invalid replay dialogue at row ${index}`);
+      }
+      return { who: row.who, text: row.original };
+    })
+  : await writeDialogue();
 log(`dialogue: ${dialogue.length} lines, ${dialogue.filter((l) => l.who === "A").length} from A`);
 
 // Synthesised before the session opens, for the same reason the scoring happens
@@ -535,6 +552,7 @@ const bySpeaker = (who) => results.filter((r) => r.who === who);
 
 const report = [];
 report.push(`\n[${clock(t0)}] === SUMMARY ===`);
+report.push(`Model: ${modelOverride || modelFor("mic", settings)}`);
 report.push(
   `${sourceName} ↔ ${targetName}, conversation mode | duplex gate ${gateOn ? "on" : "off"} | ` +
     `reply gap ${replyGapMs}ms | ${results.length} utterances`

@@ -1,0 +1,114 @@
+{
+  "matchedInputs": 336,
+  "baselineTotal": 336,
+  "candidateTotal": 336,
+  "completeReplay": true,
+  "sameInputMode": true,
+  "baseline": {
+    "model": "gemini-3.1-flash-live-preview",
+    "inputMode": "legacy-pauses",
+    "iterations": 336,
+    "passed": 330,
+    "errors": 0,
+    "missingAudio": 0,
+    "incomplete": 0,
+    "captionArtifactTurns": 0,
+    "handoverTurns": 7,
+    "glossarySpoken": 72,
+    "glossaryAttempts": 112,
+    "glossaryChecked": 112,
+    "score": {
+      "n": 336,
+      "mean": 9.803571428571429,
+      "p50": 10,
+      "p95": 10
+    },
+    "firstAudioFromStreamStartSec": {
+      "n": 336,
+      "mean": 6.897895833333332,
+      "p50": 6.871,
+      "p95": 8.093
+    },
+    "firstAudioFromStreamEndSec": {
+      "n": 336,
+      "mean": 0.08474702380952377,
+      "p50": 0.067,
+      "p95": 0.168
+    },
+    "firstResponseFromStreamEndSec": {
+      "n": 336,
+      "mean": 0.0847380952380952,
+      "p50": 0.067,
+      "p95": 0.168
+    },
+    "completionAfterStreamEndSec": {
+      "n": 336,
+      "mean": 1.428455357142857,
+      "p50": 1.372,
+      "p95": 2.239
+    }
+  },
+  "candidate": {
+    "model": "gemini-3.8-live",
+    "inputMode": "legacy-pauses",
+    "iterations": 336,
+    "passed": 311,
+    "errors": 6,
+    "missingAudio": 6,
+    "incomplete": 6,
+    "captionArtifactTurns": 0,
+    "handoverTurns": 1,
+    "glossarySpoken": 96,
+    "glossaryAttempts": 112,
+    "glossaryChecked": 111,
+    "score": {
+      "n": 330,
+      "mean": 9.587878787878788,
+      "p50": 10,
+      "p95": 10
+    },
+    "firstAudioFromStreamStartSec": {
+      "n": 330,
+      "mean": 6.858242424242425,
+      "p50": 6.958,
+      "p95": 8.649
+    },
+    "firstAudioFromStreamEndSec": {
+      "n": 330,
+      "mean": 0.050496969696969624,
+      "p50": 0.152,
+      "p95": 1.083
+    },
+    "firstResponseFromStreamEndSec": {
+      "n": 330,
+      "mean": 0.050442424242424094,
+      "p50": 0.152,
+      "p95": 1.083
+    },
+    "completionAfterStreamEndSec": {
+      "n": 330,
+      "mean": 1.6012969696969683,
+      "p50": 1.541,
+      "p95": 2.637
+    }
+  },
+  "pairedScoreDelta": {
+    "n": 330,
+    "mean": -0.22424242424242424,
+    "p50": 0,
+    "p95": 1
+  },
+  "pairedFirstAudioDeltaSec": {
+    "n": 330,
+    "mean": -0.03429393939393952,
+    "p50": 0.07699999999999996,
+    "p95": 1.005
+  },
+  "pairedFirstAudioOnPassingTurnsDeltaSec": {
+    "n": 307,
+    "mean": 0.16777524429967441,
+    "p50": 0.0990000000000002,
+    "p95": 0.9939999999999998
+  },
+  "notes": "Matched inputs only. Negative latency delta is faster; positive score delta is better. Timing includes TTS padding; these are stream boundaries, not detected speech boundaries. Judge scores are estimates. Inspect both .summary.json files for elapsed time and session failures; an incomplete replay or short run cannot establish soak stability. If sameInputMode is false, this is a transport diagnostic, not a model-only comparison."
+}
